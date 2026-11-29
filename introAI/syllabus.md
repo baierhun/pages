@@ -32,7 +32,7 @@ Introduction to Artificial Intelligence is a trimester course in which students 
 ## **Class Policies**
 
 ### **Grades**
-Your final grade combines the average of all course units alongside your final exam or project. Each unit is weighted equally and reflects your performance on assignments, tests, and class conduct.
+Grades are calculated using a **points-based system**. Each assignment, quiz, project, and test is worth a set number of points, and your grade is based on the total number of points you earn compared with the total points possible. Larger assignments are worth more points and therefore have a greater impact on your overall grade. Your final exam or project gets averaged in after your course grade is calculated.
 
 Grades will be rounded to one decimal place. Final marking period grades are rounded to the nearest whole number from the average.
 
@@ -54,6 +54,20 @@ You may **not** receive, request, or use any information about a test **before**
 Technology may only be used during a test when specifically stated. Only those technologies that are specified can be used. To be safe, assume you cannot use a technology and ask if you are unsure. 
 
 Any violation of these rules may result in loss of credit, a failing grade on the test, and/or further academic consequences according to school policy.
+
+### **Assignment Point Breakdown**
+
+Point values reflect the weight and scope of each assignment. While exact values may vary occasionally, coursework typically follows this structure:
+
+    1-2 Points: Small tasks and quick checks
+
+    5 Points: In-class and homework assignments
+
+    10 Points: Quizzes, unit projects, and problem sets
+
+    15 Points: Major in-class projects
+
+    20 Points: In-class tests
 
 ### **Absences** 
 
@@ -87,18 +101,16 @@ Generally extensions are not granted unless extraordinary circumstances arise, u
 
 ### **Conduct** 
 
-You begin the term with full conduct credit. Points are deducted only when expectations are not met. Deductions may occur for 
-* attendance issues such as unexcused absences, tardiness, or frequently missing class
-* lack of cooperation with classmates, including unwillingness to contribute productively to group activities
-* inappropriate use of technology, such as using devices for non-class purposes
-* general classroom conduct that disrupts learning or does not meet established behavioral expectations.
+Students are expected to arrive on time, treat others with respect, use technology and classroom equipment appropriately, and contribute productively to class activities.
 
-The goal of this system is to reward consistent positive engagement by maintaining full credit, while clearly identifying areas where points may be lost.
+When collaboration, participation, or responsible use of equipment is an explicit part of an assignment, those expectations will be assessed using the stated assignment criteria.
+
+Concerns will be addressed through reminders, individual conversations, and appropriate classroom or school consequences. Repeated concerns may result in communication with home, school administrators, and a plan for improvement.
 
 **Expectations**
 
 * Arrive on time and be prepared with a **charged device** and all needed supplies.  
-* You will use your iPad/device in accordance with the policy outlined in the school handbook. Abuse of this privilege will result in points deducted from your conduct grade.  
+* You will use your iPad/device in accordance with the policy outlined in the school handbook.
 * You are expected to follow all school rules while in class.  
 * **RESPECT** one another at all times.
 
@@ -124,25 +136,16 @@ The best way to contact me is in person. During the academic day I can usually b
 
 Outside the academic day I can be reached via email. Response times will vary depending on the day and time. Weekends will often take longer, and Sundays I am not available. Otherwise I will do my best to get back to you within 24 hours, often sooner.
 
----
+### **Point Breakdown**
 
-<div class="print-on" style="flex-direction: column; gap: 20px; border: 2px solid #000; padding: 14px; margin-top: 24px; border-radius: 4px; font-family: sans-serif;">
-  <div>
-    <h3 style="margin-top: 3px; margin-bottom: 0; font-size: 1.2em; text-transform: uppercase; letter-spacing: 0.5px;">Student Acknowledgment &amp; Agreement</h3>
-    <p style="font-size: 0.95em; line-height: 1.5; margin: 8px 0 0;">
-      By signing below, I acknowledge that I have read, understood, and agreed to abide by all the rules, policies, and grading expectations outlined in this syllabus.
-    </p>
-  </div>
-  <div>
-    <span style="font-weight: bold; display: inline-block; width: 160px;">Student Name (Print):</span>
-    <span style="border-bottom: 1px solid #000; display: inline-block; width: calc(100% - 170px); height: 18px;"></span>
-  </div>
-  <div>
-    <span style="font-weight: bold; display: inline-block; width: 160px;">Student Signature:</span>
-    <span style="border-bottom: 1px solid #000; display: inline-block; width: calc(100% - 170px); height: 18px;"></span>
-  </div>
-  <div>
-    <span style="font-weight: bold; display: inline-block; width: 160px;">Date Signed:</span>
-    <span style="border-bottom: 1px solid #000; display: inline-block; width: calc(100% - 170px); height: 18px;"></span>
-  </div>
-</div>
+Point values reflect the weight and scope of each assignment. While exact values may vary occasionally, coursework typically follows this structure:
+
+    1-2 Points: Small tasks and quick checks
+
+    5 Points: In-class and homework assignments
+
+    10 Points: Quizzes, unit projects, and problem sets
+
+    15 Points: Major in-class projects
+
+    20 Points: In-class tests

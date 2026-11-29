@@ -14,17 +14,14 @@ body {
   align-items: center;
   height: 100vh;
 }
-
 .slide {
   display: none;
   text-align: center;
   font-size: 4rem;
 }
-
 .active {
   display: block;
 }
-
 .hint {
   position: absolute;
   bottom: 20px;

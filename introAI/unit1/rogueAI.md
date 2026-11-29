@@ -2,7 +2,7 @@
     <iframe 
     src="https://drive.google.com/file/d/19c8UXH5dPwQ7jo4e7_fuAQIkLCFxdc6g/preview" 
     width="100%" 
-    height="60" 
+    height="200" 
     frameborder="0">
     </iframe>
     <a href="rogueAITranscript">transcript</a>

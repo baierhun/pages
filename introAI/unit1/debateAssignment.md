@@ -74,7 +74,9 @@ Each team is responsible for:
 * Preparing rebuttals
 * Dividing speaking responsibilities among team members
 
-**Every student must present at least one section of the debate.**
+On four-person teams, two students will share the opening statement, one will deliver the rebuttal, and one will deliver the closing statement. 
+
+On three-person teams, one student will deliver each section. All students will help prepare every section and participate in cross-examination.
 
 **Computers are _not_ allowed during the debate**
 
@@ -110,8 +112,6 @@ Each team presents its main arguments.
 * Use evidence and examples.
 * Do not interrupt the opposing team.
 
-Each member of the team should contribute to the opening statement.
-
 ---
 
 ### **3. Rebuttal Round**
@@ -134,7 +134,7 @@ Respond directly to the opposing team's arguments.
 
 **10 minutes total**
 
-Teams ask questions of the other team. One person from each team will be asking and answering questions without help from their teammates. Each side will alternate asking/answering one question each.
+Teams alternate asking questions. Any team member may answer, and teammates may briefly confer before responding. One teammate may add a short clarification, but avoid repeating answers or allowing one person to dominate.
 
 **Instructions for Teams:**
 

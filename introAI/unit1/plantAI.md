@@ -2,7 +2,7 @@
     <iframe 
     src="https://drive.google.com/file/d/1QK4wdMFvjfyybtgFgORX-lbSWSi36liN/preview" 
     width="100%" 
-    height="60" 
+    height="200" 
     frameborder="0">
     </iframe>
     <a href="http://www.wnycstudios.org/story/bb4e80db6260352d7f4a508a/transcript" target="_blank">transcript</a>
