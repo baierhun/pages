@@ -1,246 +1,175 @@
 <style>
-.debate-rubric,
-.debate-rubric * {
-  box-sizing: border-box;
-}
-.debate-rubric {
+.website-rubric-wrap {
   width: 100%;
   max-width: 100%;
-  margin: 0 auto;
   font-family: Arial, sans-serif;
-  font-size: 11px;
-  line-height: 1.25;
-  color: #1e293b;
+  color: #172033;
 }
-.debate-rubric h1 {
-  margin: 0 0 6px;
-  font-size: 21px;
-  line-height: 1.15;
-  color: #4338ca;
-}
-.debate-rubric .dr-title {
+.website-rubric-wrap, .website-rubric-wrap * { box-sizing: border-box; }
+.website-rubric-title {
   border-bottom: 3px solid #6366f1;
   padding-bottom: 7px;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
-.debate-rubric .dr-details {
-  font-size: 11px;
+.website-rubric-title h1 {
+  font-size: 22px;
+  line-height: 1.15;
+  color: #4338ca;
+  margin: 0 0 7px;
 }
-.debate-rubric .dr-intro {
-  margin: 7px 0;
-}
-.debate-rubric h2 {
-  margin: 10px 0 5px;
-  padding: 6px 8px;
-  background: #eef2ff;
-  border-left: 4px solid #6366f1;
-  color: #3730a3;
-  font-size: 12px;
-  break-after: avoid;
-}
-.debate-rubric h2.dr-team {
-  background: #f0fdfa;
-  border-left-color: #0d9488;
-  color: #115e59;
-}
-.debate-rubric table {
+.website-rubric-details { font-size: 12px; line-height: 1.4; }
+.website-rubric-intro { font-size: 12px; line-height: 1.3; margin: 8px 0 10px; }
+.website-rubric {
   width: 100%;
+  max-width: 100%;
   border-collapse: collapse;
   table-layout: fixed;
-  margin: 5px 0 8px;
-  font-size: 10px;
+  font-size: 11.25px;
+  line-height: 1.28;
+  margin: 10px 0;
 }
-.debate-rubric th,
-.debate-rubric td {
+.website-rubric th, .website-rubric td {
   border: 1px solid #cbd5e1;
   padding: 6px;
-  text-align: left;
   vertical-align: top;
   overflow-wrap: anywhere;
 }
-.debate-rubric th:first-child {
-  width: 17%;
-}
-.debate-rubric thead th {
-  color: #334155;
-  font-weight: bold;
-}
-.debate-rubric thead th:first-child {
-  background: #4338ca;
-  color: #fff;
-}
-.debate-rubric tbody th {
+.website-rubric thead th { text-align: center; color: #172033; }
+.website-rubric thead th:first-child { width: 16%; background: #e0e7ff; color: #3730a3; }
+.website-rubric tbody th { background: #eef2ff; color: #3730a3; text-align: left; }
+.website-rubric thead th:nth-child(2) { background: #a7f3d0; }
+.website-rubric tbody td:nth-child(2) { background: #ecfdf5; }
+.website-rubric thead th:nth-child(3) { background: #bae6fd; }
+.website-rubric tbody td:nth-child(3) { background: #f0f9ff; }
+.website-rubric thead th:nth-child(4) { background: #fde68a; }
+.website-rubric tbody td:nth-child(4) { background: #fffbeb; }
+.website-rubric thead th:nth-child(5) { background: #fecdd3; }
+.website-rubric tbody td:nth-child(5) { background: #fff1f2; }
+.website-rubric thead th:nth-child(6) { background: #e2e8f0; }
+.website-rubric tbody td:nth-child(6) { background: #f8fafc; }
+.website-rubric .points { display: block; }
+.website-rubric .category-points { display: block; font-size: 10.5px; font-weight: 400; margin-top: 4px; }
+.website-rubric-total {
   background: #eef2ff;
-  color: #3730a3;
+  border: 1px solid #c7d2fe;
+  border-left: 4px solid #6366f1;
+  border-radius: 5px;
+  padding: 9px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 10px 0;
 }
-.debate-rubric thead th:nth-child(2) {
-  background: #d1fae5;
-  color: #065f46;
-}
-.debate-rubric tbody td:nth-child(2) {
-  background: #ecfdf5;
-}
-.debate-rubric thead th:nth-child(3) {
-  background: #dbeafe;
-  color: #1e40af;
-}
-.debate-rubric tbody td:nth-child(3) {
-  background: #eff6ff;
-}
-.debate-rubric thead th:nth-child(4) {
-  background: #fef3c7;
-  color: #92400e;
-}
-.debate-rubric tbody td:nth-child(4) {
-  background: #fffbeb;
-}
-.debate-rubric thead th:nth-child(5) {
-  background: #ffedd5;
-  color: #9a3412;
-}
-.debate-rubric tbody td:nth-child(5) {
-  background: #fff7ed;
-}
-.debate-rubric thead th:nth-child(6) {
-  background: #ffe4e6;
-  color: #9f1239;
-}
-.debate-rubric tbody td:nth-child(6) {
-  background: #fff1f2;
-}
-.debate-rubric .dr-team-table thead th:first-child {
-  background: #0f766e;
-}
-.debate-rubric .dr-team-table tbody th {
-  background: #f0fdfa;
-  color: #115e59;
-}
-.debate-rubric tr {
-  break-inside: avoid;
-  page-break-inside: avoid;
-}
-.debate-rubric .dr-note {
-  margin: 8px 0;
-  padding: 6px 9px;
-  background: #f8fafc;
-  border-left: 3px solid #94a3b8;
-  font-size: 10px;
-}
-.debate-rubric .dr-note p {
-  margin: 3px 0;
-}
-.debate-rubric .dr-total {
-  margin: 12px 0;
-  text-align: right;
-  font-size: 15px;
-  font-weight: bold;
-  color: #4338ca;
-}
-.debate-rubric .dr-comments {
-  margin-top: 12px;
-  font-size: 11px;
-}
+.website-rubric-feedback { font-size: 12px; line-height: 1.5; margin-top: 10px; }
 @media print {
-  .debate-rubric {
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
-  }
-  .debate-rubric h1 {
-    font-size: 20px;
-  }
-  .debate-rubric table {
-    font-size: 9px;
-    line-height: 1.2;
-  }
-  .debate-rubric th,
-  .debate-rubric td {
-    padding: 5px;
-  }
-  .debate-rubric .dr-note {
-    font-size: 9px;
-  }
+  @page { size: letter portrait; margin: 0.4in; }
+  .website-rubric-wrap { print-color-adjust: exact; }
+  .website-rubric tr, .website-rubric-total { break-inside: avoid; }
+  .website-rubric thead { display: table-header-group; }
 }
 </style>
-<div class="debate-rubric">
-  <div class="dr-title">
-    <h1>AI &amp; Society Debate Rubric</h1>
-    <div class="dr-details"><strong>Name:</strong> ________________________ &nbsp; <strong>Team:</strong> ________ &nbsp; <strong>Role:</strong> __________________</div>
-  </div>
-  <p class="dr-intro"><strong>30 points:</strong> 20 individual + 10 team. Grades reflect preparation, understanding, and argument quality. Winning the class vote does not affect your grade.</p>
-  <h2>Individual Work — 20 Points</h2>
-  <table>
+<div class="website-rubric-wrap">
+  <header class="website-rubric-title">
+    <h1>Class Debates: AI and Society Rubric</h1>
+    <div class="website-rubric-details">
+      <strong>Name:</strong> ____________________ &nbsp; <strong>Debate:</strong> ___________________ &nbsp; <strong>Side:</strong> ______________
+    </div>
+  </header>
+  <p class="website-rubric-intro">Your score reflects your team’s case and your individual work. For the final column, 1 point means a minimal attempt and 0 means no evidence of the skill.</p>
+  <table class="website-rubric" aria-label="Debate scoring criteria">
     <thead>
       <tr>
         <th scope="col">Category</th>
-        <th scope="col">Excellent</th>
-        <th scope="col">Strong</th>
-        <th scope="col">Developing</th>
-        <th scope="col">Limited</th>
-        <th scope="col">Insufficient</th>
+        <th scope="col">
+          <span class="points">5 pts</span>
+          Excellent
+        </th>
+        <th scope="col">
+          <span class="points">4 pts</span>
+          Strong
+        </th>
+        <th scope="col">
+          <span class="points">3 pts</span>
+          Developing
+        </th>
+        <th scope="col">
+          <span class="points">2 pts</span>
+          Limited
+        </th>
+        <th scope="col">
+          <span class="points">0–1 pts</span>
+          Insufficient
+        </th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <th scope="row">Preparation &amp; Worksheet<br>5 points</th>
-        <td><strong>5:</strong> Thoughtful, complete worksheet; two sources read and explained; specific team contributions; printed materials ready.</td>
-        <td><strong>4:</strong> Mostly complete worksheet; relevant sources and clear explanations; contributes and arrives prepared.</td>
-        <td><strong>3:</strong> Some useful preparation; research, explanations, or contributions are incomplete or general.</td>
-        <td><strong>2:</strong> Little preparation; major omissions or limited understanding of sources.</td>
-        <td><strong>0–1:</strong> Minimal or no evidence of preparation or contribution.</td>
+        <th scope="row">
+          Arguments &amp; Reasoning
+          <span class="category-points">Team</span>
+        </th>
+        <td>☐ Builds 2–3 clear arguments and explains why they support the team’s position.</td>
+        <td>☐ Presents clear arguments. Most connect well to the team’s position.</td>
+        <td>☐ Presents relevant arguments with uneven or general reasoning.</td>
+        <td>☐ Gives a position and a reason with little explanation.</td>
+        <td>☐ Barely states a position, or offers none.</td>
       </tr>
       <tr>
-        <th scope="row">Assigned Speaking Role<br>10 points</th>
-        <td><strong>10:</strong> Fully fulfills the role with clear reasoning, effective support, and strong understanding.</td>
-        <td><strong>8:</strong> Fulfills the role with clear, mostly supported ideas and sound understanding.</td>
-        <td><strong>6:</strong> Partly fulfills the role; reasoning, support, or understanding is uneven.</td>
-        <td><strong>4:</strong> Contribution is underdeveloped, unclear, or poorly supported; misses key role expectations.</td>
-        <td><strong>0–2:</strong> Little or no substantive speaking contribution or demonstrated understanding.</td>
+        <th scope="row">
+          Evidence &amp; Sources
+          <span class="category-points">Team</span>
+        </th>
+        <td>☐ Names reliable sources and explains how specific evidence supports key claims.</td>
+        <td>☐ Uses relevant evidence from named sources. Most links to claims are clear.</td>
+        <td>☐ Uses some relevant evidence. Sources or links to claims are sometimes unclear.</td>
+        <td>☐ Gives a general example or assertion with little support.</td>
+        <td>☐ Provides little or no usable evidence.</td>
       </tr>
       <tr>
-        <th scope="row">Cross-Examination &amp; Listening<br>5 points</th>
-        <td><strong>5:</strong> Offers a thoughtful question or reasoned answer; engages accurately with opposing points and listens respectfully.</td>
-        <td><strong>4:</strong> Offers a relevant question or clear answer; shows attention to opposing arguments.</td>
-        <td><strong>3:</strong> Participates, but contributions are general, repetitive, or only partly relevant.</td>
-        <td><strong>2:</strong> Minimal contribution or little engagement with opposing reasoning.</td>
-        <td><strong>0–1:</strong> Little meaningful participation or repeated disruption.</td>
+        <th scope="row">
+          Rebuttal &amp; Closing
+          <span class="category-points">Team</span>
+        </th>
+        <td>☐ Answers key opposing claims and explains why the team’s case is stronger.</td>
+        <td>☐ Answers relevant opposing claims and makes a clear final case.</td>
+        <td>☐ Responds to some opposing points. The closing mostly summarizes.</td>
+        <td>☐ Gives a brief or general response to the opposing case.</td>
+        <td>☐ Offers little or no rebuttal or final case.</td>
+      </tr>
+      <tr>
+        <th scope="row">
+          Preparation &amp; Reflection
+          <span class="category-points">Individual</span>
+        </th>
+        <td>☐ Brings supported arguments for both sides and explains what influenced their vote.</td>
+        <td>☐ Prepares both sides and gives a specific reason for their vote. Some support is thin.</td>
+        <td>☐ Prepares both sides unevenly or gives a general explanation of their vote.</td>
+        <td>☐ Shows partial preparation or completes a brief reflection.</td>
+        <td>☐ Shows little or no preparation or reflection.</td>
+      </tr>
+      <tr>
+        <th scope="row">
+          Formal Speaking Role
+          <span class="category-points">Individual</span>
+        </th>
+        <td>☐ Speaks clearly in the assigned round and makes a focused contribution that advances the case.</td>
+        <td>☐ Completes the assigned role and communicates a clear point.</td>
+        <td>☐ Completes the assigned role. Some points are hard to follow.</td>
+        <td>☐ Speaks briefly or fulfills only part of the assigned role.</td>
+        <td>☐ Makes a minimal contribution or does not speak in a formal round.</td>
+      </tr>
+      <tr>
+        <th scope="row">
+          Cross-Examination
+          <span class="category-points">Individual</span>
+        </th>
+        <td>☐ Asks or answers a focused question with clear reasoning and shares speaking time.</td>
+        <td>☐ Asks or answers a relevant question and respects speaking turns.</td>
+        <td>☐ Participates. A question or response needs more focus or detail.</td>
+        <td>☐ Contributes briefly with limited connection to the exchange.</td>
+        <td>☐ Makes a minimal contribution or does not participate.</td>
       </tr>
     </tbody>
   </table>
-  <h2 class="dr-team">Team Performance — 10 Points</h2>
-  <table class="dr-team-table">
-    <thead>
-      <tr>
-        <th scope="col">Category</th>
-        <th scope="col">Excellent</th>
-        <th scope="col">Strong</th>
-        <th scope="col">Developing</th>
-        <th scope="col">Limited</th>
-        <th scope="col">Insufficient</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <th scope="row">Argument &amp; Evidence<br>5 points</th>
-        <td><strong>5:</strong> Coherent position; 2–3 developed arguments; credible sources identified; evidence clearly linked to claims.</td>
-        <td><strong>4:</strong> Clear position and relevant arguments; credible evidence with most connections explained.</td>
-        <td><strong>3:</strong> Understandable position; some arguments lack development, support, or explanation.</td>
-        <td><strong>2:</strong> Mainly assertions; weak evidence or little explanation of its relevance.</td>
-        <td><strong>0–1:</strong> No coherent case or little usable evidence.</td>
-      </tr>
-      <tr>
-        <th scope="row">Response &amp; Coordination<br>5 points</th>
-        <td><strong>5:</strong> Addresses key opposing points and explains why its case is stronger; coordinated sections, roles, and procedures.</td>
-        <td><strong>4:</strong> Relevant responses and effective teamwork; minor gaps in coordination or procedure.</td>
-        <td><strong>3:</strong> Some direct responses; repetition or missed points; uneven coordination.</td>
-        <td><strong>2:</strong> Few meaningful responses; disconnected sections or poorly coordinated roles.</td>
-        <td><strong>0–1:</strong> Little engagement with opposing arguments or substantial problems completing the debate.</td>
-      </tr>
-    </tbody>
-  </table>
-  <div class="dr-note">
-    <p><strong>Role expectations:</strong> <strong>Opening:</strong> Develop assigned arguments with evidence. <strong>Rebuttal:</strong> Respond to specific opposing claims. <strong>Closing:</strong> Compare both sides and explain why your case is stronger.</p>
-    <p><strong>Fair expectations:</strong> Quality matters more than speaking time. Notes are allowed. Nervousness, accent, or speaking style will not lower your grade when ideas are understandable. Follow the AI-use rules and disclose permitted assistance.</p>
-  </div>
-  <div class="dr-total">Total: ______ / 30</div>
-  <div class="dr-comments"><strong>Comments:</strong></div>
+  <div class="website-rubric-total">Total: ______ / 30</div>
+  <div class="website-rubric-feedback"><strong>Comments</strong></div>
 </div>
