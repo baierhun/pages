@@ -1,168 +1,403 @@
-## **Unit 1 Practice Test – Shapes and Properties**
+<div class="title">
+  <h1>Unit 1: Drawing with Shapes — Practice Test</h1>
+</div>
 
-### 1.
+**1.** Where is the point **(0, 0)** located on the canvas?
 
-What does `Circle(200, 150, 50)` do?
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> In the center of the canvas</td>
+<td><strong>B.</strong> In the top-left corner of the canvas</td>
+</tr>
+<tr>
+<td><strong>C.</strong> In the bottom-left corner of the canvas</td>
+<td><strong>D.</strong> In the top-right corner of the canvas</td>
+</tr>
+</table>
 
-* A. Draws a square at (200, 150) with size 50
-* B. Draws a circle with center at (200, 150) and radius 50
-* C. Changes the canvas background to blue
-* D. Draws a rectangle with width 200 and height 150
+**2.** Starting at the point **(100, 100)**, which point would be **to the right and down**?
 
----
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> (50, 50)</td>
+<td><strong>B.</strong> (150, 50)</td>
+</tr>
+<tr>
+<td><strong>C.</strong> (50, 150)</td>
+<td><strong>D.</strong> (150, 150)</td>
+</tr>
+</table>
 
-### 2.
+**3.** Which code draws a rectangle that is 100 pixels wide and 50 pixels tall?
 
-Which of the following is a required parameter when drawing a circle?
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">Circle(100, 50, 25)</span></td>
+<td><strong>B.</strong> <span class="answer-code">Rect(100, 50, 25, 100)</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">Rect(100, 50, 100, 50)</span></td>
+<td><strong>D.</strong> <span class="answer-code">Oval(100, 50, 100, 50)</span></td>
+</tr>
+</table>
 
-* A. `fill`
-* B. `centerX`
-* C. `opacity`
-* D. `border`
+**4.** Consider the following code.
 
----
+<pre class="answer-code-block">Circle(200, 150, 40)</pre>
 
-### 3.
+What does the **40** represent?
 
-How can you change the background color of the canvas?
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> The x-coordinate</td>
+<td><strong>B.</strong> The y-coordinate</td>
+</tr>
+<tr>
+<td><strong>C.</strong> The radius</td>
+<td><strong>D.</strong> The diameter</td>
+</tr>
+</table>
 
-* A. `Circle.fill = 'red'`
-* B. `app.background = 'skyBlue'`
-* C. `canvas.color = 'blue'`
-* D. `Rect(0, 0, 400, 400, fill='blue')`
+**5.** Which code would create a label displaying the word **"Hello"** at the point (200, 100)?
 
----
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">Label(200, 100, "Hello")</span></td>
+<td><strong>B.</strong> <span class="answer-code">Label("Hello", 200, 100)</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">Text("Hello", 200, 100)</span></td>
+<td><strong>D.</strong> <span class="answer-code">Label(100, 200, "Hello")</span></td>
+</tr>
+</table>
 
-### 4.
+<div class="break"></div>
 
-Which of these is the correct way to draw a star with multiple colors?
+**6.** Look at the drawing on the canvas. The rectangle overlaps the circle.
 
-```python
-Star(200, 150, 50, 5, roundness=50, fill=...)
-```
+<img src="./overlappingQ1.png" class="test-image" alt="A rectangle and a circle overlap on the canvas.">
 
-* A. `fill='red'`
-* B. `fill=gradient('red', 'yellow')`
-* C. `color='blue'`
-* D. `opacity=100`
+Which statement is **true** about the drawing?
 
----
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> The rectangle must have been drawn before the circle.</td>
+<td><strong>B.</strong> The circle must have been drawn before the rectangle.</td>
+</tr>
+<tr>
+<td><strong>C.</strong> The order the shapes were drawn does not affect which one appears in front.</td>
+<td><strong>D.</strong> Rectangles are always drawn in front of circles.</td>
+</tr>
+</table>
 
-### 5.
+**7.** What does the **opacity** property control?
 
-Which property makes a shape partially transparent?
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> How large the shape is</td>
+<td><strong>B.</strong> How see-through the shape is</td>
+</tr>
+<tr>
+<td><strong>C.</strong> How thick the shape's border is</td>
+<td><strong>D.</strong> How far the shape is rotated</td>
+</tr>
+</table>
 
-* A. `borderWidth`
-* B. `opacity`
-* C. `fill`
-* D. `rotateAngle`
+**8.** Consider the following code.
 
----
+<pre class="answer-code-block">Rect(50, 75, 120, 60, fill='blue')</pre>
 
-### 6.
+Where does the rectangle begin by default?
 
-What data type are the `size` and `font` properties for a Label?
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> At its center, (50, 75)</td>
+<td><strong>B.</strong> At its bottom-left corner, (50, 75)</td>
+</tr>
+<tr>
+<td><strong>C.</strong> At its top-left corner, (50, 75)</td>
+<td><strong>D.</strong> At its top-right corner, (50, 75)</td>
+</tr>
+</table>
 
-* A. Boolean and Number
-* B. Number and String
-* C. String and Boolean
-* D. Integer and List
+<div class="break"></div>
 
----
+**9.** Which optional property would you use to change the color **inside** a shape?
 
-### 7.
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">border</span></td>
+<td><strong>B.</strong> <span class="answer-code">opacity</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">fill</span></td>
+<td><strong>D.</strong> <span class="answer-code">borderWidth</span></td>
+</tr>
+</table>
 
-Which of the following Label properties require boolean values?
+**10.** You are using the Inspector to figure out how a drawing was created. The Inspector shows several circles with different radii. What is the best way to determine which radius belongs to which circle?
 
-* A. `size` and `font`
-* B. `bold` and `italic`
-* C. `centerX` and `centerY`
-* D. `rotateAngle` and `opacity`
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> The largest radius always belongs to the first circle drawn.</td>
+<td><strong>B.</strong> The radius values are listed in the same order that the shapes were drawn.</td>
+</tr>
+<tr>
+<td><strong>C.</strong> The radius values are listed from smallest to largest.</td>
+<td><strong>D.</strong> The radius always belongs to the shape closest to the mouse.</td>
+</tr>
+</table>
 
----
+**11.** Consider the following code.
 
-### 8.
+<pre class="answer-code-block">Circle(200, 150, 50)</pre>
 
-Which shapes can have a `border`?
+What does this code do?
 
-* A. Circle, Oval, Rect
-* B. Line and Label
-* C. Only Labels
-* D. Lines and Circles
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> Draws a square at (200, 150) with size 50</td>
+<td><strong>B.</strong> Draws a circle with center at (200, 150) and radius 50</td>
+</tr>
+<tr>
+<td><strong>C.</strong> Changes the canvas background to blue</td>
+<td><strong>D.</strong> Draws a rectangle with width 200 and height 150</td>
+</tr>
+</table>
 
----
+**12.** Which of the following is a required parameter when drawing a circle?
 
-### 9.
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">fill</span></td>
+<td><strong>B.</strong> <span class="answer-code">centerX</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">opacity</span></td>
+<td><strong>D.</strong> <span class="answer-code">border</span></td>
+</tr>
+</table>
 
-What does `Rect(100, 150, 200, 50, opacity=50)` do?
+**13.** Which line of code sets the canvas background property?
 
-* A. Draws a rectangle that is fully opaque
-* B. Draws a rectangle that is partially transparent
-* C. Draws a rectangle with no color
-* D. Draws a rectangle with dashed border
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">Circle.fill = 'red'</span></td>
+<td><strong>B.</strong> <span class="answer-code">app.background = 'skyBlue'</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">canvas.color = 'blue'</span></td>
+<td><strong>D.</strong> <span class="answer-code">Rect(0, 0, 400, 400, fill='blue')</span></td>
+</tr>
+</table>
 
----
+<div class="break"></div>
 
-### 10.
+**14.** Which argument goes in the blank to give the star a red-to-yellow gradient?
 
-Which property only affects the border and does **not** apply to labels?
+<pre class="answer-code-block">Star(200, 150, 50, 5, roundness=50, _____)</pre>
 
-* A. `opacity`
-* B. `dashes`
-* C. `rotateAngle`
-* D. `fill`
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">fill='red'</span></td>
+<td><strong>B.</strong> <span class="answer-code">fill=gradient('red', 'yellow')</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">color='blue'</span></td>
+<td><strong>D.</strong> <span class="answer-code">opacity=100</span></td>
+</tr>
+</table>
 
----
+**15.** Which property makes a shape partially transparent?
 
-### 11.
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">borderWidth</span></td>
+<td><strong>B.</strong> <span class="answer-code">opacity</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">fill</span></td>
+<td><strong>D.</strong> <span class="answer-code">rotateAngle</span></td>
+</tr>
+</table>
 
-Which of the following is **false** about shapes?
+**16.** What data types are used for a label's **size** and **font** properties, in that order?
 
-* A. Shapes are drawn in layers; earlier shapes appear behind later shapes
-* B. `centerX` and `centerY` set the vertical and horizontal positions of a shape
-* C. Lines have a `border` property
-* D. Colors must always be in quotes
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> Boolean and number</td>
+<td><strong>B.</strong> Number and string</td>
+</tr>
+<tr>
+<td><strong>C.</strong> String and boolean</td>
+<td><strong>D.</strong> Integer and list</td>
+</tr>
+</table>
 
----
+**17.** Which label properties require boolean values?
 
-### 12.
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">size</span> and <span class="answer-code">font</span></td>
+<td><strong>B.</strong> <span class="answer-code">bold</span> and <span class="answer-code">italic</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">centerX</span> and <span class="answer-code">centerY</span></td>
+<td><strong>D.</strong> <span class="answer-code">rotateAngle</span> and <span class="answer-code">opacity</span></td>
+</tr>
+</table>
 
-What does `None` mean when used as a property value?
+**18.** Which shapes can have a **border**?
 
-* A. The default value is used
-* B. The property is ignored
-* C. The shape will automatically be deleted
-* D. The shape will become a circle
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> Circle, Oval, and Rect</td>
+<td><strong>B.</strong> Line and Label</td>
+</tr>
+<tr>
+<td><strong>C.</strong> Only labels</td>
+<td><strong>D.</strong> Lines and circles</td>
+</tr>
+</table>
 
----
+<div class="break"></div>
 
-### 13.
+**19.** Consider the following code.
 
-What is the special property used to make a line thicker?
+<pre class="answer-code-block">Rect(100, 150, 200, 50, opacity=50)</pre>
 
-* A. `lineWidth`
-* B. `borderWidth`
-* C. `opacity`
-* D. `roundness`
+What does this code do?
 
----
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> Draws a rectangle that is fully opaque</td>
+<td><strong>B.</strong> Draws a rectangle that is partially transparent</td>
+</tr>
+<tr>
+<td><strong>C.</strong> Draws a rectangle with no color</td>
+<td><strong>D.</strong> Draws a rectangle with a dashed border</td>
+</tr>
+</table>
 
-### 14.
+**20.** A circle already has a border. Which property can you set to `True` to make that border dashed?
 
-Which code draws an oval at (100, 140) with width 150 and height 250?
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">opacity</span></td>
+<td><strong>B.</strong> <span class="answer-code">dashes</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">rotateAngle</span></td>
+<td><strong>D.</strong> <span class="answer-code">fill</span></td>
+</tr>
+</table>
 
-* A. `Oval(100, 140, 150, 250)`
-* B. `Rect(100, 140, 150, 250)`
-* C. `Circle(100, 140, 150, 250)`
-* D. `Line(100, 140, 150, 250)`
+**21.** Which statement about shapes is **false**?
 
----
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> Earlier shapes are drawn behind later shapes.</td>
+<td><strong>B.</strong> <span class="answer-code">centerX</span> gives the horizontal position, and <span class="answer-code">centerY</span> gives the vertical position.</td>
+</tr>
+<tr>
+<td><strong>C.</strong> Lines have a <span class="answer-code">border</span> property.</td>
+<td><strong>D.</strong> A color name such as <span class="answer-code">'red'</span> is written in quotes.</td>
+</tr>
+</table>
 
-### 15.
+**22.** What does setting a shape's **fill** to `None` do?
 
-What is the correct way to rotate a shape?
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> Uses the default fill color</td>
+<td><strong>B.</strong> Leaves the inside of the shape unfilled</td>
+</tr>
+<tr>
+<td><strong>C.</strong> Deletes the shape</td>
+<td><strong>D.</strong> Changes the shape into a circle</td>
+</tr>
+</table>
 
-* A. `rotate=45`
-* B. `rotateAngle=45`
-* C. `rotation=45`
-* D. `angle=45`
+**23.** Which property would you use to make a line thicker?
+
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">lineWidth</span></td>
+<td><strong>B.</strong> <span class="answer-code">borderWidth</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">opacity</span></td>
+<td><strong>D.</strong> <span class="answer-code">roundness</span></td>
+</tr>
+</table>
+
+**24.** Which code draws an oval centered at **(100, 140)** with a width of 150 and a height of 250?
+
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">Oval(100, 140, 150, 250)</span></td>
+<td><strong>B.</strong> <span class="answer-code">Rect(100, 140, 150, 250)</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">Circle(100, 140, 150, 250)</span></td>
+<td><strong>D.</strong> <span class="answer-code">Line(100, 140, 150, 250)</span></td>
+</tr>
+</table>
+
+<div class="break"></div>
+
+**25.** Which argument rotates a shape by 45 degrees?
+
+<table class="mcq-choices">
+<tr>
+<td><strong>A.</strong> <span class="answer-code">rotate=45</span></td>
+<td><strong>B.</strong> <span class="answer-code">rotateAngle=45</span></td>
+</tr>
+<tr>
+<td><strong>C.</strong> <span class="answer-code">rotation=45</span></td>
+<td><strong>D.</strong> <span class="answer-code">angle=45</span></td>
+</tr>
+</table>
+
+**26.** Digital Footprint. Give one example of something you choose to share online and one example of data a website might collect about you while you browse. Explain why one of these might matter to you later.
+
+<div style="height: 1.3in;"></div>
+
+**27.** Password Safety. A friend uses the same password for their school account, email, and favorite game. Explain what could happen if someone finds out that password. What would you suggest your friend do differently?
+
+<div style="height: 1.3in;"></div>
+
+**28.** Phishing and Identity Theft. You get a text that looks like it’s from a delivery company. It says your package is on hold and asks you to enter your name, address, and credit card number to pay a small fee. How could someone use that information to commit identity theft? How could you check whether the delivery problem is real without clicking the link?
+
+<div style="height: 1.3in;"></div>
+
+<div>
+  <h3>Answer Key</h3>
+  <ol class="answer-key" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem 1rem; list-style: decimal inside; padding-left: 0;">
+    <li><strong>B</strong></li>
+    <li><strong>D</strong></li>
+    <li><strong>C</strong></li>
+    <li><strong>C</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>C</strong></li>
+    <li><strong>C</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>A</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>C</strong></li>
+    <li><strong>B</strong></li>
+    <li><strong>A</strong></li>
+    <li><strong>A</strong></li>
+    <li><strong>B</strong></li>
+  </ol>
+</div>

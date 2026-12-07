@@ -16,6 +16,7 @@
 * [Coding Challenge](unit1/codingChallenge)
 * [Practice Test](unit1/practiceTest)
 * [Practice Test Answers](unit1/practiceTestAnswers)
+* [Social Sleuth](unit1/socialSleuth/index.html)
 
 ### Unit 2
 * [Exercises](unit2/exercises)
