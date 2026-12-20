@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strings Practice</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../apcsa/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">AP Computer Science A · Unit 3</div>
+<h1 id="strings-practice">Strings Practice</h1>
+<p>Complete the following scenarios in problem set 3. Use a new file for each scenario.</p>
+<h3 id="closed_lock_with_key-1-secret-code-breaker">🔐 1. Secret Code Breaker</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String code = &quot;X7BLUE42CAT9&quot;;</code></pre>
+<ul>
+<li>Find and store the length of the code.</li>
+<li>Extract <code>"BLUE"</code> and store it in a String variable.</li>
+<li>Extract <code>"CAT"</code> and store it in a String variable.</li>
+<li>Find and store the position where <code>"42"</code> begins.</li>
+</ul>
+<hr />
+<h3 id="detective-2-whats-my-username">🕵️ 2. What's My Username?</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String email = &quot;steve.jobs@apple.com&quot;;</code></pre>
+<ul>
+<li>Find the position of the <code>@</code>.</li>
+<li>Extract the username (<code>"steve.jobs"</code>).</li>
+<li>Extract the domain (<code>"apple.com"</code>).</li>
+<li>Change the email to a different email address and make sure your code still works.</li>
+</ul>
+<hr />
+<h3 id="jigsaw-3-word-detective">🧩 3. Word Detective</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String word1 = &quot;elephant&quot;;
+String word2 = &quot;elephantine&quot;;</code></pre>
+<ul>
+<li>Determine whether the two words are exactly equal.</li>
+<li>Find the length of each word.</li>
+<li>Compare the two words alphabetically.</li>
+<li>Determine which word comes first alphabetically.</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+<h3 id="video_game-4-character-name-generator">🎮 4. Character Name Generator</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String name = &quot;Taylor Swift&quot;;</code></pre>
+<ul>
+<li>Find the position of the space.</li>
+<li>Extract the first name.</li>
+<li>Extract the last name.</li>
+<li>Create a username using the first name, a period, and the last name.</li>
+<li>Create another username using the first letter of the first name followed by the last name.</li>
+</ul>
+<p>Example:</p>
+<pre class="text"><code>tSwift</code></pre>
+<hr />
+<h3 id="trophy-5-high-score-leaderboard">🏆 5. High Score Leaderboard</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String player1 = &quot;Mario&quot;;
+String player2 = &quot;Luigi&quot;;</code></pre>
+<ul>
+<li>Compare the two player names alphabetically.</li>
+<li>Determine which player should appear first on an alphabetical leaderboard.</li>
+<li>Store your result in a <code>boolean</code> variable.</li>
+<li>Change the player names and make sure your code still works.</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+<h3 id="key-6-password-validator">🔑 6. Password Validator</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String password = &quot;Tiger2026!&quot;;</code></pre>
+<p>Check the password for the following:</p>
+<ul>
+<li>The password is at least 8 characters long.</li>
+<li>The password contains <code>"2026"</code>.</li>
+<li>The password contains <code>"!"</code>.</li>
+<li>The password is not exactly <code>"password"</code>.</li>
+</ul>
+<hr />
+<h3 id="detective-7-hidden-message">🕵️ 7. Hidden Message</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String message = &quot;The secret word is BANANA. Do not tell anyone.&quot;;</code></pre>
+<ul>
+<li>Find the position where <code>"BANANA"</code> begins.</li>
+<li>Extract the secret word.</li>
+<li>Find the length of the secret word.</li>
+<li>Create a <code>String</code> variable called <code>guess</code> containing <code>"BANANA"</code>.</li>
+<li>Determine whether the guess is correct.</li>
+</ul>
+<hr />
+<h3 id="pirate_flag-8-pirate-treasure-map">🏴‍☠️ 8. Pirate Treasure Map</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String map = &quot;NORTH-EAST-TREASURE-CAVE&quot;;</code></pre>
+<p>Extract each piece of information from the map:</p>
+<ul>
+<li><code>"NORTH"</code></li>
+<li><code>"EAST"</code></li>
+<li><code>"TREASURE"</code></li>
+<li><code>"CAVE"</code></li>
+</ul>
+<p>Use <code>indexOf()</code> and <code>substring()</code> to find the locations of the different pieces rather than hard-coding the positions.</p>
+<hr />
+<h3 id="robot-9-chatbot-response">🤖 9. Chatbot Response</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String message = &quot;I want to order pizza&quot;;</code></pre>
+<ul>
+<li>Determine whether the message contains <code>"pizza"</code>.</li>
+<li>Determine whether the message contains <code>"burger"</code>.</li>
+<li>Create a <code>boolean</code> that determines whether the message contains either <code>"pizza"</code> or <code>"burger"</code>.</li>
+<li>Test your program with several different messages.</li>
+</ul>
+<p>Try:</p>
+<pre class="text"><code>I want pizza
+Do you have burgers?
+I would like a salad
+What time do you close?</code></pre>
+<hr />
+<h3 id="clapper-10-movie-rating-challenge">🎬 10. Movie Rating Challenge</h3>
+<p>Create a program using:</p>
+<pre class="java"><code>String movie1 = &quot;Avatar&quot;;
+String movie2 = &quot;Avengers&quot;;</code></pre>
+<ul>
+<li>Extract the first three characters of each movie title.</li>
+<li>Determine whether the first three characters are equal.</li>
+<li>Compare the complete movie titles alphabetically.</li>
+<li>Determine which movie comes first alphabetically.</li>
+<li>Test your program with different movie titles.</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+</main>
+
+</body></html>

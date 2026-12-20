@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🟡 Assignment: Star Wars App – Enhancements</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h1 id="yellow_circle-assignment-star-wars-app--enhancements">🟡 Assignment: Star Wars App – Enhancements</h1>
+<p>You’ve already explored an app using Lanterna that fetches Star Wars characters from the SWAPI. Now it’s time to improve performance and add deeper functionality.</p>
+<hr />
+<h2 id="dart-objective">🎯 Objective</h2>
+<p>Enhance your application by:</p>
+<ul>
+<li>Reducing lag with caching</li>
+<li>Adding a detailed view for each character</li>
+<li>Fetching related data (planet names instead of URLs)</li>
+</ul>
+<hr />
+<h2 id="white_check_mark-tasks">✅ Tasks</h2>
+<h3 id="1-add-basic-caching-performance-improvement"><strong>1. Add Basic Caching (Performance Improvement)</strong></h3>
+<p>Right now, your app makes repeated API calls, which causes lag.</p>
+<p><strong>Your task:</strong></p>
+<ul>
+<li>Add a simple in-memory cache to store API responses</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>Cache results from API calls (e.g., people, planets)</li>
+<li>If data has already been fetched, return it from the cache instead of calling the API again</li>
+<li>You can simply store the data in an instance variable.</li>
+</ul>
+<p><strong>Goal:</strong> Your app should feel noticeably faster when reopening data.</p>
+<hr />
+<h3 id="2-create-a-person-detail-page"><strong>2. Create a Person Detail Page</strong></h3>
+<p>We want to view more information about a character when selected.</p>
+<h4 id="wrench-create-a-new-window">🔧 Create a New Window</h4>
+<ul>
+<li>File name: <code>PersonWindow</code></li>
+<li>Location: <code>ui/windows</code></li>
+</ul>
+<h4 id="-display-the-following">🖥 Display the Following:</h4>
+<ul>
+<li>Name</li>
+<li>Homeworld (for now, this will still be a URL)</li>
+<li>Birth year</li>
+</ul>
+<h4 id="link-add-navigation">🔗 Add Navigation</h4>
+<ul>
+<li><p>When the user selects (clicks) a character from the list:</p>
+<ul>
+<li>Open the <code>PersonWindow</code></li>
+<li>Pass the selected <code>Person</code> into the window</li>
+</ul></li>
+</ul>
+<p><strong>Hint:</strong> You’ll likely modify your existing list UI to add a click handler or selection listener.</p>
+<hr />
+<h3 id="3-replace-planet-url-with-planet-name"><strong>3. Replace Planet URL with Planet Name</strong></h3>
+<p>Right now, you're displaying a URL for the homeworld. Let’s fix that.</p>
+<h4 id="wrench-step-1-create-a-planet-record">🔧 Step 1: Create a <code>Planet</code> Record</h4>
+<p>Create a new record to represent a planet.</p>
+<p>Include all fields from the planet endpoint</p>
+<hr />
+<h4 id="wrench-step-2-create-planetservice">🔧 Step 2: Create <code>PlanetService</code></h4>
+<p>Create a new service class to fetch planet data.</p>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li><p>Method: <code>getPlanet</code></p></li>
+<li><p>This method should:</p>
+<ul>
+<li>Make an API call to the given URL</li>
+<li>Parse the response</li>
+<li>Return a <code>Planet</code></li>
+</ul></li>
+</ul>
+<hr />
+<h4 id="wrench-step-3-use-the-service-in-personwindow">🔧 Step 3: Use the Service in <code>PersonWindow</code></h4>
+<ul>
+<li><p>Add <code>PlanetService</code> to your <code>PersonWindow</code></p></li>
+<li><p>Use the person’s homeworld URL to:</p>
+<ul>
+<li>Fetch the planet</li>
+<li>Display the <strong>planet’s name</strong> instead of the URL</li>
+</ul></li>
+</ul>
+<hr />
+<h3 id="bulb-final-result">💡 Final Result</h3>
+<p>When your app is complete:</p>
+<ul>
+<li>Selecting a character opens a new window with details</li>
+<li>The homeworld displays a <strong>planet name</strong>, not a URL</li>
+<li>The app runs faster due to caching</li>
+</ul>
+<hr />
+
+</main>
+
+</body></html>

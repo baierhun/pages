@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arduino Study Guide: Inputs and Outputs</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions · Unit 2</div>
+<h1 id="arduino-study-guide-inputs-and-outputs">Arduino Study Guide: Inputs and Outputs</h1>
+<h2 id="1-digital-read-and-digital-write">1. Digital Read and Digital Write</h2>
+<p><strong>Digital</strong> means there are only two possible states:</p>
+<ul>
+<li><strong>HIGH</strong> = ______ V</li>
+<li><strong>LOW</strong> = ______ V</li>
+</ul>
+<h3 id="digitalread"><code>digitalRead()</code></h3>
+<p><code>digitalRead()</code> is used to <strong>read</strong> a digital ______ from a pin.</p>
+<p>A digital input can be:</p>
+<ul>
+<li>HIGH</li>
+<li></li>
+</ul>
+<p>Example:</p>
+<pre class="cpp"><code>int buttonState = digitalRead(2);</code></pre>
+<p>This reads the value from pin ______ and stores it in <code>buttonState</code>.</p>
+<p><strong>Think:</strong> <code>digitalRead()</code> = Arduino is ______ something.</p>
+<hr />
+<h3 id="digitalwrite"><code>digitalWrite()</code></h3>
+<p><code>digitalWrite()</code> is used to ______ a digital output pin HIGH or LOW.</p>
+<p>Example:</p>
+<pre class="cpp"><code>digitalWrite(13, HIGH);</code></pre>
+<p>This sets pin 13 to ______.</p>
+<p>Example:</p>
+<pre class="cpp"><code>digitalWrite(13, LOW);</code></pre>
+<p>This sets pin 13 to ______.</p>
+<p><strong>Think:</strong> <code>digitalWrite()</code> = Arduino is ______ something.</p>
+<div class="break"></div>
+
+<h2 id="2-leds">2. LEDs</h2>
+<p>An LED is a component that produces ______ when current flows through it.</p>
+<p>An LED has two legs:</p>
+<ul>
+<li><strong>Anode</strong> = ______ leg</li>
+<li><strong>Cathode</strong> = ______ leg</li>
+</ul>
+<p>The LED should normally be connected with a ______ resistor to limit the current.</p>
+<p>A typical LED circuit looks like:</p>
+<pre class="text"><code>Arduino pin → resistor → LED → GND</code></pre>
+<p>The LED turns on when the Arduino pin is set to:</p>
+<p><strong>HIGH / LOW</strong></p>
+<p>The LED turns off when the Arduino pin is set to:</p>
+<p><strong>HIGH / LOW</strong></p>
+<h3 id="important">Important</h3>
+<p>Current needs a complete ______ for the LED to work.</p>
+<hr />
+<h2 id="3-push-buttons">3. Push Buttons</h2>
+<p>A push button is an example of a digital ______.</p>
+<p>The Arduino can use <code>digitalRead()</code> to determine whether the button is pressed.</p>
+<p>For example:</p>
+<pre class="cpp"><code>int button = digitalRead(2);</code></pre>
+<p>The Arduino is reading pin ______.</p>
+<p>A common button circuit uses:</p>
+<ul>
+<li>5V</li>
+<li>a button</li>
+<li>a ______ resistor</li>
+<li>GND</li>
+<li>an Arduino input pin</li>
+</ul>
+<div class="break"></div>
+
+<h2 id="4-pull-down-resistors">4. Pull-Down Resistors</h2>
+<p>A pull-down resistor makes sure an input has a known value when the button is ______.</p>
+<p>Without a pull-down resistor, the input can be <strong>floating</strong>, which means the Arduino may read unpredictable ______ and ______ values.</p>
+<p>A pull-down resistor connects the input pin to:</p>
+<p><strong>5V / GND</strong></p>
+<p>When the button is not pressed, the input reads:</p>
+<p><strong>HIGH / LOW</strong></p>
+<p>When the button is pressed, the input reads:</p>
+<p><strong>HIGH / LOW</strong></p>
+<h3 id="remember">Remember</h3>
+<p><strong>Pull-down → pulls the input toward ______.</strong></p>
+<hr />
+<h2 id="5-analog-read">5. Analog Read</h2>
+<p>Unlike a digital input, an analog input can measure a ______ range of values.</p>
+<p><code>analogRead()</code> is commonly used with sensors and a ______.</p>
+<p>Example:</p>
+<pre class="cpp"><code>int value = analogRead(A0);</code></pre>
+<p>This reads the analog value from pin ______.</p>
+<p>On many Arduino boards, <code>analogRead()</code> returns a value from:</p>
+<p><strong>0 to ______</strong></p>
+<p>A reading of 0 represents approximately ______ volts.</p>
+<p>A reading near the maximum represents approximately ______ volts.</p>
+<p><strong>Think:</strong> <code>analogRead()</code> = Arduino is ______ a variable voltage.</p>
+<div class="break"></div>
+
+<h2 id="6-potentiometers">6. Potentiometers</h2>
+<p>A potentiometer is a variable ______.</p>
+<p>Turning the knob changes the resistance and therefore changes the ______ at the middle pin.</p>
+<p>The Arduino can use <code>analogRead()</code> to measure this changing voltage.</p>
+<p>Example:</p>
+<pre class="cpp"><code>int value = analogRead(A0);</code></pre>
+<p>If you turn the potentiometer, the value returned by <code>analogRead()</code> should ______.</p>
+<h2 id="7-analog-write">7. Analog Write</h2>
+<p><code>analogWrite()</code> is used to control the ______ of an output.</p>
+<p>On many Arduino boards, <code>analogWrite()</code> uses a technique called ______ to rapidly turn a digital signal on and off.</p>
+<p>The value used with <code>analogWrite()</code> is commonly from:</p>
+<p><strong>0 to ______</strong></p>
+<p>Example:</p>
+<pre class="cpp"><code>analogWrite(9, 255);</code></pre>
+<p>This produces the ______ output level. For example:</p>
+<pre class="cpp"><code>analogWrite(9, 0);</code></pre>
+<p>This produces the ______ output level.</p>
+<p>A value between 0 and 255 produces an output somewhere ______.</p>
+<h3 id="led-brightness">LED Brightness</h3>
+<p>For an LED:</p>
+<pre class="cpp"><code>analogWrite(9, 50);</code></pre>
+<p>would make the LED ______ than:</p>
+<pre class="cpp"><code>analogWrite(9, 200);</code></pre>
+<div class="break"></div>
+
+<h2 id="8-digital-vs-analog">8. Digital vs. Analog</h2>
+<p>Complete the table.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Function</th>
+<th>Reads/Writes</th>
+<th>Type</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>digitalRead()</code></td>
+<td>______</td>
+<td>Digital</td>
+<td>Button</td>
+</tr>
+<tr class="even">
+<td><code>digitalWrite()</code></td>
+<td>______</td>
+<td>Digital</td>
+<td>LED</td>
+</tr>
+<tr class="odd">
+<td><code>analogRead()</code></td>
+<td>______</td>
+<td>Analog</td>
+<td>Potentiometer</td>
+</tr>
+<tr class="even">
+<td><code>analogWrite()</code></td>
+<td>______</td>
+<td>PWM output</td>
+<td>LED</td>
+</tr>
+</tbody>
+</table>
+<h3 id="easy-way-to-remember">Easy way to remember</h3>
+<p><strong>Read = Arduino gets information.</strong></p>
+<p><strong>Write = Arduino ______ information.</strong></p>
+<p><strong>Digital = ______ choices.</strong></p>
+<p><strong>Analog = a ______ range of values.</strong></p>
+<hr />
+<h2 id="9-passive-buzzers">9. Passive Buzzers</h2>
+<p>A <strong>passive buzzer</strong> needs a rapidly changing electrical signal to produce a ______.</p>
+<p>Unlike an active buzzer, a passive buzzer can produce different ______.</p>
+<p>The Arduino can use the <code>tone()</code> function to play a frequency.</p>
+<p>Example:</p>
+<pre class="cpp"><code>tone(8, 440);</code></pre>
+<p>This plays a tone on pin ______ at a frequency of ______ Hz.</p>
+<p>A higher frequency produces a ______ pitch.</p>
+<p>A lower frequency produces a ______ pitch.</p>
+<p>To stop the tone:</p>
+<pre class="cpp"><code>noTone(8);</code></pre>
+<p>The number <code>8</code> tells Arduino which ______ the buzzer is connected to.</p>
+<div class="break"></div>
+
+<h2 id="10-key-vocabulary">10. Key Vocabulary</h2>
+<p>Fill in each blank.</p>
+<p><strong>Digital:</strong> Has ______ possible states.</p>
+<p><strong>HIGH:</strong> Approximately ______ V.</p>
+<p><strong>LOW:</strong> Approximately ______ V.</p>
+<p><strong>Input:</strong> Something the Arduino ______.</p>
+<p><strong>Output:</strong> Something the Arduino ______.</p>
+<p><strong>LED:</strong> Produces ______.</p>
+<p><strong>Push button:</strong> A digital ______.</p>
+<p><strong>Pull-down resistor:</strong> Connects an input toward ______.</p>
+<p><strong>Potentiometer:</strong> A variable ______.</p>
+<p><strong>PWM:</strong> Rapidly switches an output ______ and ______ to simulate different output levels.</p>
+<p><strong>Passive buzzer:</strong> Can produce different ______.</p>
+<p><strong>Frequency:</strong> Measured in ______ and determines the pitch of a buzzer.</p>
+<hr />
+<h2 id="quick-review">Quick Review</h2>
+<ol type="1">
+<li><p>Which function reads a button? <code>________________________</code></p></li>
+<li><p>Which function turns an LED on or off? <code>________________________</code></p></li>
+<li><p>Which function reads a potentiometer? <code>________________________</code></p></li>
+<li><p>Which function can control LED brightness? <code>________________________</code></p></li>
+<li><p>Why does a button circuit need a pull-down resistor? <code>____________________________________________</code></p></li>
+<li><p>Where does a pull-down resistor connect the input? <code>____________________________________________</code></p></li>
+<li><p>What happens to the analog reading when you turn a potentiometer? <code>____________________________________________</code></p></li>
+<li><p>What does <code>tone(8, 440)</code> do? <code>____________________________________________</code></p></li>
+<li><p>What happens to the pitch when frequency increases? <code>____________________________________________</code></p></li>
+<li><p>Why does an LED need a resistor? <code>____________________________________________</code></p></li>
+</ol>
+
+</main>
+
+</body></html>

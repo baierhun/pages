@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🌐 Web Dev Tools &amp; HTTP Basics – Guided Notes</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h1 id="globe_with_meridians-web-dev-tools--http-basics--guided-notes">🌐 Web Dev Tools &amp; HTTP Basics – Guided Notes</h1>
+<h2 id="mag-part-1-exploring-a-website">🔍 Part 1: Exploring a Website</h2>
+<p>Go to: <strong>github.com</strong></p>
+<h3 id="step-1-open-developer-tools">Step 1: Open Developer Tools</h3>
+<p>Right click → <strong>__________</strong></p>
+<hr />
+<h2 id="bricks-tabs-overview">🧱 Tabs Overview</h2>
+<h3 id="elements-tab">Elements Tab</h3>
+<ul>
+<li>Shows the __________ of the webpage</li>
+<li>Written in: __________</li>
+</ul>
+<hr />
+<h3 id="sources-tab">Sources Tab</h3>
+<ul>
+<li>Contains the __________ files for the webpage</li>
+</ul>
+<h4 id="the-3-parts-of-a-webpage">The 3 Parts of a Webpage:</h4>
+<ol type="1">
+<li>Structure → __________</li>
+<li>Appearance (look) → __________</li>
+<li>Functionality → __________</li>
+</ol>
+<p>👉 Browsers only understand: __________</p>
+<hr />
+<h3 id="console-tab">Console Tab</h3>
+<ul>
+<li>Acts as a __________ interpreter</li>
+<li>Similar to the __________ console you have used before</li>
+</ul>
+<hr />
+<h3 id="network-tab">Network Tab</h3>
+<ul>
+<li>Shows all __________ made by the page</li>
+</ul>
+<h2 id="globe_with_meridians-part-2-network-requests">🌐 Part 2: Network Requests</h2>
+<h3 id="inspecting-a-request">Inspecting a Request</h3>
+<h4 id="response-tab">Response Tab</h4>
+<ul>
+<li><p>Contains the __________ of the page</p></li>
+<li><p>In the <code>&lt;head&gt;</code> section you will find:</p>
+<ul>
+<li>__________ files</li>
+<li>__________ files</li>
+</ul></li>
+</ul>
+<hr />
+<h3 id="other-tabs-to-explore">Other Tabs to Explore:</h3>
+<ul>
+<li>Preview: shows __________</li>
+<li>Response: shows raw __________</li>
+<li>Cookies: shows __________</li>
+</ul>
+<hr />
+<h2 id="cookie-cookies">🍪 Cookies</h2>
+<h3 id="what-are-cookies">What are cookies?</h3>
+<ul>
+<li>Set by the __________</li>
+</ul>
+<h3 id="why-do-we-need-them">Why do we need them?</h3>
+<ul>
+<li>HTTP is __________</li>
+<li>This means: → Each request has __________ memory</li>
+</ul>
+<hr />
+<h3 id="important-idea">Important Idea:</h3>
+<p>The server treats every request __________</p>
+<hr />
+<h3 id="if-the-server-needs-information-it-must-be">If the server needs information, it must be:</h3>
+<ul>
+<li>Included in the __________</li>
+</ul>
+<p>Examples:</p>
+<ul>
+<li>__________ (logging in)</li>
+<li>__________ (preferences)</li>
+</ul>
+<hr />
+<h3 id="cookie-behavior">Cookie Behavior</h3>
+<ul>
+<li>Cookies are sent with __________ request</li>
+<li>Only sent to the __________ that created them</li>
+<li>Each cookie stores __________ value</li>
+</ul>
+<hr />
+<h2 id="mailbox_with_mail-headers-tab">📬 Headers Tab</h2>
+<p>We use this to understand how to make requests.</p>
+<h3 id="key-information">Key Information:</h3>
+<ul>
+<li>Request URL → Where the request is __________</li>
+<li>Status Code → How the request __________</li>
+<li>Request Method → What type of request was __________</li>
+</ul>
+<hr />
+<h2 id="bar_chart-status-codes">📊 Status Codes</h2>
+<p>HTTP status codes range from: __________ to __________</p>
+<p>👉 What do these mean?</p>
+<ul>
+<li>200 → __________</li>
+<li>404 → __________</li>
+<li>500 → __________</li>
+</ul>
+<hr />
+<h2 id="arrows_counterclockwise-http-methods">🔄 HTTP Methods</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>GET</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>POST</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>PUT</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>DELETE</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="link-url-breakdown">🔗 URL Breakdown</h2>
+<p>Example: <code>https://api.google.com:443/calendar?q=pizza</code></p>
+<h3 id="parts-of-a-url">Parts of a URL:</h3>
+<ul>
+<li>Protocol → __________</li>
+<li>Subdomain → __________</li>
+<li>Second-level domain → __________</li>
+<li>Top-level domain → __________</li>
+<li>Port → __________</li>
+<li>Path → __________</li>
+<li>Query parameter → __________</li>
+</ul>
+<hr />
+<h3 id="query-parameters">Query Parameters</h3>
+<ul>
+<li>Start with: __________</li>
+<li>Used to: __________</li>
+</ul>
+<p>Example:</p>
+<pre><code>?q=pizza</code></pre>
+<p>👉 What is the key? __________ 👉 What is the value? __________</p>
+<hr />
+<h2 id="brain-quick-reflection">🧠 Quick Reflection</h2>
+<ol type="1">
+<li><p>Why does HTTP need cookies? → __________________________________________</p></li>
+<li><p>What 3 pieces of information do you need to make a request? → __________________________________________ → __________________________________________ → __________________________________________</p></li>
+<li><p>What happens if a request does NOT include needed information? → __________________________________________</p></li>
+</ol>
+
+</main>
+
+</body></html>

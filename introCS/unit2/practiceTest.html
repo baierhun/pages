@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 Practice Test</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../introCS/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Intro to CS · Unit 2</div>
+<div class="title">
+    <h1>Unit 2 Practice Test</h1>
+    <div class="print-on"><strong>Name:</strong>&nbsp;<span>&nbsp;</span></div>
+</div>
+
+<hr />
+<h3 id="1">1.</h3>
+<p>Which line correctly defines the code that should run when the mouse is pressed?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong><span class="answer-code">def onMousePress(mouseX, mouseY)</span></td>
+        <td><strong>B. </strong><span class="answer-code">def onMousePress(mouseX, mouseY):</span></td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong><span class="answer-code">def onMouseClick(mouseX, mouseY):</span></td>
+        <td><strong>D. </strong><span class="answer-code">onMousePress(mouseX, mouseY):</span></td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="2">2.</h3>
+<p>What does <code>mouseX</code> represent inside <code>onMousePress(mouseX, mouseY)</code>?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>The width of the canvas</td>
+        <td><strong>B. </strong>The horizontal position of the mouse</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>The vertical position of the mouse</td>
+        <td><strong>D. </strong>The radius of the shape being drawn</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="3">3.</h3>
+<p>What will happen when the mouse is pressed at position (100, 150)?</p>
+<pre class="answer-code-block">def onMousePress(mouseX, mouseY):
+    Circle(mouseX, mouseY, 25)</pre>
+
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>A circle appears at (25, 25).</td>
+        <td><strong>B. </strong>A circle appears at (150, 100).</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>A circle appears at (100, 150).</td>
+        <td><strong>D. </strong>A circle appears at (200, 200).</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="4">4.</h3>
+<p>Which event should be used to make a shape respond continuously as the mouse moves?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong><span class="answer-code">onMouseMove(mouseX, mouseY)</span></td>
+        <td><strong>B. </strong><span class="answer-code">onMousePress(mouseX, mouseY)</span></td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong><span class="answer-code">onStep()</span></td>
+        <td><strong>D. </strong><span class="answer-code">app.background</span></td>
+    </tr>
+</table>
+
+<div class="break"></div>
+
+<h3 id="5">5.</h3>
+<p>What is the value of <code>spot.centerX</code> after this code runs?</p>
+<pre class="answer-code-block">spot = Circle(100, 100, 20)
+spot.centerX = 250</pre>
+
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>100</td>
+        <td><strong>B. </strong>20</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>350</td>
+        <td><strong>D. </strong>250</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="6">6.</h3>
+<p>What is the height of <code>r</code> after this code runs?</p>
+<pre class="answer-code-block">r = Rect(10, 20, 40, 80)
+r.height += 30</pre>
+
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>30</td>
+        <td><strong>B. </strong>110</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>80</td>
+        <td><strong>D. </strong>120</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="7">7.</h3>
+<p>Which line moves a circle named <code>ball</code> 25 upward?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong><span class="answer-code">ball.centerX -= 25</span></td>
+        <td><strong>B. </strong><span class="answer-code">ball.centerY += 25</span></td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong><span class="answer-code">ball.centerY -= 25</span></td>
+        <td><strong>D. </strong><span class="answer-code">ball.top = 25</span></td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="8">8.</h3>
+<p>What does the following code do?</p>
+<pre class="answer-code-block">box = Rect(50, 50, 100, 100)
+box.width = box.width + 20</pre>
+
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>Changes the height to 120.</td>
+        <td><strong>B. </strong>Moves the rectangle 20 right.</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>Sets the width to 20.</td>
+        <td><strong>D. </strong>Increases the width to 120.</td>
+    </tr>
+</table>
+
+<div class="break"></div>
+
+<h3 id="9">9.</h3>
+<p>Which of the following is a size property of a shape?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong><span class="answer-code">centerY</span></td>
+        <td><strong>B. </strong><span class="answer-code">width</span></td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong><span class="answer-code">fill</span></td>
+        <td><strong>D. </strong><span class="answer-code">rotateAngle</span></td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="10">10.</h3>
+<p>What does the following code do?</p>
+<pre class="answer-code-block">c = Circle(200, 200, 30)
+c.fill = 'purple'</pre>
+
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>Changes the circle's radius to purple.</td>
+        <td><strong>B. </strong>Moves the circle to the top-left corner.</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>Changes the circle's fill color to purple.</td>
+        <td><strong>D. </strong>Changes the background color to purple.</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="11">11.</h3>
+<p>What is the purpose of a custom property such as <code>ball.speedY</code>?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>It stores additional information associated with the shape.</td>
+        <td><strong>B. </strong>It automatically changes the shape's position.</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>It creates a second circle.</td>
+        <td><strong>D. </strong>It changes the canvas background.</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="12">12.</h3>
+<p>How many times per second does <code>onStep()</code> run by default?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>1</td>
+        <td><strong>B. </strong>10</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>60</td>
+        <td><strong>D. </strong>30</td>
+    </tr>
+</table>
+
+<div class="break"></div>
+
+<h3 id="13">13.</h3>
+<p>What will be the value of <code>ball.centerY</code> after three steps?</p>
+<pre class="answer-code-block">ball = Circle(100, 100, 10)
+
+def onStep():
+    ball.centerY += 5</pre>
+
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>105</td>
+        <td><strong>B. </strong>115</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>110</td>
+        <td><strong>D. </strong>120</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="14">14.</h3>
+<p>What is the value of <code>ball.centerY</code> after two steps?</p>
+<pre class="answer-code-block">ball = Circle(200, 200, 20)
+ball.speedY = 10
+
+def onStep():
+    ball.centerY -= ball.speedY
+    ball.speedY += 5</pre>
+
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong>175</td>
+        <td><strong>B. </strong>180</td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong>170</td>
+        <td><strong>D. </strong>185</td>
+    </tr>
+</table>
+
+<hr />
+<h3 id="15">15.</h3>
+<p>Which line changes the canvas background to yellow?</p>
+<table class="mcq-choices">
+    <tr>
+        <td><strong>A. </strong><span class="answer-code">background = 'yellow'</span></td>
+        <td><strong>B. </strong><span class="answer-code">app.fill = 'yellow'</span></td>
+    </tr>
+    <tr>
+        <td><strong>C. </strong><span class="answer-code">app.background = 'yellow'</span></td>
+        <td><strong>D. </strong><span class="answer-code">app.color = 'yellow'</span></td>
+    </tr>
+</table>
+
+<p><br><br></p>
+<div>
+    <h3>Answer Key</h3>
+    <table class="answer-key">
+        <tr>
+            <th>1</th>
+            <th>2</th>
+            <th>3</th>
+            <th>4</th>
+            <th>5</th>
+            <th>6</th>
+            <th>7</th>
+            <th>8</th>
+            <th>9</th>
+            <th>10</th>
+            <th>11</th>
+            <th>12</th>
+            <th>13</th>
+            <th>14</th>
+            <th>15</th>
+        </tr>
+        <tr>
+            <td>B</td>
+            <td>B</td>
+            <td>C</td>
+            <td>A</td>
+            <td>D</td>
+            <td>B</td>
+            <td>C</td>
+            <td>D</td>
+            <td>B</td>
+            <td>C</td>
+            <td>A</td>
+            <td>D</td>
+            <td>B</td>
+            <td>A</td>
+            <td>C</td>
+        </tr>
+    </table>
+</div>
+
+</main>
+
+</body></html>

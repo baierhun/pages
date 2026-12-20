@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video game classes</title><link rel="stylesheet" href="../../desk/style.css">
+<link rel="stylesheet" href="../theme.css"><body><main class="lesson"><header><small>AP CSA / Unit 3 / Methods practice</small><h1>Video game classes</h1></header>
+<article><h2>Player</h2>
+<p>Create a Java class called <code>Player</code> to represent the player character.</p>
+<p>Instance variables: <code>String name</code>, <code>int health</code>, <code>int level</code></p>
+<p>Methods to write:</p>
+<ul><li>A constructor to initialize all instance variables</li>
+<li>Getters for all three instance variables</li>
+<li><code>isAlive()</code> — returns whether health is greater than 0</li>
+<li><code>takeDamage(int damage)</code> — decreases health by the damage amount</li>
+<li><code>getDescription()</code> — returns a String describing the player</li>
+</ul></article>
+<article><h2>Weapon</h2>
+<p>Create a Java class called <code>Weapon</code> to represent a weapon in the game.</p>
+<p>Instance variables: <code>String name</code>, <code>int damage</code>, <code>double weight</code></p>
+<p>Methods to write:</p>
+<ul><li>A constructor to initialize all instance variables</li>
+<li>Getters for all three instance variables</li>
+<li><code>calculateDamage(int bonus)</code> — returns damage plus the bonus</li>
+<li><code>isHeavy()</code> — returns whether weight is greater than 10</li>
+<li><code>getDescription()</code> — returns a String describing the weapon</li>
+</ul></article>
+<article><h2>Enemy</h2>
+<p>Create a Java class called <code>Enemy</code> to represent an enemy in the game.</p>
+<p>Instance variables: <code>String name</code>, <code>int health</code>, <code>int damage</code></p>
+<p>Methods to write:</p>
+<ul><li>A constructor to initialize all instance variables</li>
+<li>Getters for all three instance variables</li>
+<li><code>isAlive()</code> — returns whether health is greater than 0</li>
+<li><code>takeDamage(int damageAmount)</code> — decreases health by the damage amount</li>
+<li><code>getDescription()</code> — returns a String describing the enemy</li>
+<p>&lt;div class=&quot;break&quot;&gt;&lt;/div&gt;</p>
+</ul></article>
+<article><h2>Potion</h2>
+<p>Create a Java class called <code>Potion</code> to represent a potion the player can use.</p>
+<p>Instance variables: <code>String name</code>, <code>int healingAmount</code>, <code>double price</code></p>
+<p>Methods to write:</p>
+<ul><li>A constructor to initialize all instance variables</li>
+<li>Getters for all three instance variables</li>
+<li><code>canAfford(double gold)</code> — returns whether the player has enough gold</li>
+<li><code>calculateHealing(int bonus)</code> — returns the healing amount plus the bonus</li>
+<li><code>getDescription()</code> — returns a String describing the potion</li>
+</ul></article>
+<article><h2>Spell</h2>
+<p>Create a Java class called <code>Spell</code> to represent a magical spell.</p>
+<p>Instance variables: <code>String name</code>, <code>int damage</code>, <code>int manaCost</code></p>
+<p>Methods to write:</p>
+<ul><li>A constructor to initialize all instance variables</li>
+<li>Getters for all three instance variables</li>
+<li><code>canCast(int mana)</code> — returns whether the player has enough mana</li>
+<li><code>calculateDamage(int bonus)</code> — returns damage plus the bonus</li>
+<li><code>getDescription()</code> — returns a String describing the spell</li>
+</ul></article>
+<article><h2>Treasure</h2>
+<p>Create a Java class called <code>Treasure</code> to represent treasure found in the game.</p>
+<p>Instance variables: <code>String name</code>, <code>double value</code>, <code>int rarity</code></p>
+<p>Methods to write:</p>
+<ul><li>A constructor to initialize all instance variables</li>
+<li>Getters for all three instance variables</li>
+<li><code>isRare()</code> — returns whether rarity is 4 or higher</li>
+<li><code>calculateValue(double multiplier)</code> — returns the value multiplied by the multiplier</li>
+<li><code>getDescription()</code> — returns a String describing the treasure</li>
+</ul></article></main></body></html>

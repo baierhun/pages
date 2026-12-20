@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assignment: Planet Details Page (SWAPI + Lanterna)</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h1 id="assignment-planet-details-page-swapi--lanterna"><strong>Assignment: Planet Details Page (SWAPI + Lanterna)</strong></h1>
+<h2 id="objective"><strong>Objective</strong></h2>
+<p>Extend your Star Wars terminal app by adding a new page that displays detailed information about a planet.</p>
+<p>Users should be able to:</p>
+<ol type="1">
+<li>Click on a planet from a person’s detail page</li>
+<li>Navigate to a new <strong>Planet page</strong></li>
+<li>View detailed information about that planet</li>
+</ol>
+<hr />
+<h2 id="what-you-already-have"><strong>What You Already Have</strong></h2>
+<ul>
+<li><p>A <strong>People list page</strong> (from <code>/people</code>)</p></li>
+<li><p>A <strong>Person detail page</strong></p></li>
+<li><p>The ability to:</p>
+<ul>
+<li>Make API calls to SWAPI</li>
+<li>Display a person’s <strong>homeworld (planet)</strong></li>
+<li>Fetch planet data using the planet URL</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="your-task"><strong>Your Task</strong></h2>
+<h3 id="1-create-a-new-window"><strong>1. Create a New Window</strong></h3>
+<p>Create a new class:</p>
+<pre><code>ui/windows/PlanetWindow.java</code></pre>
+<p>This window will display all planet-related information.</p>
+<hr />
+<h3 id="2-add-navigation"><strong>2. Add Navigation</strong></h3>
+<p>From your <strong>PersonWindow</strong>:</p>
+<ul>
+<li><p>Make the <strong>planet name clickable</strong></p></li>
+<li><p>When clicked:</p>
+<ul>
+<li>Open your new <code>PlanetWindow</code></li>
+<li>Pass in the planet URL</li>
+</ul></li>
+</ul>
+<hr />
+<h3 id="3-fetch-planet-data"><strong>3. Fetch Planet Data</strong></h3>
+<p>Use the planet URL to make an API request.</p>
+<p>From the response, you will need:</p>
+<ul>
+<li><code>name</code></li>
+<li><code>residents</code> (list of URLs)</li>
+<li><code>films</code> (list of URLs)</li>
+</ul>
+<hr />
+<h3 id="4-display-planet-information"><strong>4. Display Planet Information</strong></h3>
+<p>Your <code>PlanetWindow</code> must show:</p>
+<h4 id="white_check_mark-planet-name">✅ Planet Name</h4>
+<pre><code>Tatooine</code></pre>
+<h4 id="white_check_mark-number-of-characters-from-this-planet">✅ Number of Characters From This Planet</h4>
+<ul>
+<li>Use the <code>residents</code> array</li>
+<li>Display the <strong>count only</strong></li>
+</ul>
+<p>Example:</p>
+<pre><code>Residents: 10</code></pre>
+<hr />
+<h3 id="5-fetch-film-names-important-part-rocket"><strong>5. Fetch Film Names (Important Part 🚀)</strong></h3>
+<p>The <code>films</code> field contains URLs like:</p>
+<pre><code>https://swapi.dev/api/films/1/</code></pre>
+<p>You must:</p>
+<ol type="1">
+<li>Loop through each film URL</li>
+<li>Make an API call for each one</li>
+<li>Extract the <strong>film title</strong></li>
+</ol>
+<hr />
+<h3 id="6-display-film-names"><strong>6. Display Film Names</strong></h3>
+<p>Example output:</p>
+<pre><code>Films:
+- A New Hope
+- Return of the Jedi
+- The Phantom Menace</code></pre>
+<hr />
+<h2 id="requirements-checklist"><strong>Requirements Checklist</strong></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Create <code>PlanetWindow</code></label></li>
+<li><label><input type="checkbox" />Navigate to it from <code>PersonWindow</code></label></li>
+<li><label><input type="checkbox" />Fetch planet data using API</label></li>
+<li><label><input type="checkbox" />Display planet name</label></li>
+<li><label><input type="checkbox" />Display number of residents</label></li>
+<li><label><input type="checkbox" />Make additional API calls for films</label></li>
+<li><label><input type="checkbox" />Display all film names in a list</label></li>
+</ul>
+<hr />
+<h2 id="hints-dont-skip-these"><strong>Hints (Don’t Skip These)</strong></h2>
+<ul>
+<li><p>You already solved this once with:</p>
+<ul>
+<li>Person → Planet Now you're doing:</li>
+<li>Planet → Films</li>
+</ul></li>
+<li><p>Think about reusing:</p>
+<ul>
+<li>Your API helper methods</li>
+<li>Your JSON parsing logic</li>
+</ul></li>
+<li><p>Film requests will likely require:</p></li>
+</ul>
+<pre class="java"><code>for (String filmUrl : films) {
+    // make API call
+}</code></pre>
+<hr />
+<h2 id="submission"><strong>Submission</strong></h2>
+<ul>
+<li><p>Push your updated project to GitHub</p></li>
+<li><p>Make sure navigation works end-to-end:</p>
+<ul>
+<li>People → Person → Planet</li>
+</ul></li>
+</ul>
+
+</main>
+
+</body></html>

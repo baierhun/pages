@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultrasonic Sensor — HC-SR04 + UNO R4 WiFi</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions · Unit 3</div>
+<h1 id="ultrasonic-sensor--hc-sr04--uno-r4-wifi">Ultrasonic Sensor — HC-SR04 + UNO R4 WiFi</h1>
+<h2 id="wiring">Wiring</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Sensor Pin</th>
+<th>Arduino Pin</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>VCC</td>
+<td>5V</td>
+</tr>
+<tr class="even">
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr class="odd">
+<td>TRIG</td>
+<td>D7</td>
+</tr>
+<tr class="even">
+<td>ECHO</td>
+<td>D8</td>
+</tr>
+</tbody>
+</table>
+<h2 id="code">Code</h2>
+<pre class="cpp"><code>const int TRIG_PIN = 7;
+const int ECHO_PIN = 8;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+  digitalWrite(TRIG_PIN, LOW);
+}
+
+void loop() {
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+
+  unsigned long duration = pulseIn(ECHO_PIN, HIGH, 30000UL);
+
+  if (duration == 0) {
+    Serial.println(&quot;No echo detected&quot;);
+  } else {
+    float distanceCm = duration / 58.0;
+
+    Serial.print(&quot;Distance: &quot;);
+    Serial.print(distanceCm, 1);
+    Serial.println(&quot; cm&quot;);
+  }
+
+  delay(100);
+}</code></pre>
+
+</main>
+
+</body></html>

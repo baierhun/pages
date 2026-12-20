@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanterna Project – Insert Data Page</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h1 id="lanterna-project--insert-data-page">Lanterna Project – Insert Data Page</h1>
+<p>You already created a page that <strong>retrieves and displays data</strong> from the database.</p>
+<p>Now you will build a second page that allows the user to <strong>insert new records into the database</strong> using the Lanterna GUI.</p>
+<hr />
+<h2 id="dart-objective">🎯 Objective</h2>
+<p>Extend your existing project by adding a new window that allows users to input data and save it to the database.</p>
+<p>This assignment focuses on:</p>
+<ul>
+<li>Creating a new <code>Window</code></li>
+<li>Using <code>TextBox</code> components for input</li>
+<li>Creating a <code>Button</code> with an action/listener</li>
+<li>Updating your <strong>Service layer</strong></li>
+<li>Updating your <strong>Repository layer</strong></li>
+<li>Proper Git workflow (commit → push → submit link)</li>
+</ul>
+<hr />
+<h2 id="white_check_mark-requirements">✅ Requirements</h2>
+<h3 id="1-create-a-new-window">1. Create a New Window</h3>
+<ul>
+<li>Create a separate class for the new window (ex: <code>AddMovieWindow</code>, <code>CreateUserWindow</code>, etc.).</li>
+<li>The window must be accessible from your existing application (navigation button, menu option, etc.).</li>
+<li>Use appropriate layout managers.</li>
+</ul>
+<hr />
+<h3 id="2-add-user-input-fields">2. Add User Input Fields</h3>
+<p>Your window must include:</p>
+<ul>
+<li>At least <strong>two <code>TextBox</code> inputs</strong></li>
+<li>Clear labels for each field</li>
+<li>Logical layout and spacing</li>
+</ul>
+<p>Example inputs might include:</p>
+<ul>
+<li>Name</li>
+<li>Title</li>
+<li>Year</li>
+<li>Email</li>
+<li>Description (Choose fields that match your project’s database.)</li>
+</ul>
+<hr />
+<h3 id="3-add-a-submit-button">3. Add a Submit Button</h3>
+<ul>
+<li><p>Add a <code>Button</code></p></li>
+<li><p>Define an action/listener</p></li>
+<li><p>When clicked:</p>
+<ul>
+<li>Read values from the <code>TextBox</code> components</li>
+<li>Validate basic input (not empty)</li>
+<li>Call a method in your <strong>Service layer</strong></li>
+</ul></li>
+</ul>
+<p>You may show a confirmation message after insertion.</p>
+<hr />
+<h3 id="4-update-the-service-layer">4. Update the Service Layer</h3>
+<p>Add a new method to your service class that:</p>
+<ul>
+<li>Accepts the required data as parameters</li>
+<li>Performs any validation or formatting</li>
+<li>Calls the repository method</li>
+</ul>
+<p>Example (conceptually):</p>
+<pre class="java"><code>public void addMovie(String title, int year)</code></pre>
+<hr />
+<h3 id="5-update-the-repository-layer">5. Update the Repository Layer</h3>
+<p>Add a new method that:</p>
+<ul>
+<li>Uses a <code>PreparedStatement</code></li>
+<li>Executes an <code>INSERT INTO</code> query</li>
+<li>Properly handles exceptions</li>
+<li>Closes resources</li>
+</ul>
+<p>Example conceptually:</p>
+<pre class="sql"><code>INSERT INTO movie (title, release_year) VALUES (?, ?);</code></pre>
+<hr />
+<h3 id="6-database-verification">6. Database Verification</h3>
+<p>After inserting:</p>
+<ul>
+<li><p>You should be able to confirm the data exists by:</p>
+<ul>
+<li>Using your existing “view results” page</li>
+<li>Or checking the database directly</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="computer-git-requirements">💻 Git Requirements</h2>
+<p>You must:</p>
+<ol type="1">
+<li><code>git add .</code></li>
+<li><code>git commit -m "Added insert window and database insert functionality"</code></li>
+<li><code>git push</code></li>
+</ol>
+<p>Submit:</p>
+<ul>
+<li>A direct link to the commit on GitHub (Not just the repo link — the specific commit link.)</li>
+</ul>
+<hr />
+<h2 id="clipboard-grading-simple-checklist">📋 Grading (Simple Checklist)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Requirement</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>New Window Created</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>TextBoxes + Labels</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>Working Button with Listener</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Service Method Added</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>Repository INSERT Method</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Insert Successfully Works</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>Proper Commit &amp; Link Submitted</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total: 13 points</strong></p>
+<hr />
+<p>If you finish early:</p>
+<ul>
+<li>Add input validation with error messages</li>
+<li>Clear the form after submission</li>
+<li>Add navigation back to the main page</li>
+<li>Add confirmation dialog</li>
+</ul>
+
+</main>
+
+</body></html>

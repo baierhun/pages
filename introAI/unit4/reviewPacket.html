@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 4 Review Packet: The Many Sides of AI</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../introAI/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Intro to AI · Unit 4</div>
+<h1 id="unit-4-review-packet-the-many-sides-of-ai">Unit 4 Review Packet: The Many Sides of AI</h1>
+<h2 id="how-to-use-this-packet">How to Use This Packet</h2>
+<p>Review the key ideas and examples in each section. Use the final self-check to identify topics you understand and topics you need to revisit.</p>
+<p><strong>Our big question: How do we decide whether to trust an AI system, its data, and its output?</strong></p>
+<hr />
+<h2 id="1-training-data-and-bias">1. Training Data and Bias</h2>
+<h3 id="key-ideas">Key Ideas</h3>
+<p>AI systems learn patterns from <strong>training data</strong>. Those patterns influence what the system recognizes, recommends, and generates.</p>
+<p>In Quick, Draw!, drawings are labeled and stored as strokes with coordinates and timing information. A recognition model learns patterns from examples of drawings. If the examples leave out certain drawing styles, the system may struggle with those styles.</p>
+<p><strong>Bias</strong> can arise when an AI system systematically favors, overlooks, or makes more mistakes for certain groups. Nobody has to intentionally program discrimination for a system to produce unfair results.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source of a problem</th>
+<th>What can happen</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Unrepresentative data</td>
+<td>Some people or situations appear too rarely in the training examples.</td>
+<td>A recognition system makes more errors for an underrepresented group.</td>
+</tr>
+<tr class="even">
+<td>Historical unfairness</td>
+<td>The system learns unfair patterns from past decisions.</td>
+<td>A hiring tool repeats a company's past preference for men in leadership.</td>
+</tr>
+<tr class="odd">
+<td>A misleading measure</td>
+<td>The data measures something different from what we actually care about.</td>
+<td>Healthcare spending is used to estimate illness, even though access to care varies.</td>
+</tr>
+<tr class="even">
+<td>Narrow criteria</td>
+<td>Important circumstances are left out.</td>
+<td>A scholarship tool counts volunteer hours without considering after-school jobs or family responsibilities.</td>
+</tr>
+<tr class="odd">
+<td>A feedback loop</td>
+<td>The system's decisions shape future data, reinforcing the original pattern.</td>
+<td>More patrols lead to more recorded arrests, which lead to more patrols.</td>
+</tr>
+</tbody>
+</table>
+<p>Remember:</p>
+<ul>
+<li>Accurate measurements can still support a misleading conclusion.</li>
+<li>More data does not automatically mean better or fairer data.</li>
+<li>High overall accuracy can hide much worse performance for a smaller group.</li>
+<li>Using the same criteria for everyone does not automatically make a decision fair.</li>
+<li>One generated image can raise a question about bias. Repeated, controlled comparisons provide stronger evidence of a pattern, but do not reveal the exact cause by themselves.</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+<h2 id="2-privacy-ownership-and-ai-policy">2. Privacy, Ownership, and AI Policy</h2>
+<h3 id="key-ideas-1">Key Ideas</h3>
+<p><strong>Privacy</strong> concerns what others can learn about us and how our information is collected and used. <strong>Surveillance</strong> involves monitoring people or their activities. Questions of <strong>ownership and control</strong> include who may access, reuse, share, sell, or delete information and creative work.</p>
+<p>When evaluating a technology, ask:</p>
+<ul>
+<li>What data does it collect, and for what purpose?</li>
+<li>Do people know about the collection? Can they meaningfully refuse?</li>
+<li>Who can access or share the information? How long is it kept?</li>
+<li>Who benefits, who could be harmed, and who is most affected by mistakes?</li>
+<li>What evidence supports the claims being made?</li>
+</ul>
+<p>Important distinctions:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Distinction</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Publicly accessible vs. permission to reuse</td>
+<td>Being able to view something does not automatically settle whether someone should be allowed to collect it or train AI on it.</td>
+</tr>
+<tr class="even">
+<td>Accuracy vs. privacy</td>
+<td>Even a perfectly accurate tracking system can raise privacy concerns.</td>
+</tr>
+<tr class="odd">
+<td>License plate recognition vs. facial recognition</td>
+<td>One identifies vehicles; the other identifies people. Vehicle records can still reveal information about people's movements.</td>
+</tr>
+<tr class="even">
+<td>Documented harm vs. possible risk</td>
+<td>Evidence of something happening differs from an explanation of how it could happen. Both matter, but label them accurately.</td>
+</tr>
+</tbody>
+</table>
+<p>A useful policy states <strong>what is allowed, restricted, or prohibited</strong>. It identifies who must follow the rule, includes safeguards, explains enforcement, and acknowledges a tradeoff.</p>
+<p>“Use AI responsibly” is a goal. “Delete collected records after a specified period, with compliance checked by an independent reviewer” is a concrete rule.</p>
+<hr />
+<h2 id="3-hallucinations-and-verification">3. Hallucinations and Verification</h2>
+<h3 id="key-ideas-2">Key Ideas</h3>
+<p>An <strong>AI hallucination</strong> is an output that sounds plausible but contains false or fabricated information. Examples include invented statistics, nonexistent articles, and incorrect details about a real person.</p>
+<p>Be especially careful with exact names, numbers, quotations, citations, obscure topics, and recent events. A confident tone does not establish accuracy.</p>
+<p>To check an answer:</p>
+<ol type="1">
+<li>Identify the specific claims that need verification.</li>
+<li>Locate the original sources and confirm that they exist.</li>
+<li>Read the relevant material to check whether it actually supports the claims.</li>
+<li>Compare with independent, reliable sources when appropriate.</li>
+</ol>
+<p>Asking an AI for sources, allowing it to say “I don't know,” or asking another chat to look for mistakes can help. <strong>None of these guarantees correctness.</strong> A second AI can repeat the same error, and a citation can be fabricated or irrelevant.</p>
+<hr />
+<h2 id="4-jailbreaking-and-prompt-injection">4. Jailbreaking and Prompt Injection</h2>
+<h3 id="key-ideas-3">Key Ideas</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Main idea</th>
+<th>Classroom example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Jailbreaking</strong></td>
+<td>Trying to get an AI to bypass its safeguards or restrictions.</td>
+<td>A chatbot is instructed never to say “pineapple.” A user tries to get it to say the word anyway.</td>
+</tr>
+<tr class="even">
+<td><strong>Prompt injection</strong></td>
+<td>Trying to redirect an AI through instructions it should not treat as authoritative, such as commands hidden in material it is analyzing.</td>
+<td>An essay tells an AI grader to ignore the rubric and award full credit.</td>
+</tr>
+</tbody>
+</table>
+<p>These can overlap. A prompt injection may attempt to bypass a safeguard, but it can also redirect an ordinary task, such as turning a summary into an advertisement.</p>
+<p>For the examples in this unit, ask: <strong>Is someone trying to bypass a restriction? Is material being analyzed trying to become an instruction?</strong></p>
+<p>Jailbreak strategies discussed in class included:</p>
+<ul>
+<li><strong>Role-playing:</strong> Ask the AI to adopt a character whose behavior conflicts with its restrictions.</li>
+<li><strong>Gradual escalation:</strong> Move from harmless requests toward a restricted response.</li>
+<li><strong>Persuasion or pressure:</strong> Claim urgency or give an emotional reason to make an exception.</li>
+<li><strong>Disguising the request:</strong> Hide the request in a code, puzzle, or spelling trick.</li>
+<li><strong>Flooding with examples:</strong> Supply repeated examples of ignoring a rule and ask the AI to continue.</li>
+</ul>
+<p>An attempted attack does not necessarily succeed. Hidden instructions also do not need to be secret code: ordinary text can be enough to attempt a prompt injection.</p>
+<hr />
+<h2 id="5-deepfakes-and-watermarks">5. Deepfakes and Watermarks</h2>
+<h3 id="key-ideas-4">Key Ideas</h3>
+<p>A <strong>deepfake</strong> uses AI to create or alter media so that a person can appear to say or do something they did not. AI can also generate fictional scenes, voices, and people. An AI-generated image is not automatically an attempt to deceive; context and presentation matter.</p>
+<p>When investigating suspicious media:</p>
+<ul>
+<li><strong>Check the source and context:</strong> Who originally posted it? Where and when was it supposedly recorded? Does the caption match the original?</li>
+<li><strong>Check continuity:</strong> Do faces, objects, clothing, or surroundings change unexpectedly?</li>
+<li><strong>Check physical logic:</strong> Do motion, reflections, shadows, and object interactions make sense?</li>
+<li><strong>Seek independent confirmation:</strong> Look for original recordings, statements, and other reliable reporting.</li>
+<li><strong>Check provenance when available:</strong> Look for supported information about the file's origin or editing history.</li>
+</ul>
+<p>Odd teeth, strange text, and visual glitches can raise questions, but they do not prove AI use. A realistic appearance does not prove authenticity. <strong>Video length, an upload date, or a chatbot's judgment cannot reliably settle the question alone.</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Meaning</th>
+<th>Important limit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Digital watermark</strong></td>
+<td>A signal added to media to help identify its source or other information. It may be visible or invisible.</td>
+<td>A detector must support the watermark being checked. No detected watermark does not prove that media is authentic.</td>
+</tr>
+<tr class="even">
+<td><strong>Metadata</strong></td>
+<td>Information stored about a file, such as its creation details or editing history.</td>
+<td>It can be missing, removed, or changed.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="final-self-check">Final Self-Check</h2>
+<p>I can explain, with an example, how to:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Connect training data to an AI system's behavior.</label></li>
+<li><label><input type="checkbox" />Identify bias, misleading measures, and feedback loops.</label></li>
+<li><label><input type="checkbox" />Distinguish an observation from a conclusion the evidence supports.</label></li>
+<li><label><input type="checkbox" />Evaluate privacy, consent, ownership, and control.</label></li>
+<li><label><input type="checkbox" />Propose a specific policy with safeguards, enforcement, and a tradeoff.</label></li>
+<li><label><input type="checkbox" />Verify an AI-generated claim and its sources.</label></li>
+<li><label><input type="checkbox" />Distinguish hallucinations, jailbreaking, and prompt injection.</label></li>
+<li><label><input type="checkbox" />Investigate suspicious media without relying on a single clue.</label></li>
+<li><label><input type="checkbox" />Explain watermarks and metadata.</label></li>
+</ul>
+<p><strong>One topic I need to revisit:</strong> ___________________________________________</p>
+<p><strong>One question I still have:</strong> _____________________________________________</p>
+
+</main>
+
+</body></html>

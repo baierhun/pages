@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 4 Practice Test</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../programming/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Programming · Unit 4</div>
+<h1 id="unit-4-practice-test"><strong>Unit 4 Practice Test</strong></h1>
+<h2 id="multiple-choice"><strong>Multiple Choice</strong></h2>
+<p><strong>1.</strong> What is the role of a parameter in a function?</p>
+<ul>
+<li>A. It stores the final result of a function</li>
+<li>B. It is a value passed into a function when it is called</li>
+<li>C. It defines how many times a loop runs</li>
+<li>D. It prints output to the screen</li>
+</ul>
+<hr />
+<p><strong>2.</strong> What happens when a function is called?</p>
+<ul>
+<li>A. The function is deleted</li>
+<li>B. The code inside the function runs</li>
+<li>C. The parameters are removed</li>
+<li>D. The program restarts</li>
+</ul>
+<hr />
+<p><strong>3.</strong> Which keyword is required for creating a function in Python?</p>
+<ul>
+<li>A. func</li>
+<li>B. define</li>
+<li>C. def</li>
+<li>D. function</li>
+</ul>
+<hr />
+<p><strong>4.</strong> What is the difference between a parameter and an argument?</p>
+<ul>
+<li>A. They are the same thing</li>
+<li>B. A parameter is used when defining a function, an argument is used when calling it</li>
+<li>C. A parameter is printed output</li>
+<li>D. An argument is inside the function header</li>
+</ul>
+<hr />
+<p><strong>5.</strong> Which function correctly returns the square of a number?</p>
+<table class="answer-table">
+<tr><td>
+* A.
+
+<pre>
+def square(x):
+    print(x * x)
+</pre>
+
+</td><td>
+* B.
+
+<pre>
+def square(x):
+    return x * x
+</pre>
+
+</td></tr><tr><td>
+
+<ul>
+<li>C.</li>
+</ul>
+<pre>
+def square:
+    return x * x
+</pre>
+
+</td><td>
+
+<ul>
+<li>D.</li>
+</ul>
+<pre>
+square(x) = x * x
+</pre>
+
+</td></tr></table>
+
+<hr />
+<h2 id="code-analysis"><strong>Code Analysis</strong></h2>
+<p>Use the code below for Questions 6–10:</p>
+<pre class="python"><code>1  def welcomeMessage(city):
+2      print(&quot;Welcome to&quot;, city)
+3      print(&quot;Have a great stay!&quot;)
+4
+5  def askScore():
+6      score = int(input(&quot;Enter your score: &quot;))
+7      while score &lt; 0 or score &gt; 100:
+8          print(&quot;Invalid score&quot;)
+9          score = int(input(&quot;Enter your score: &quot;))
+10     return score
+11
+12 location = input(&quot;Where are you from? &quot;)
+13 welcomeMessage(location)
+14 finalScore = askScore()
+15 print(finalScore)</code></pre>
+<hr />
+<p><strong>6.</strong> Which line defines a function?</p>
+<ul>
+<li>A. 1</li>
+<li>B. 12</li>
+<li>C. 13</li>
+<li>D. 14</li>
+</ul>
+<hr />
+<p><strong>7.</strong> Which lines are function calls? <em>(Select all that apply)</em></p>
+<ul>
+<li>A. 1</li>
+<li>B. 13</li>
+<li>C. 14</li>
+<li>D. 6</li>
+</ul>
+<hr />
+<p><strong>8.</strong> Which function returns a value?</p>
+<ul>
+<li>A. welcomeMessage</li>
+<li>B. askScore</li>
+<li>C. both functions</li>
+<li>D. neither function</li>
+</ul>
+<hr />
+<p><strong>9.</strong> Which line stores the result of a function call in a variable?</p>
+<ul>
+<li>A. 12</li>
+<li>B. 13</li>
+<li>C. 14</li>
+<li>D. 2</li>
+</ul>
+<hr />
+<p><strong>10.</strong> What is the parameter in this code?</p>
+<ul>
+<li>A. score</li>
+<li>B. location</li>
+<li>C. finalScore</li>
+<li>D. city</li>
+</ul>
+<hr />
+<h2 id="debugging--understanding-code"><strong>Debugging &amp; Understanding Code</strong></h2>
+<p><strong>11.</strong> What is wrong with this code?</p>
+<pre class="python"><code>def addNumbers(a, b):
+    return a + b
+
+result = addNumbers(4, 6, 8)</code></pre>
+<ul>
+<li>A. Nothing is wrong</li>
+<li>B. Too many arguments are passed</li>
+<li>C. Missing return keyword</li>
+<li>D. Parameters are not defined correctly</li>
+</ul>
+<hr />
+<p><strong>12.</strong> What does this function output?</p>
+<pre class="python"><code>def mystery(num):
+    return num - 1
+
+print(mystery(10))</code></pre>
+<ul>
+<li>A. 11</li>
+<li>B. 9</li>
+<li>C. 10</li>
+<li>D. Error</li>
+</ul>
+<hr />
+<p><strong>13.</strong> What happens if a function has a return statement but no print statement?</p>
+<ul>
+<li>A. Nothing happens</li>
+<li>B. The value is automatically displayed</li>
+<li>C. The value is sent back to where the function was called</li>
+<li>D. The program crashes</li>
+</ul>
+<hr />
+<p><strong>14.</strong> What will this code print?</p>
+<pre class="python"><code>def triple(x):
+    return x * 3
+
+result = triple(2)
+print(result + 1)</code></pre>
+<ul>
+<li>A. 6</li>
+<li>B. 7</li>
+<li>C. 8</li>
+<li>D. 9</li>
+</ul>
+<hr />
+<p><strong>15.</strong> Which statement is TRUE about function calls?</p>
+<ul>
+<li>A. Functions run only when defined</li>
+<li>B. Functions must always return a value</li>
+<li>C. Function calls execute the code inside a function</li>
+<li>D. Parameters are used in function calls only</li>
+</ul>
+<hr />
+<h1 id="answer-key"><strong>Answer Key</strong></h1>
+<p><strong>1.</strong> B<br />
+<strong>2.</strong> B<br />
+<strong>3.</strong> C<br />
+<strong>4.</strong> B<br />
+<strong>5.</strong> B</p>
+<hr />
+<p><strong>6.</strong> A<br />
+<strong>7.</strong> B, C, (D)<br />
+<strong>8.</strong> B<br />
+<strong>9.</strong> C<br />
+<strong>10.</strong> D</p>
+<hr />
+<p><strong>11.</strong> B<br />
+<strong>12.</strong> B<br />
+<strong>13.</strong> C<br />
+<strong>14.</strong> B<br />
+<strong>15.</strong> C</p>
+
+</main>
+
+</body></html>

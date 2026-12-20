@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🌐 Smart Engineering Final Project: Connected Classroom</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions</div>
+<h1 id="globe_with_meridians-smart-engineering-final-project-connected-classroom">🌐 Smart Engineering Final Project: Connected Classroom</h1>
+<h2 id="overview">Overview</h2>
+<p>For your final project, you will build an Arduino system that connects with <strong>four different classmates</strong> through MQTT.</p>
+<p>Your board will have <strong>two inputs and two outputs</strong>:</p>
+<ul>
+<li><strong>One analog input</strong> and <strong>one digital input</strong>.</li>
+<li><strong>The onboard LED matrix</strong> and <strong>one additional output device</strong>.</li>
+</ul>
+<p>Each input will trigger an output on another student’s board. Each output will respond to an input from another student’s board.</p>
+<p><strong>Every connection must involve a unique student.</strong> You will send data to two classmates and receive data from two other classmates, for a total of <strong>four different people</strong>.</p>
+<p>Your teacher will manage the Raspberry Pi and provide the Wi-Fi and MQTT connection information. You are responsible for wiring your components, programming your board, and publishing and listening to the correct topics.</p>
+<h2 id="submission">Submission</h2>
+<p>Make a copy of <a href="https://docs.google.com/document/d/1Xl-Bf6AbDqTXmTq0F0C_bJg3Pu67Ml28Nyc4SM2QRNQ/edit?usp=sharing" target="_blank">this Google document</a>, complete it, save it as a PDF, and submit it to Canvas. In it be sure to include:</p>
+<ol type="1">
+<li><strong>Your completed connection table.</strong></li>
+<li><strong>Your final Arduino code</strong>, with comments identifying your inputs, outputs, and MQTT topics. Replace passwords with placeholders before submitting.</li>
+<li><strong>A photo of your completed board and wiring.</strong></li>
+<li><strong>A short reflection:</strong>
+<ul>
+<li>Describe one problem you encountered and how you solved it.</li>
+<li>Explain how you confirmed that messages reached the correct board.</li>
+<li>Describe one improvement you would make with more time.</li>
+</ul></li>
+</ol>
+<h2 id="requirements">Requirements</h2>
+<h3 id="1-two-inputs-one-analog-and-one-digital">1. Two Inputs: One Analog and One Digital</h3>
+<p>Connect and program:</p>
+<ul>
+<li><strong>One analog input</strong>, such as a potentiometer or a light sensor wired as an analog input.</li>
+<li><strong>One digital input</strong>, such as a push button or a switch.</li>
+</ul>
+<p>For each input:</p>
+<ul>
+<li>Decide what action or condition will trigger a message.</li>
+<li>Publish a message to the agreed-upon MQTT topic.</li>
+<li>Have that message trigger an output on another student’s board.</li>
+</ul>
+<p>Your two inputs must trigger outputs belonging to <strong>two different students</strong>.</p>
+<h3 id="2-two-outputs-led-matrix-and-one-other-device">2. Two Outputs: LED Matrix and One Other Device</h3>
+<p>Program these two outputs:</p>
+<ul>
+<li><strong>The onboard LED matrix:</strong> It must change between <strong>at least two different pictures</strong> in response to messages from another student’s input. A blank screen does not count as a picture.</li>
+<li><strong>One additional output device:</strong> Choose a device such as an external LED, buzzer, or servo.</li>
+</ul>
+<p>For each output:</p>
+<ul>
+<li>Subscribe to the agreed-upon MQTT topic.</li>
+<li>Read messages published by another student’s board.</li>
+<li>Make your output respond appropriately.</li>
+</ul>
+<p>Your two outputs must receive triggers from <strong>two different students</strong>, and neither student can be someone you send data to.</p>
+<h3 id="3-four-unique-connections">3. Four Unique Connections</h3>
+<p>Plan this and complete the table in the project worksheet before building. Coordinate with your classmates so everyone agrees on the topics, messages, and responses.</p>
+<p><strong>All four names in the Classmate column must be different.</strong></p>
+<p>Topic names must match exactly between the board publishing the message and the board listening for it. Agree on the message contents, too—for example, whether a trigger sends <code>ON</code>, <code>1</code>, or a sensor reading.</p>
+<h2 id="build-and-test">Build and Test</h2>
+<ol type="1">
+<li>Choose your analog input, digital input, and additional output device.</li>
+<li>Design at least two different pictures for the onboard LED matrix.</li>
+<li>Arrange your four connections and complete the planning table.</li>
+<li>Wire and test each component.</li>
+<li>Connect your board using these credentials.
+<pre class="cpp"><code>const char WIFI_NAME[] = &quot;Programming_Guest&quot;;
+const char WIFI_PASSWORD[] = &quot;C$C1a$sHun&quot;;
+const char MQTT_SERVER[] = &quot;pif.local&quot;;
+const char MQTT_USER[] = &quot;mqttuser&quot;;
+const char MQTT_PASSWORD[] = &quot;mqttuser&quot;;
+const char CLIENT_ID[] = &quot;arduino-pif-2&quot;; // Unique per board</code></pre></li>
+<li>Program your board to publish and listen to the agreed-upon topics.</li>
+<li>Test each connection with the appropriate classmate.</li>
+<li>Test your complete system with all four components connected and the same program running.</li>
+</ol>
+<p>Your program must continue checking for incoming messages while monitoring your inputs. All four connections must work without changing or uploading a different program.</p>
+<h2 id="final-demonstration">Final Demonstration</h2>
+<p>Be ready to demonstrate:</p>
+<ul>
+<li>Your analog input triggering a classmate’s output.</li>
+<li>Your digital input triggering a different classmate’s output.</li>
+<li>Your onboard LED matrix changing between at least two pictures in response to a third classmate’s input.</li>
+<li>Your additional output responding to a fourth classmate’s input.</li>
+</ul>
+<p>You must also be able to explain:</p>
+<ul>
+<li>How your components are wired.</li>
+<li>What makes one of your inputs analog and the other digital.</li>
+<li>Which topics your board publishes to and listens to.</li>
+<li>What messages your board sends and receives.</li>
+<li>How your code turns those messages into output responses.</li>
+</ul>
+<p>You are responsible for your own wiring and code. Coordinate testing with your classmates and help troubleshoot shared connections.</p>
+
+</main>
+
+</body></html>

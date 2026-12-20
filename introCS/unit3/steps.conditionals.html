@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Words to Code: Conditionals</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../introCS/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Intro to CS · Unit 3</div>
+<div class="title">
+    <h1>From Words to Code: Conditionals</h1>
+    <div class="print-on">
+        <strong>Name:</strong>&nbsp;<span>&nbsp;</span>
+    </div>
+</div>
+
+<p>Read each sentence, mark its parts, and then translate it into code. A <strong>conditional</strong> lets an action happen only if a condition is true.</p>
+<h3 id="steps">Steps</h3>
+<ol type="1">
+<li><strong>Box WHEN it happens.</strong> Look for “when the mouse is pressed,” “when the mouse moves,” or “on every step.” If there is no event, write the code outside the event functions.</li>
+<li><strong>Underline the shape or its name.</strong> What are you creating or changing?</li>
+<li><strong>Circle the action.</strong> Are you drawing, setting a property, moving, or increasing something?</li>
+<li><strong>Put parentheses around the details.</strong> Find property names, numbers, colors, positions, and amounts.</li>
+<li><strong>Put brackets around the condition.</strong> Look for “if.” What must be true for the action to happen?</li>
+<li><strong>Write the code.</strong> Put the action in the correct event function. If there is a condition, indent the action inside the <code>if</code> statement.</li>
+</ol>
+<h3 id="example">Example</h3>
+<p>“On every step, move the ball 3 pixels right if its center’s x-coordinate is less than 350.”</p>
+<ul>
+<li><strong>Box:</strong> On every step</li>
+<li><strong>Underline:</strong> ball</li>
+<li><strong>Circle:</strong> move</li>
+<li><strong>Parentheses:</strong> (3 pixels right), (350)</li>
+<li><strong>Brackets:</strong> [if its center’s x-coordinate is less than 350]</li>
+</ul>
+<p>Moving right means increasing <code>centerX</code>. “Less than” translates to <code>&lt;</code>.</p>
+<pre class="python"><code>def onStep():
+    if ball.centerX &lt; 350:
+        ball.centerX += 3</code></pre>
+<p>The condition is checked every step. The ball moves only when the condition is true.</p>
+<h3 id="practice">Practice</h3>
+<p>Mark each sentence first. Then write your code in CMU CS Academy. These sentences build one program—use the same ball for all five.</p>
+<h5 id="1-draw-a-circle-named-ball-centered-at-200-50-with-a-radius-of-20">1. Draw a circle named ball centered at (200, 50) with a radius of 20.</h5>
+<h5 id="2-give-the-ball-an-orange-fill-and-a-black-border">2. Give the ball an orange fill and a black border.</h5>
+<h5 id="3-when-the-mouse-is-pressed-make-the-balls-centers-x-and-y-coordinates-equal-to-the-mouses-x-and-y-coordinate-respectively">3. When the mouse is pressed, make the ball’s center’s x and y coordinates equal to the mouse’s x and y coordinate respectively.</h5>
+<h5 id="4-on-every-step-move-the-ball-2-pixels-down-if-its-centers-y-coordinate-is-less-than-350">4. On every step, move the ball 2 pixels down if its center’s y-coordinate is less than 350.</h5>
+
+</main>
+
+</body></html>

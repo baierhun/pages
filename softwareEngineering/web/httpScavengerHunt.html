@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🕵️‍♂️ 5-Minute Network Scavenger Hunt</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h2 id="male_detective-5-minute-network-scavenger-hunt">🕵️‍♂️ 5-Minute Network Scavenger Hunt</h2>
+<p><strong>Setup:</strong> Open <strong>Inspect</strong> (F12) &gt; <strong>Network</strong> tab. Refresh the page!</p>
+<ol type="1">
+<li><strong>The "Postman":</strong> Find a request where the <strong>Method</strong> is <strong>POST</strong>.
+<ul>
+<li><em>Hint: Try clicking a "Like" button, a "Login" button, or submitting a form.</em></li>
+</ul></li>
+<li><strong>The "Question":</strong> Find a URL containing a <strong><code>?</code></strong> (Query Parameter).
+<ul>
+<li><em>Click the request and check the <strong>Payload</strong> tab. What is one "Key" and "Value" you see?</em></li>
+</ul></li>
+<li><strong>The "Redirection":</strong> Find a <strong>301</strong> or <strong>302</strong> Status Code.
+<ul>
+<li><em>This means the server is pointing you to a different URL!</em></li>
+</ul></li>
+<li><strong>The "Not Okay":</strong> Find a Status Code that is <strong>NOT</strong> <code>200</code>.
+<ul>
+<li><em>Can you find a <code>304</code> (Cached/Not Modified) or a <code>204</code> (No Content)?</em></li>
+</ul></li>
+<li><strong>The "Identity":</strong> Find a request where the <strong>Method</strong> is <strong>OPTIONS</strong> or <strong>PUT</strong>.
+<ul>
+<li><em>Hint: These are often used by APIs to check permissions or update data.</em></li>
+</ul></li>
+</ol>
+<hr />
+<h3 id="bulb-quick-cheat-sheet">💡 Quick Cheat Sheet:</h3>
+<ul>
+<li><strong>200:</strong> OK (Success!)</li>
+<li><strong>204:</strong> No Content (Success, but nothing to show)</li>
+<li><strong>304:</strong> Not Modified (Using the version saved in your browser cache)</li>
+<li><strong>404:</strong> Not Found (That URL doesn't exist)</li>
+<li><strong>POST:</strong> Sending data <em>to</em> the server.</li>
+<li><strong>GET:</strong> Asking for data <em>from</em> the server.</li>
+</ul>
+
+</main>
+
+</body></html>

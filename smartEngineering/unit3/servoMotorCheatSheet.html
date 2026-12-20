@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micro Servo — Miuzei MS18 + UNO R4 WiFi</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions · Unit 3</div>
+<h1 id="micro-servo--miuzei-ms18--uno-r4-wifi">Micro Servo — Miuzei MS18 + UNO R4 WiFi</h1>
+<h2 id="wiring">Wiring</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Servo Wire</th>
+<th>Connection</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Orange/yellow — Signal</td>
+<td>D9</td>
+</tr>
+<tr class="even">
+<td>Red — Power</td>
+<td>External regulated 5V supply (+)</td>
+</tr>
+<tr class="odd">
+<td>Brown — Ground</td>
+<td>External supply (−) and Arduino GND</td>
+</tr>
+</tbody>
+</table>
+<h2 id="code">Code</h2>
+<pre class="cpp"><code>#include &lt;Servo.h&gt;
+
+Servo myServo;
+
+const int SERVO_PIN = 9;
+
+void setup() {
+  myServo.attach(SERVO_PIN);
+  myServo.write(90);
+}
+
+void loop() {
+  myServo.write(45);
+  delay(1000);
+
+  myServo.write(90);
+  delay(1000);
+
+  myServo.write(135);
+  delay(1000);
+}</code></pre>
+
+</main>
+
+</body></html>

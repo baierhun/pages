@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS Academy Sign-Up Instructions</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../introCS/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Intro to CS · Unit 1</div>
+<h1 id="cs-academy-sign-up-instructions">CS Academy Sign-Up Instructions</h1>
+<p>We will be using <strong>CS Academy</strong> for coding assignments and projects this year.</p>
+<h2 id="step-1-go-to-the-sign-in-page">Step 1: Go to the Sign-In Page</h2>
+<p>Click the link below:</p>
+<p>👉 <a href="https://academy.cs.cmu.edu/new-student/FY69-NY85" target="_blank" rel="noopener noreferrer">Block 1 CS Academy</a> Code: <code>FY69-NY85</code> <button class="copy-btn" data-copy="FY69-NY85">Copy</button></p>
+<p>👉 <a href="https://academy.cs.cmu.edu/new-student/TD45-HK86" target="_blank" rel="noopener noreferrer">Block 7 CS Academy</a> Code: <code>TD45-HK86</code> <button class="copy-btn" data-copy="TD45-HK86">Copy</button></p>
+<h2 id="step-2-sign-in-with-google">Step 2: Sign In with Google</h2>
+<ul>
+<li>Click <strong>Sign in with Google</strong></li>
+<li>Choose your <strong>school Google account</strong></li>
+<li>Make sure you are logged in with your school email (not a personal account)</li>
+</ul>
+<h2 id="step-3-join-the-class">Step 3: Join the Class</h2>
+<p>After signing in, confirm that you are enrolled in the correct class section.</p>
+<p>Registration Code: <code>QM48-QW26</code> <button class="copy-btn" data-copy="QM48-QW26">Copy</button></p>
+<hr />
+<p>Once you are finished, let me know so I can verify that you are successfully enrolled.</p>
+<style>
+  .copy-btn {
+    margin-left: 6px;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-family: inherit;
+    cursor: pointer;
+    background-color: #f6f8fa;
+    color: #24292f;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    vertical-align: middle;
+    transition: background-color 0.15s ease;
+  }
+  .copy-btn:hover {
+    background-color: #eaeef2;
+  }
+  .copy-btn.copied {
+    background-color: #dafbe1;
+    border-color: #4ac26b;
+    color: #1a7f37;
+  }
+</style>
+
+<script>
+  document.querySelectorAll('.copy-btn').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const code = button.getAttribute('data-copy');
+      try {
+        await navigator.clipboard.writeText(code);
+        button.textContent = 'Copied!';
+        button.classList.add('copied');
+        setTimeout(() => {
+          button.textContent = 'Copy';
+          button.classList.remove('copied');
+        }, 2000);
+      } catch (err) {
+        console.error('Failed to copy: ', err);
+      }
+    });
+  });
+</script>
+
+</main>
+
+</body></html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advent of Code — 2015, Day 1</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../apcsa/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">AP Computer Science A · Unit 5</div>
+<h1 id="advent-of-code--2015-day-1">Advent of Code — 2015, Day 1</h1>
+<p>Complete both parts of <strong>Day 1: Not Quite Lisp</strong> using Java. You will plan your solutions with pseudocode, write and test your programs in GitHub Codespaces, and commit and push your work to your own branch.</p>
+<h2 id="1-log-in-to-advent-of-code">1. Log in to Advent of Code</h2>
+<ol type="1">
+<li>Go to <a href="https://adventofcode.com/" target="_blank">Advent of Code</a>.</li>
+<li>Click <strong>Log In</strong> at the top of the page.</li>
+<li>Choose <strong>Google</strong>, then select your <strong>school Google account</strong>.</li>
+<li>Follow the sign-in prompts. Your first login creates your Advent of Code account; there is no separate registration form. <strong>Always use the same school Google account</strong> so your progress stays together.</li>
+</ol>
+<h2 id="2-join-our-class-leaderboard">2. Join our class leaderboard</h2>
+<p><strong>Class leaderboard join code: 5154168-178eb267</strong></p>
+<ol type="1">
+<li>While logged in, click <strong>Leaderboards</strong> at the top of the page.</li>
+<li>Find and click the <strong>private leaderboard</strong> link.</li>
+<li>Find the box for joining a private leaderboard and enter the class join code exactly as provided.</li>
+<li>Click <strong>Join</strong>, then open the class leaderboard and confirm that you are listed. You can also open the <a href="https://adventofcode.com/2015/leaderboard/private" target="_blank">private leaderboard page</a> directly after logging in. Make sure you are viewing <strong>2015</strong> when checking progress for this assignment.</li>
+</ol>
+<h2 id="3-find-the-correct-puzzle">3. Find the correct puzzle</h2>
+<ol type="1">
+<li>Click <strong>Events</strong> at the top of the Advent of Code page. This link lets you access previous years.</li>
+<li>Select <strong>2015</strong>.</li>
+<li>Click <strong>1</strong> on the calendar to open <strong>Day 1: Not Quite Lisp</strong>.</li>
+<li>Read Part 1 carefully and find the link to <strong>your puzzle input</strong>. <strong>Use your own puzzle input.</strong> The examples are for testing; they are not your full input. Part 2 will unlock after Advent of Code accepts your Part 1 answer. <a href="https://adventofcode.com/2015/day/1" target="_blank">Direct link to 2015, Day 1</a></li>
+</ol>
+<h2 id="4-open-the-repository-in-codespaces">4. Open the repository in Codespaces</h2>
+<ol type="1">
+<li>Sign in to GitHub with the account you use for class.</li>
+<li>Open <a href="https://github.com/Hun-APCSA/CodingChallenge.git" target="_blank">this repository</a>.</li>
+<li>Make sure the repository's branch selector shows the default <code>main</code>.</li>
+<li>Click the green <strong>Code</strong> button, then select the <strong>Codespaces</strong> tab.</li>
+<li>Click <strong>Create codespace on main</strong> (or the displayed default branch).</li>
+<li>Wait for the editor to finish loading.</li>
+</ol>
+<h2 id="5-create-your-branch">5. Create your branch</h2>
+<p>A branch gives you a separate version of the project for your work. <strong>Create your branch before editing files.</strong></p>
+<ol type="1">
+<li>Click the current branch name in the <strong>bottom-left corner</strong> of Codespaces.</li>
+<li>Choose <strong>Create new branch…</strong>. If you see a search box first, enter your new branch name and select the option to create it.</li>
+<li>Name the branch with <strong>your last name</strong>, using lowercase letters and no spaces. For example, Maria Garcia would use <code>garcia</code>.</li>
+<li>Press <strong>Enter</strong> and confirm that the bottom-left branch name now shows your last name.</li>
+</ol>
+<h2 id="6-plan-code-and-test">6. Plan, code, and test</h2>
+<ul>
+<li><p>Create these two files using the <strong>New File</strong> button in the Explorer panel:</p></li>
+<li><p>| File | Required class name | Purpose | | --- | --- | --- | | <code>Day1Part1.java</code> | <code>Day1Part1</code> | Solve Part 1 | | <code>Day1Part2.java</code> | <code>Day1Part2</code> | Solve Part 2 |</p></li>
+<li><p>Each file should be a complete program with its own <code>public static void main(String[] args)</code> method.</p></li>
+<li><p><strong>For each part, follow this process:</strong></p>
+<ol type="1">
+<li><strong>Write pseudocode in comments first.</strong> Describe your planned steps in plain language, including what to track, what to repeat, and how to determine the answer. Comments such as “solve the problem” are too vague.</li>
+<li><strong>Translate your pseudocode into Java.</strong> Place the working code alongside the comments it implements.</li>
+<li><strong>Leave the pseudocode comments in your final file.</strong></li>
+<li>Test your program using the puzzle's examples and check the expected results.</li>
+<li>Run your program with your own full puzzle input and print the answer.</li>
+<li>Enter your program's answer in Advent of Code and submit it. Finish and submit Part 1 before reading and completing Part 2. Your goal is to earn <strong>both stars for Day 1 of 2015</strong>.</li>
+</ol></li>
+</ul>
+<h2 id="7-commit-and-push-your-work">7. Commit and push your work</h2>
+<p>Saving a file keeps it in your Codespace. <strong>Committing records your changes; pushing sends those commits to GitHub.</strong></p>
+<ol type="1">
+<li>Save both files and confirm you are on your last-name branch.</li>
+<li>Open <strong>Source Control</strong> on the left sidebar—the icon looks like connected branches.</li>
+<li>Click the <strong>+</strong> beside each Java file to stage it.</li>
+<li>Enter a commit message, such as <code>Complete 2015 Day 1 parts 1 and 2</code>.</li>
+<li>Click <strong>Commit</strong>.</li>
+<li>Click <strong>Publish Branch</strong> to push your new branch. For later commits, use <strong>… → Push</strong> in Source Control.</li>
+<li>Return to the repository on GitHub, refresh, and select your last-name branch. Open both files to confirm that your final code and pseudocode comments are there. If GitHub reports a permissions problem or asks you to create a fork, tell your teacher so your work reaches the class repository.</li>
+</ol>
+<h2 id="before-you-finish">Before you finish</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />I logged in to Advent of Code with my school Google account.</label></li>
+<li><label><input type="checkbox" />I joined the class private leaderboard.</label></li>
+<li><label><input type="checkbox" />I completed both parts of <strong>2015, Day 1</strong>, and earned two stars.</label></li>
+<li><label><input type="checkbox" />My branch is named with my last name.</label></li>
+<li><label><input type="checkbox" />My solutions are in <code>Day1Part1.java</code> and <code>Day1Part2.java</code>.</label></li>
+<li><label><input type="checkbox" />Both files contain the pseudocode I wrote before coding.</label></li>
+<li><label><input type="checkbox" />I committed and pushed my final work.</label></li>
+<li><label><input type="checkbox" />I verified both files on my branch on GitHub.</label></li>
+</ul>
+
+</main>
+
+</body></html>

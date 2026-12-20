@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 4</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../apcsa/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">AP Computer Science A · Unit 4</div>
+<h1 id="unit-4">Unit 4</h1>
+<h3 id="problem-set-4"><a href="https://classroom50.org/Hun-APCSA/apcsa/assignments/unit-4/accept?k=1ktxp4l7" target="_blank">Problem Set 4</a></h3>
+<div data-readme="AP-CompSciA/Unit4"></div>
+
+</main>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+  <script>
+    document.querySelectorAll("[data-readme]").forEach(el => {
+      const repo = el.dataset.readme;        // owner/name
+      const file = el.dataset.file || "";    // optional path, e.g. docs/lesson1.md
+      const branch = el.dataset.branch || ""; // optional branch name
+      el.classList.add("markdown-body");
+      el.textContent = "Loading…";
+
+      const encoded = file.split("/").map(encodeURIComponent).join("/");
+      const base = file
+        ? `https://api.github.com/repos/${repo}/contents/${encoded}`
+        : `https://api.github.com/repos/${repo}/readme`;
+      const url = branch ? `${base}?ref=${encodeURIComponent(branch)}` : base;
+
+      // Folder the file lives in, so relative images and links resolve correctly
+      const dir = file.includes("/") ? file.slice(0, file.lastIndexOf("/") + 1) : "";
+      const refPath = branch ? branch.split("/").map(encodeURIComponent).join("/") : "HEAD";
+
+      fetch(url, { headers: { Accept: "application/vnd.github.raw+json" } })
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(md => {
+          el.innerHTML = DOMPurify.sanitize(marked.parse(md));
+
+          const rawBase = `https://raw.githubusercontent.com/${repo}/${refPath}/${dir}`;
+          const blobBase = `https://github.com/${repo}/blob/${refPath}/${dir}`;
+          const isRelative = u => u && !/^([a-z]+:|#|\/\/)/i.test(u);
+          el.querySelectorAll("img").forEach(i => {
+            const s = i.getAttribute("src");
+            if (isRelative(s)) i.src = new URL(s, rawBase).href;
+          });
+          el.querySelectorAll("a").forEach(a => {
+            const h = a.getAttribute("href");
+            if (isRelative(h)) a.href = new URL(h, blobBase).href;
+          });
+        })
+        .catch(e => { el.textContent = "Couldn't load file (" + e.message + ")."; });
+    });
+  </script>
+
+</body></html>

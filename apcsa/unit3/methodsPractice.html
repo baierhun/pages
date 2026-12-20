@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Game Project: Player</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../apcsa/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">AP Computer Science A · Unit 3</div>
+<h2 id="video-game-project-player">Video Game Project: Player</h2>
+<p>Create a Java class called <code>Player</code> to represent the player character.</p>
+<p>Instance variables: <code>String name</code>, <code>int health</code>, <code>int level</code></p>
+<p>Methods to write:</p>
+<ul>
+<li><p>A constructor to initialize all instance variables</p></li>
+<li><p>Getters for all three instance variables</p></li>
+<li><p><code>isAlive()</code> — returns whether health is greater than 0</p></li>
+<li><p><code>takeDamage(int damage)</code> — decreases health by the damage amount</p></li>
+<li><p><code>getDescription()</code> — returns a String describing the player</p></li>
+</ul>
+<h2 id="video-game-project-weapon">Video Game Project: Weapon</h2>
+<p>Create a Java class called <code>Weapon</code> to represent a weapon in the game.</p>
+<p>Instance variables: <code>String name</code>, <code>int damage</code>, <code>double weight</code></p>
+<p>Methods to write:</p>
+<ul>
+<li><p>A constructor to initialize all instance variables</p></li>
+<li><p>Getters for all three instance variables</p></li>
+<li><p><code>calculateDamage(int bonus)</code> — returns damage plus the bonus</p></li>
+<li><p><code>isHeavy()</code> — returns whether weight is greater than 10</p></li>
+<li><p><code>getDescription()</code> — returns a String describing the weapon</p></li>
+</ul>
+<h2 id="video-game-project-enemy">Video Game Project: Enemy</h2>
+<p>Create a Java class called <code>Enemy</code> to represent an enemy in the game.</p>
+<p>Instance variables: <code>String name</code>, <code>int health</code>, <code>int damage</code></p>
+<p>Methods to write:</p>
+<ul>
+<li><p>A constructor to initialize all instance variables</p></li>
+<li><p>Getters for all three instance variables</p></li>
+<li><p><code>isAlive()</code> — returns whether health is greater than 0</p></li>
+<li><p><code>takeDamage(int damageAmount)</code> — decreases health by the damage amount</p></li>
+<li><p><code>getDescription()</code> — returns a String describing the enemy</p></li>
+</ul>
+<div class="break"></div>
+
+<h2 id="video-game-project-potion">Video Game Project: Potion</h2>
+<p>Create a Java class called <code>Potion</code> to represent a potion the player can use.</p>
+<p>Instance variables: <code>String name</code>, <code>int healingAmount</code>, <code>double price</code></p>
+<p>Methods to write:</p>
+<ul>
+<li><p>A constructor to initialize all instance variables</p></li>
+<li><p>Getters for all three instance variables</p></li>
+<li><p><code>canAfford(double gold)</code> — returns whether the player has enough gold</p></li>
+<li><p><code>calculateHealing(int bonus)</code> — returns the healing amount plus the bonus</p></li>
+<li><p><code>getDescription()</code> — returns a String describing the potion</p></li>
+</ul>
+<h2 id="video-game-project-spell">Video Game Project: Spell</h2>
+<p>Create a Java class called <code>Spell</code> to represent a magical spell.</p>
+<p>Instance variables: <code>String name</code>, <code>int damage</code>, <code>int manaCost</code></p>
+<p>Methods to write:</p>
+<ul>
+<li><p>A constructor to initialize all instance variables</p></li>
+<li><p>Getters for all three instance variables</p></li>
+<li><p><code>canCast(int mana)</code> — returns whether the player has enough mana</p></li>
+<li><p><code>calculateDamage(int bonus)</code> — returns damage plus the bonus</p></li>
+<li><p><code>getDescription()</code> — returns a String describing the spell</p></li>
+</ul>
+<h2 id="video-game-project-treasure">Video Game Project: Treasure</h2>
+<p>Create a Java class called <code>Treasure</code> to represent treasure found in the game.</p>
+<p>Instance variables: <code>String name</code>, <code>double value</code>, <code>int rarity</code></p>
+<p>Methods to write:</p>
+<ul>
+<li><p>A constructor to initialize all instance variables</p></li>
+<li><p>Getters for all three instance variables</p></li>
+<li><p><code>isRare()</code> — returns whether rarity is 4 or higher</p></li>
+<li><p><code>calculateValue(double multiplier)</code> — returns the value multiplied by the multiplier</p></li>
+<li><p><code>getDescription()</code> — returns a String describing the treasure</p></li>
+</ul>
+
+</main>
+
+</body></html>

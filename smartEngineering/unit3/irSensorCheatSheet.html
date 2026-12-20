@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IR Transmitter/Receiver — UNO R4 WiFi</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions · Unit 3</div>
+<h1 id="ir-transmitterreceiver--uno-r4-wifi">IR Transmitter/Receiver — UNO R4 WiFi</h1>
+<h2 id="wiring">Wiring</h2>
+<p>For a bare <strong>IR LED transmitter</strong> and <strong>phototransistor receiver</strong>. Check the receiver’s datasheet for collector/emitter identification; leg lengths vary.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Connection</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IR LED anode (+, usually longer leg)</td>
+<td>D7 through a <strong>1 kΩ resistor</strong></td>
+</tr>
+<tr class="even">
+<td>IR LED cathode (−, usually shorter leg)</td>
+<td>GND</td>
+</tr>
+<tr class="odd">
+<td>Receiver collector</td>
+<td>A0</td>
+</tr>
+<tr class="even">
+<td>Receiver emitter</td>
+<td>GND</td>
+</tr>
+<tr class="odd">
+<td><strong>10 kΩ resistor</strong></td>
+<td>Between A0 and 5V</td>
+</tr>
+</tbody>
+</table>
+<p>Point the transmitter toward the receiver. Lower readings mean more received IR.</p>
+<h2 id="code">Code</h2>
+<pre class="cpp"><code>const int IR_TX_PIN = 7;
+const int IR_RX_PIN = A0;
+
+void setup() {
+  Serial.begin(115200);
+  analogReadResolution(10);
+
+  pinMode(IR_TX_PIN, OUTPUT);
+  digitalWrite(IR_TX_PIN, HIGH);
+}
+
+void loop() {
+  int irValue = analogRead(IR_RX_PIN);
+
+  Serial.print(&quot;IR reading: &quot;);
+  Serial.println(irValue);
+
+  delay(100);
+}</code></pre>
+
+</main>
+
+</body></html>

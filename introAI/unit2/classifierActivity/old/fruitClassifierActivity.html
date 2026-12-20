@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🍎 Activity: “Is This a Fruit?” – Classifier Challenge</title>
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="stylesheet" href="../../../../desk/lesson.css">
+<link rel="stylesheet" href="../../../../introAI/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Intro to AI · Unit 2</div>
+<h1 id="apple-activity-is-this-a-fruit--classifier-challenge">🍎 Activity: “Is This a Fruit?” – Classifier Challenge</h1>
+<h3 id="dart-objective">🎯 Objective</h3>
+<p>Design a rule-based system to classify fruits from a <strong>pre-defined list</strong>. Then test your system with a partner and try to find weaknesses in each other’s rules.</p>
+<hr />
+<h2 id="pencil-part-1-choose-your-target-fruit">📝 Part 1: Choose Your Target Fruit</h2>
+<p>Select <strong>one fruit from this list</strong>:</p>
+<ul>
+<li>Apple</li>
+<li>Banana</li>
+<li>BlackBerry</li>
+<li>Cantaloupe</li>
+<li>Cherry</li>
+<li>Grape</li>
+<li>Orange</li>
+<li>Papaya</li>
+<li>Peach</li>
+<li>Pear</li>
+<li>Raspberry</li>
+<li>Strawberry</li>
+</ul>
+<blockquote>
+<p>⚠️ Some fruits may look similar or have variants — this will make your rules more interesting!</p>
+</blockquote>
+<hr />
+<h2 id="receipt-part-2-define-your-category">🧾 Part 2: Define Your Category</h2>
+<p>Write a clear definition:</p>
+<ul>
+<li>What counts as <strong>YES</strong> (your target fruit)?</li>
+<li>What counts as <strong>NO</strong> (anything else on the list)?</li>
+</ul>
+<hr />
+<h2 id="straight_ruler-part-3-build-your-rule-system">📏 Part 3: Build Your Rule System</h2>
+<p>You must create <strong>6–8 rules minimum</strong>.</p>
+<h3 id="your-rules-must-include-at-least">Your rules must include at least:</h3>
+<ul>
+<li>✅ <strong>2 YES rules</strong> – features that must be true for it to be classified as your fruit</li>
+<li>❌ <strong>2 NO rules</strong> – features that automatically disqualify it</li>
+</ul>
+<p>⚖️ Don't forget about <strong>edge cases</strong> – the tricky situations outside of the "norm" (like different colors, sizes, or shapes)</p>
+<h3 id="rule-guidelines">Rule Guidelines:</h3>
+<ul>
+<li>Be <strong>clear and specific</strong></li>
+<li>Base rules on <strong>observable features</strong></li>
+<li>Avoid vague language (no “looks like a fruit” or “seems sweet”)</li>
+</ul>
+<hr />
+<h2 id="arrows_counterclockwise-part-4-exchange-and-test">🔄 Part 4: Exchange and Test</h2>
+<ol type="1">
+<li>Swap your rules with a classmate.</li>
+<li>Use the <strong>random fruit image webpage</strong> to test each other’s classifier.
+<ul>
+<li>Go to the webpage and show a random fruit</li>
+<li>For every fruit, read the rules and determine if the fruit on the webpage is the classifier's target fruit.</li>
+<li>Record yes or no, then reveal the fruit on the webpage to check if the classifier classified the fruit correctly. Record the result</li>
+<li>Write the name of the fruit under the <code>Image</code> heading below
+<ul>
+<li>Make sure to write it exactly as it appears so your partner can search for it.</li>
+</ul></li>
+<li>Do this for a minimum of 10 fruits</li>
+</ul></li>
+<li>Record results:</li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>Image</th>
+<th>YES/NO</th>
+<th>Correct?</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="warning-part-5-find-failures">⚠️ Part 5: Find Failures</h2>
+<p>Look for:</p>
+<ul>
+<li>❌ False Positives (wrongly classified as YES)</li>
+<li>❌ False Negatives (wrongly classified as NO)</li>
+</ul>
+<p>Answer:</p>
+<ul>
+<li>Which images broke the rules?</li>
+<li>Which rules caused mistakes?</li>
+<li>Are any rules unclear or conflicting?</li>
+</ul>
+<hr />
+<h2 id="wrench-part-6-improve-your-rules">🔧 Part 6: Improve Your Rules</h2>
+<ul>
+<li>➕ Add at least <strong>2 new rules</strong></li>
+<li>🔁 Modify at least <strong>2 existing rules</strong></li>
+</ul>
+<p>Then retest.</p>
+<hr />
+<h2 id="test_tube-example">🧪 Example</h2>
+<h3 id="target-fruit-tomato">Target Fruit: Tomato</h3>
+<p><strong>Definition:</strong> medium, round fruit, red, yellow, or green variants, with seeds inside.</p>
+<p><strong>Rules:</strong></p>
+<ul>
+<li><p><strong>YES:</strong></p>
+<ul>
+<li>Round shape</li>
+<li>Red, yellow, or green color</li>
+</ul></li>
+<li><p><strong>NO:</strong></p>
+<ul>
+<li>Grows underground</li>
+<li>Has multiple small seeds on the outside</li>
+</ul></li>
+<li><p><strong>Edge Cases:</strong></p>
+<ul>
+<li>Small variant → still count as cherry tomato</li>
+<li>If shown on a vine → still count as tomato</li>
+</ul></li>
+</ul>
+<p><strong>Test Examples:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Image</th>
+<th>YES/NO</th>
+<th>Correct?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tomato</td>
+<td>Yes</td>
+<td>✅</td>
+</tr>
+<tr class="even">
+<td>Grape</td>
+<td>NO</td>
+<td>✅</td>
+</tr>
+<tr class="odd">
+<td>Cherry</td>
+<td>NO</td>
+<td>🤔 debate</td>
+</tr>
+<tr class="even">
+<td>Raspberry</td>
+<td>NO</td>
+<td>✅</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Clear rules and edge-case handling are important.</p>
+</blockquote>
+<hr />
+<h2 id="jigsaw-reflection">🧩 Reflection</h2>
+<ul>
+<li>Were your rules ever perfect? Why or why not?</li>
+<li>Which fruits were hardest to classify?</li>
+<li>Did edge cases break your rules?</li>
+<li>How did testing with your partner improve your system?</li>
+</ul>
+<hr />
+
+</main>
+
+</body></html>

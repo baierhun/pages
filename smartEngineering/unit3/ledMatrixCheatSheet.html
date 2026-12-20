@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onboard LED Matrix — UNO R4 WiFi</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions · Unit 3</div>
+<h1 id="onboard-led-matrix--uno-r4-wifi">Onboard LED Matrix — UNO R4 WiFi</h1>
+<h2 id="wiring">Wiring</h2>
+<p>No wiring needed. The matrix is built into the board.</p>
+<h2 id="code">Code</h2>
+<pre class="cpp"><code>#include &quot;Arduino_LED_Matrix.h&quot;
+
+ArduinoLEDMatrix matrix;
+
+// 1 = LED on, 0 = LED off
+uint8_t picture[8][12] = {
+  {0,0,0,0,0,0,0,0,0,0,0,0},
+  {0,0,0,1,1,0,0,1,1,0,0,0},
+  {0,0,0,1,1,0,0,1,1,0,0,0},
+  {0,0,0,0,0,0,0,0,0,0,0,0},
+  {0,0,1,0,0,0,0,0,0,1,0,0},
+  {0,0,0,1,0,0,0,0,1,0,0,0},
+  {0,0,0,0,1,1,1,1,0,0,0,0},
+  {0,0,0,0,0,0,0,0,0,0,0,0}
+};
+
+void setup() {
+  matrix.begin();
+  matrix.renderBitmap(picture, 8, 12);
+}
+
+void loop() {
+  matrix.renderBitmap(picture, 8, 12);
+  delay(3000);
+  matrix.clear();
+  delay(3000);
+}</code></pre>
+
+</main>
+
+</body></html>

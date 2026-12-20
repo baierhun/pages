@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Designing a Player class</title><link rel="stylesheet" href="../../desk/style.css">
+<link rel="stylesheet" href="../theme.css"><body><main class="deck">
+<small>AP CSA / Unit 3 / Methods practice</small>
+<article><h2>Designing a Player class</h2>
+<p>Two players enter a game. One takes 8 damage. How can we make sure only that player's health changes?</p>
+<p>Sketch the fields you would give each player.</p></article>
+<article hidden><h2>Give each player a state</h2>
+<pre>private String name;
+private int health;
+private int level;</pre>
+<p>Which field does a hit change? Why should each object have its own copy?</p></article>
+<article hidden><h2>Trace the hit</h2>
+<pre>public void takeDamage(int damage) {
+    health -= damage;
+}</pre>
+<p>Ada starts with 12 health. Jo starts with 9. After <code>ada.takeDamage(8)</code>, what does each player have?</p></article>
+<article hidden><h2>Ada has 4. Jo still has 9.</h2>
+<p>Now Ada takes another 4 damage. Should she still be alive?</p>
+<pre>public boolean isAlive() {
+    return health > 0;
+}</pre>
+<p>What would go wrong if we used <code>&gt;=</code> here?</p></article>
+<article hidden><h2>Your turn</h2><p>Write the Player constructor and getters. Then test two players at exactly zero and one health.</p><a href="assignment.html">Open assignment →</a></article>
+<footer><button>← Back</button><output></output><button>Next →</button></footer>
+</main><script src="../../desk/slides.js"></script></body></html>

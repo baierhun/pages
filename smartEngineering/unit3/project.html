@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 3 Project: Connected Boards</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions · Unit 3</div>
+<div class="title">
+    <h1>
+        Unit 3 Project: Connected Boards
+    </h1>
+    <div class="print-on">
+        <strong>Name:</strong>&nbsp;<span>&nbsp;</span>
+        <strong>Partner:</strong>&nbsp;<span>&nbsp;</span>
+    </div>
+</div>
+
+<h2 id="submission---each-student">Submission - Each Student</h2>
+<p>Submit as a PDF on Canvas (I will not accept shared Google Docs):</p>
+<ul>
+<li>Your Arduino code.</li>
+<li>A brief reflection explaining:
+<ul>
+<li>How your board sends and receives data.</li>
+<li>One problem you encountered and how you solved it.</li>
+<li>Your contribution to the project.</li>
+</ul></li>
+</ul>
+<h2 id="your-challenge">Your Challenge</h2>
+<p>Work with a partner to build a connected system using two Arduino boards. Each board must read two inputs and control two outputs.</p>
+<p>Your inputs must control your partner’s outputs, and your partner’s inputs must control yours. Use MQTT and Home Assistant to send and receive the data.</p>
+<p>Choose a purpose for your system and explain how its inputs and outputs work together.</p>
+<h2 id="requirements-for-each-student">Requirements for Each Student</h2>
+<h3 id="two-inputs">Two Inputs</h3>
+<ul>
+<li>At least one input must be an <strong>ultrasonic sensor</strong> or an <strong>IR transmitter/receiver setup</strong> used to detect something.</li>
+<li>The IR transmitter and receiver together count as <strong>one input setup</strong>.</li>
+<li>Choose your second input.</li>
+</ul>
+<h3 id="two-outputs">Two Outputs</h3>
+<ul>
+<li>One output must be the <strong>onboard LED matrix</strong>.</li>
+<li>Choose your second output.</li>
+</ul>
+<h3 id="communication">Communication</h3>
+<ul>
+<li>Publish data from both inputs.</li>
+<li>Subscribe to the messages needed to control both outputs.</li>
+<li>Each input must control a different output on your partner’s board.</li>
+<li>Both outputs must respond to your partner’s inputs.</li>
+<li>Both boards must send and receive data while the project is running.</li>
+</ul>
+<p>Your partnership needs <strong>four inputs and four outputs total</strong>.</p>
+<h2 id="plan-your-connections">Plan Your Connections</h2>
+<p>Complete this table before building. Describe the exact trigger and response.</p>
+<p>For example: “When the distance is less than 15 cm, display a warning symbol on my partner’s LED matrix.”</p>
+<table style="width:100%; border-collapse:collapse; font-size:0.9rem;">
+    <thead>
+        <tr>
+            <th style="border:1px solid #ccc; padding:4px 6px; text-align:left;">Input</th>
+            <th style="border:1px solid #ccc; padding:4px 6px; text-align:left;">Output on Partner’s Board</th>
+            <th style="border:1px solid #ccc; padding:4px 6px; text-align:left;">Trigger and Response</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student A — Input 1:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student B — Output 1:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;"></td>
+        </tr>
+        <tr>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student A — Input 2:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student B — Output 2:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;"></td>
+        </tr>
+        <tr>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student B — Input 1:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student A — Output 1:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;"></td>
+        </tr>
+        <tr>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student B — Input 2:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;">Student A — Output 2:</td>
+            <td style="border:1px solid #ccc; padding:4px 6px;"></td>
+        </tr>
+    </tbody>
+</table>
+
+<p>For each connection, record:</p>
+<ul>
+<li>The MQTT topic.</li>
+<li>The message or values being sent.</li>
+<li>What the receiving board should do.</li>
+</ul>
+<h2 id="build-and-test">Build and Test</h2>
+<ol type="1">
+<li>Test each input and output on your own board.</li>
+<li>Agree on MQTT topics, message values, and what each received message should do.</li>
+<li>Connect the boards through MQTT and Home Assistant.</li>
+<li>Test all four input-to-output connections.</li>
+<li>Test repeated triggers and changes back to the normal state. Decide what happens when a button is released, an object moves away, or a sensor reading changes.</li>
+</ol>
+<h2 id="demonstrate-and-submit">Demonstrate and Submit</h2>
+<h3 id="together">Together</h3>
+<ul>
+<li>Demonstrate all four connections.</li>
+<li>Explain your system’s purpose and how the two boards work together.</li>
+</ul>
+<h2 id="success-criteria">Success Criteria</h2>
+<ul>
+<li>Each board has two inputs and two outputs.</li>
+<li>Each student meets the required sensor and output choices.</li>
+<li>All four cross-board connections work reliably.</li>
+<li>Both boards send and receive data.</li>
+<li>Both students can explain their own wiring and code.</li>
+</ul>
+
+</main>
+
+</body></html>

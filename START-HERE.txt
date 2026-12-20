@@ -1,0 +1,11 @@
+Open html-site as your VS Code workspace. Start Microsoft Live Preview on index.html.
+The dashboard follows explicit HTML paths. Use the published dashboard for Canvas embed copying.
+Internet access is still needed for third-party media, hosted scripts and AP CSA problem sets loaded from GitHub.
+
+For publishing, use a branch and keep your current repository history. Place the CONTENTS of html-site at the same publishing root, including .nojekyll. Keep your .git folder. Retire the old Markdown and _layouts after checking the branch. Check Git includes the three existing PDFs (the original .gitignore ignores new PDFs). Check an existing Canvas embed in Student View after publishing.
+
+Edit assignment.html files directly. Same-name folders with an index.html redirect preserve old extensionless paths. Leave those in place. Some also contain real resources. New pages need only the HTML file if you use explicit .html links.
+Copy templates/unit/assignment.html or slides.html into a course unit folder. Rename the file, edit the title and body, then add a line under the appropriate heading in that course's content.js, for example
+    ["Array practice", "unit4/array-practice.html", "assignment"],
+The homepage uses courses.js. Each course uses theme.css. Common styles live in desk/lesson.css, assets/style.css and desk/style.css. Custom interactive pages retain their own styles.
+The dashboard mirrors the old README selections. Other converted pages remain available by URL. See link-review.txt for unresolved links. This is a public site, including unlisted material.

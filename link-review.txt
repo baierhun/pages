@@ -1,0 +1,11 @@
+Original README references still without a verified destination
+introAI / ["Hunt for AI Assignment", "unit1/huntforAIVideo", "missing"],
+introAI / ["Debate Instructions", "unit1/debateInstructions", "missing"],
+introAI / ["Part I", "final/partI", "missing"],
+introAI / ["Part II", "final/partII", "missing"],
+smartEngineering / ["Project Outline", "unit1/projectOutline", "missing"],
+introCS / ["Coding Challenge", "unit1/codingChallenge", "missing"],
+Four fruit activities and three NPC resources use archived files.
+Intro CS Coding Challenge Instructions uses shared/codingChallengeInstructions.html.
+Smart Engineering Unit 1 Project uses unit1/unitProject.html.
+Both classroom games are preserved. game.html is the dashboard version and game-original.html is the former Markdown version.

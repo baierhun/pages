@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intro to CS — Unit 3 Practice Test</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../introCS/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Intro to CS · Unit 3</div>
+<div class="title">
+  <h1>Intro to CS — Unit 3 Practice Test</h1>
+</div>
+
+<h2 id="part-i--free-response">Part I — Free Response</h2>
+<p>For Questions 1–4, assume these shapes already exist:</p>
+<pre class="python"><code>ball = Circle(200, 200, 20, fill=&#39;blue&#39;)
+target = Rect(300, 150, 50, 100, fill=&#39;gold&#39;)</code></pre>
+<h5 id="1-mouse-position">1. Mouse Position</h5>
+<p>Write an <code>onMousePress</code> event handler that changes the ball’s fill to green if the click is above the middle of the canvas. Otherwise, change its fill to purple.</p>
+<div style="height: 2in;"></div>
+
+<h5 id="2-key-events">2. Key Events</h5>
+<p>Write an <code>onKeyPress</code> event handler that:</p>
+<ul>
+<li>Moves the ball 10 to right when the right arrow is pressed.</li>
+<li>Moves the ball 10 to left when the left arrow is pressed.</li>
+<li>Does nothing when any other key is pressed.</li>
+</ul>
+<div class="break"></div>
+
+<h5 id="3-clicking-a-shape">3. Clicking a Shape</h5>
+<p>Write an <code>onMousePress</code> event handler that increases the ball’s radius by 5 only if the click hits the ball.</p>
+<div style="height: 1.5in;"></div>
+
+<h5 id="4-checking-for-contact">4. Checking for Contact</h5>
+<p>Write an <code>onKeyPress</code> event handler that does the following when the right arrow is pressed:</p>
+<ol type="1">
+<li>Moves the ball 10 to right.</li>
+<li>Checks whether the ball touches the target.</li>
+<li>Changes the target’s fill to red if they touch, or gold otherwise.</li>
+</ol>
+<div style="height: 2in;"></div>
+
+<h5 id="5-fix-the-syntax">5. Fix the Syntax</h5>
+<p>Rewrite the following code so it runs correctly.</p>
+<pre class="python"><code>def onKeyPress(key):
+    if key = &#39;up&#39;
+        ball.centerY -= 10
+    else
+        ball.centerY += 10</code></pre>
+<div class="break"></div>
+
+<h5 id="6-fix-the-indentation">6. Fix the Indentation</h5>
+<p>The programmer wants the ball to turn red only when the user clicks in the left half of the canvas. Rewrite the code correctly.</p>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    if mouseX &lt; 200:
+    ball.fill = &#39;red&#39;</code></pre>
+<div style="height: 1.25in;"></div>
+
+<h5 id="7-fix-the-logic">7. Fix the Logic</h5>
+<p>The programmer wants exactly one circle drawn per click:</p>
+<ul>
+<li>A red circle if the click is left of <code>x = 200</code>.</li>
+<li>A blue circle otherwise.</li>
+</ul>
+<p>Explain the problem and rewrite the code.</p>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    if mouseX &lt; 200:
+        Circle(mouseX, mouseY, 20, fill=&#39;red&#39;)
+    Circle(mouseX, mouseY, 20, fill=&#39;blue&#39;)</code></pre>
+<div style="height: 1.75in;"></div>
+
+<h5 id="8-fix-the-method">8. Fix the Method</h5>
+<p>The programmer wants to check whether two shapes touch. Rewrite the code using the correct method.</p>
+<pre class="python"><code>if ball.hits(target):
+    ball.fill = &#39;green&#39;</code></pre>
+<div class="break"></div>
+
+<h2 id="part-ii--multiple-choice">Part II — Multiple Choice</h2>
+<p><strong>Directions:</strong> Select the best answer for each question.</p>
+<h5 id="9-which-condition-evaluates-to-true">9. Which condition evaluates to <code>True</code>?</h5>
+<pre class="python"><code>traingle = Star(100, 200, 30, 3)
+triangle.speedX = 200
+triangle.speedY = 75</code></pre>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> <span class="answer-code">triangle.speedX &lt; 200</span></td>
+    <td><strong>B.</strong> <span class="answer-code">triangle.speedY != 75</span></td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> <span class="answer-code">triangle.speedX &lt;= 200</span></td>
+    <td><strong>D.</strong> <span class="answer-code">triangle.speedY &gt;= 100</span></td>
+  </tr>
+</table>
+
+<h5 id="10-what-is-the-difference-between--and-">10. What is the difference between <code>=</code> and <code>==</code>?</h5>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> <span class="answer-code">=</span> assigns a value; <span class="answer-code">==</span> checks whether two values are equal.</td>
+    <td><strong>B.</strong> <span class="answer-code">=</span> compares values; <span class="answer-code">==</span> assigns a value.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> Both assign values.</td>
+    <td><strong>D.</strong> Both compare values.</td>
+  </tr>
+</table>
+
+<h5 id="11-when-does-the-indented-code-inside-an-if-statement-run">11. When does the indented code inside an <code>if</code> statement run?</h5>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> Every time the program starts.</td>
+    <td><strong>B.</strong> Only when the condition is <span class="answer-code">False</span>.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> Only when the user presses a key.</td>
+    <td><strong>D.</strong> When execution reaches the statement and its condition is <span class="answer-code">True</span>.</td>
+  </tr>
+</table>
+
+<h5 id="12-what-does-ballhitsmousex-mousey-check">12. What does <code>ball.hits(mouseX, mouseY)</code> check?</h5>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> Whether the ball touches another shape.</td>
+    <td><strong>B.</strong> Whether the ball makes contact with the point <span class="answer-code">(mouseX, mouseY)</span>.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> Whether the ball is moving.</td>
+    <td><strong>D.</strong> Whether the mouse is on the left half of the canvas.</td>
+  </tr>
+</table>
+
+<div class="break"></div>
+
+<h5 id="13-what-shapes-are-drawn-when-the-user-clicks-at-100-100">13. What shapes are drawn when the user clicks at <code>(100, 100)</code>?</h5>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    if mouseX &lt; 200:
+        Circle(mouseX, mouseY, 20, fill=&#39;cyan&#39;)
+    if mouseY &lt; 200:
+        Star(mouseX, mouseY, 30, 5, fill=&#39;gold&#39;)</code></pre>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> Only a cyan circle.</td>
+    <td><strong>B.</strong> Only a gold star.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> A cyan circle and a gold star.</td>
+    <td><strong>D.</strong> No shapes.</td>
+  </tr>
+</table>
+
+<h5 id="14-what-color-is-the-ball-after-the-user-clicks-at-200-200">14. What color is the ball after the user clicks at <code>(200, 200)</code>?</h5>
+<pre class="python"><code>ball = Circle(200, 200, 20, fill=&#39;gray&#39;)
+
+def onMousePress(mouseX, mouseY):
+    if mouseX &lt; 200:
+        ball.fill = &#39;red&#39;
+    else:
+        ball.fill = &#39;blue&#39;</code></pre>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> Red.</td>
+    <td><strong>B.</strong> Blue.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> Gray.</td>
+    <td><strong>D.</strong> The code produces an error.</td>
+  </tr>
+</table>
+
+<h5 id="15-what-is-the-balls-final-centerx-after-the-user-presses-right-right-left-and-space-in-that-order">15. What is the ball’s final <code>centerX</code> after the user presses right, right, left, and space, in that order?</h5>
+<pre class="python"><code>ball = Circle(100, 200, 20)
+
+def onKeyPress(key):
+    if key == &#39;right&#39;:
+        ball.centerX += 15
+    if key == &#39;left&#39;:
+        ball.centerX -= 10</code></pre>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> <span class="answer-code">120</span></td>
+    <td><strong>B.</strong> <span class="answer-code">130</span></td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> <span class="answer-code">110</span></td>
+    <td><strong>D.</strong> <span class="answer-code">100</span></td>
+  </tr>
+</table>
+
+<h5 id="16-before-running-each-version-the-ball-has-a-radius-of-25-and-a-fill-of-blue-which-statement-describes-the-final-results">16. Before running each version, the ball has a radius of <code>25</code> and a fill of <code>'blue'</code>. Which statement describes the final results?</h5>
+<p><strong>Version A</strong></p>
+<pre class="python"><code>if ball.radius &lt; 30:
+    ball.radius += 10
+if ball.radius &gt;= 30:
+    ball.fill = &#39;red&#39;</code></pre>
+<p><strong>Version B</strong></p>
+<pre class="python"><code>if ball.radius &lt; 30:
+    ball.radius += 10
+else:
+    ball.fill = &#39;red&#39;</code></pre>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> Both versions end with a radius of 35 and a red fill.</td>
+    <td><strong>B.</strong> Both versions end with a radius of 35 and a blue fill.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> Both end with a radius of 35. Version A is blue; Version B is red.</td>
+    <td><strong>D.</strong> Both end with a radius of 35. Version A is red; Version B is blue.</td>
+  </tr>
+</table>
+
+<h5 id="17-the-user-clicks-at-125-125-and-then-at-300-300-what-is-the-buttons-fill-after-the-second-click">17. The user clicks at <code>(125, 125)</code> and then at <code>(300, 300)</code>. What is the button’s fill after the second click?</h5>
+<pre class="python"><code>button = Rect(100, 100, 100, 50, fill=&#39;gray&#39;)
+
+def onMousePress(mouseX, mouseY):
+    if button.hits(mouseX, mouseY):
+        button.fill = &#39;green&#39;
+    else:
+        button.fill = &#39;gray&#39;</code></pre>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> Green.</td>
+    <td><strong>B.</strong> Gray.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> Blue.</td>
+    <td><strong>D.</strong> The button disappears.</td>
+  </tr>
+</table>
+
+<div class="break"></div>
+
+<h5 id="18-what-happens-when-the-user-presses-the-up-arrow">18. What happens when the user presses the up arrow?</h5>
+<pre class="python"><code>def onKeyPress(key):
+    if key == &#39;space&#39;:
+        ball.radius += 5
+    else:
+        ball.radius -= 2</code></pre>
+<table class="mcq-choices">
+  <tr>
+    <td><strong>A.</strong> The ball’s radius increases by 5.</td>
+    <td><strong>B.</strong> The ball moves up 2.</td>
+  </tr>
+  <tr>
+    <td><strong>C.</strong> The ball’s radius decreases by 2.</td>
+    <td><strong>D.</strong> Nothing happens.</td>
+  </tr>
+</table>
+
+<hr />
+<h2 id="answer-key">Answer Key</h2>
+<h5 id="1-mouse-position-1">1. Mouse Position</h5>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    if mouseY &lt; 200:
+        ball.fill = &#39;green&#39;
+    else:
+        ball.fill = &#39;purple&#39;</code></pre>
+<h5 id="2-key-events-1">2. Key Events</h5>
+<pre class="python"><code>def onKeyPress(key):
+    if key == &#39;right&#39;:
+        ball.centerX += 10
+    if key == &#39;left&#39;:
+        ball.centerX -= 10</code></pre>
+<h5 id="3-clicking-a-shape-1">3. Clicking a Shape</h5>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    if ball.hits(mouseX, mouseY):
+        ball.radius += 5</code></pre>
+<div class="break"></div>
+
+<h5 id="4-checking-for-contact-1">4. Checking for Contact</h5>
+<pre class="python"><code>def onKeyPress(key):
+    if key == &#39;right&#39;:
+        ball.centerX += 10
+        if ball.hitsShape(target):
+            target.fill = &#39;red&#39;
+        else:
+            target.fill = &#39;gold&#39;</code></pre>
+<h5 id="5-fix-the-syntax-1">5. Fix the Syntax</h5>
+<pre class="python"><code>def onKeyPress(key):
+    if key == &#39;up&#39;:
+        ball.centerY -= 10
+    else:
+        ball.centerY += 10</code></pre>
+<h5 id="6-fix-the-indentation-1">6. Fix the Indentation</h5>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    if mouseX &lt; 200:
+        ball.fill = &#39;red&#39;</code></pre>
+<h5 id="7-fix-the-logic-1">7. Fix the Logic</h5>
+<p>The blue circle is drawn on every click because its line is outside the <code>if</code> statement. Clicking on the left draws both circles.</p>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    if mouseX &lt; 200:
+        Circle(mouseX, mouseY, 20, fill=&#39;red&#39;)
+    else:
+        Circle(mouseX, mouseY, 20, fill=&#39;blue&#39;)</code></pre>
+<h5 id="8-fix-the-method-1">8. Fix the Method</h5>
+<pre class="python"><code>if ball.hitsShape(target):
+    ball.fill = &#39;green&#39;</code></pre>
+<div class="break"></div>
+
+<h3 id="multiple-choice-answers">Multiple-Choice Answers</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Answer</th>
+<th>Explanation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>9</td>
+<td>C</td>
+<td><code>200 &lt;= 200</code> is <code>True</code>.</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>A</td>
+<td><code>=</code> assigns; <code>==</code> compares.</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>D</td>
+<td>The condition must be <code>True</code> when the statement is reached.</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>B</td>
+<td><code>hits</code> checks contact with a point.</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>C</td>
+<td>Both independent conditions are true.</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>B</td>
+<td><code>200 &lt; 200</code> is false, so the <code>else</code> runs.</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>A</td>
+<td><code>100 + 15 + 15 - 10 = 120</code>. Space has no effect.</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>D</td>
+<td>Version A checks its second condition after the radius changes. Version B skips the <code>else</code>.</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>B</td>
+<td>The second click misses the button, so the <code>else</code> runs.</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>C</td>
+<td>The up arrow is not space, so the <code>else</code> runs.</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+
+</body></html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Computer Science A</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../apcsa/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">AP Computer Science A · Unit 3</div>
+<div class="title">
+    <h1>
+        AP Computer Science A
+    </h1>
+    <div class="print-on">
+        <strong>Name:</strong>&nbsp;<span>&nbsp;</span>
+    </div>
+</div>
+
+<h2 id="unit-3-interactive-study-guide">Unit 3 Interactive Study Guide</h2>
+<hr />
+<h2 id="strings">Strings</h2>
+<h3 id="string-basics">String Basics</h3>
+<p>A <code>String</code> is a sequence of ______________________________.</p>
+<p>The <code>length()</code> method returns the number of ______________________________ in a String.</p>
+<p>Example:</p>
+<pre class="java"><code>String word = &quot;Computer&quot;;
+int x = word.length();</code></pre>
+<p>The value of <code>x</code> is __________________.</p>
+<p>A <strong>method</strong> is a block of code that ______________________________ a specific task.</p>
+<p>When we call a method, the information we put inside the parentheses is called an ______________________________.</p>
+<p>The value that a method sends back is called the ______________________________ value.</p>
+<h3 id="charat"><code>charAt()</code></h3>
+<p>The <code>charAt()</code> method returns the ______________________________ at a specified index.</p>
+<p>The index of the first character in a String is __________________.</p>
+<pre class="java"><code>String word = &quot;Computer&quot;;
+char letter = word.charAt(2);</code></pre>
+<p>The value of <code>letter</code> is __________________.</p>
+<p>The argument passed to <code>charAt()</code> represents the character's ______________________________.</p>
+<hr />
+<h2 id="more-string-methods">More String Methods</h2>
+<p>Complete the table.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>What does it do?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>length()</code></td>
+<td>Returns the number of ______________________________</td>
+</tr>
+<tr class="even">
+<td><code>charAt(index)</code></td>
+<td>Returns the ______________________________ at an index</td>
+</tr>
+<tr class="odd">
+<td><code>substring(start, end)</code></td>
+<td>Returns part of a ______________________________</td>
+</tr>
+<tr class="even">
+<td><code>indexOf(str)</code></td>
+<td>Returns the ______________________________ where a String is found</td>
+</tr>
+<tr class="odd">
+<td><code>equals(str)</code></td>
+<td>Checks whether two Strings contain the same ______________________________</td>
+</tr>
+<tr class="even">
+<td><code>compareTo(str)</code></td>
+<td>Compares two Strings ______________________________</td>
+</tr>
+<tr class="odd">
+<td><code>toUpperCase()</code></td>
+<td>Converts letters to ______________________________</td>
+</tr>
+<tr class="even">
+<td><code>toLowerCase()</code></td>
+<td>Converts letters to ______________________________</td>
+</tr>
+</tbody>
+</table>
+<h3 id="string-indexes">String Indexes</h3>
+<p>Consider:</p>
+<pre class="java"><code>String word = &quot;Hello&quot;;</code></pre>
+<table>
+<thead>
+<tr class="header">
+<th>Character</th>
+<th>H</th>
+<th>e</th>
+<th>l</th>
+<th>l</th>
+<th>o</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Index</td>
+<td>_____</td>
+<td>_____</td>
+<td>_____</td>
+<td>_____</td>
+<td>_____</td>
+</tr>
+</tbody>
+</table>
+<p>The last valid index is always ______________________________ than the String's length.</p>
+<h3 id="substring"><code>substring()</code></h3>
+<pre class="java"><code>String word = &quot;Computer&quot;;
+String part = word.substring(1, 4);</code></pre>
+<p>The value of <code>part</code> is ______________________________.</p>
+<p>The first argument tells Java where to ______________________________.</p>
+<p>The second argument tells Java where to ______________________________ (but that index is not included).</p>
+<h3 id="indexof"><code>indexOf()</code></h3>
+<pre class="java"><code>String word = &quot;Computer&quot;;
+int x = word.indexOf(&quot;put&quot;);</code></pre>
+<p>The value of <code>x</code> is __________________.</p>
+<p>If <code>indexOf()</code> cannot find the requested String, it returns __________________.</p>
+<h3 id="equals"><code>equals()</code></h3>
+<p>To compare the contents of two Strings, we should use ______________________________ rather than <code>==</code>.</p>
+<pre class="java"><code>String a = &quot;hello&quot;;
+String b = &quot;hello&quot;;
+
+a.equals(b)</code></pre>
+<p>This expression evaluates to __________________.</p>
+<h3 id="compareto"><code>compareTo()</code></h3>
+<p><code>compareTo()</code> returns a negative number when the first String comes ______________________________ the second String alphabetically.</p>
+<p>It returns <code>0</code> when the two Strings are ______________________________.</p>
+<p>It returns a positive number when the first String comes ______________________________ the second String alphabetically.</p>
+<h3 id="string-exceptions">String Exceptions</h3>
+<p>A <code>StringIndexOutOfBoundsException</code> occurs when we try to access a String using an ______________________________ index.</p>
+<p>For example:</p>
+<pre class="java"><code>String word = &quot;Hello&quot;;
+char x = word.charAt(10);</code></pre>
+<p>This causes a <code>________________________________________</code>.</p>
+<hr />
+<h2 id="custom-class-methods">Custom Class Methods</h2>
+<h3 id="public-vs-private">Public vs. Private</h3>
+<p>A <code>public</code> method can be accessed ______________________________ a class.</p>
+<p>A <code>private</code> method can only be accessed ______________________________ the class where it is defined.</p>
+<p>The keyword used to make a method accessible from outside the class is ______________________________.</p>
+<p>The keyword used to restrict a method to the class itself is ______________________________.</p>
+<h3 id="preconditions-and-postconditions">Preconditions and Postconditions</h3>
+<p>A <strong>precondition</strong> describes what must be ______________________________ before a method is called.</p>
+<p>A <strong>postcondition</strong> describes what will be ______________________________ after the method runs.</p>
+<p>For example:</p>
+<pre class="java"><code>/**
+ * Precondition: amount is greater than 0
+ * Postcondition: the balance increases by amount
+ */
+public void deposit(double amount)</code></pre>
+<p>The precondition is that <code>amount</code> must be ______________________________.</p>
+<p>The postcondition is that the ______________________________ increases.</p>
+<hr />
+<h2 id="custom-class-methods--review-and-static">Custom Class Methods — Review and <code>static</code></h2>
+<p>A method that belongs to a particular object is called an ______________________________ method.</p>
+<p>An instance method is called using an ______________________________.</p>
+<p>A <code>static</code> method belongs to the ______________________________ rather than to a particular object.</p>
+<p>A static method can be called using the ______________________________ name.</p>
+<p>For example:</p>
+<pre class="java"><code>Math.random();</code></pre>
+<p><code>random()</code> is a ______________________________ method.</p>
+<h3 id="nullpointerexception"><code>NullPointerException</code></h3>
+<p>A reference variable can contain the special value ______________________________.</p>
+<p><code>null</code> means that the reference does not currently refer to a ______________________________.</p>
+<p>Consider:</p>
+<pre class="java"><code>Student s = null;
+s.getName();</code></pre>
+<p>This causes a <code>________________________________________</code>.</p>
+<p>A <code>NullPointerException</code> occurs when we try to use a reference that contains ______________________________.</p>
+<hr />
+<h2 id="20-memory-and-variable-scope">20. Memory and Variable Scope</h2>
+<h3 id="stack-and-heap">Stack and Heap</h3>
+<p>Local variables and method parameters are stored in the ______________________________.</p>
+<p>Objects created with <code>new</code> are stored in the ______________________________.</p>
+<p>Primitive variables store their actual ______________________________.</p>
+<p>Reference variables store a ______________________________ to an object.</p>
+<p>Instance variables are part of an ______________________________ and are stored with that object on the heap.</p>
+<h3 id="primitive-vs-reference">Primitive vs. Reference</h3>
+<p>Consider:</p>
+<pre class="java"><code>int x = 10;
+Student s = new Student();</code></pre>
+<p><code>x</code> is a ______________________________ variable.</p>
+<p><code>s</code> is a ______________________________ variable.</p>
+<p>The value stored in <code>x</code> is ______________________________.</p>
+<p>The value stored in <code>s</code> is a ______________________________ to an object.</p>
+<h3 id="scope">Scope</h3>
+<p>The <strong>scope</strong> of a variable is the part of the program where that variable can be ______________________________.</p>
+<p>A local variable declared inside a method can generally only be accessed ______________________________ that method.</p>
+<p>An instance variable belongs to an ______________________________ and can be accessed by the object's methods.</p>
+<h3 id="references-and-null">References and <code>null</code></h3>
+<p>Consider:</p>
+<pre class="java"><code>Student s = null;</code></pre>
+<p><code>s</code> is a ______________________________ variable.</p>
+<p>The value of <code>s</code> is ______________________________.</p>
+<p>At this point, <code>s</code> does not refer to an actual ______________________________.</p>
+<p>If we write:</p>
+<pre class="java"><code>s.getName();</code></pre>
+<p>Java throws a <code>________________________________________</code>.</p>
+<h3 id="exceptions-review">Exceptions Review</h3>
+<p>Complete each statement.</p>
+<p>A <code>StringIndexOutOfBoundsException</code> is usually caused by an invalid String ______________________________.</p>
+<p>A <code>NullPointerException</code> is usually caused by attempting to use an object ______________________________.</p>
+<p>An exception is a problem that occurs while a program is ______________________________.</p>
+<hr />
+<h2 id="math-and-integer-libraries">Math and Integer Libraries</h2>
+<p>Java provides useful classes containing methods we can use in our programs.</p>
+<p>The <code>Math</code> class provides methods for ______________________________ and mathematical operations.</p>
+<p>The <code>Integer</code> class provides methods for working with ______________________________ values.</p>
+<h3 id="math-methods">Math Methods</h3>
+<p>Complete the descriptions.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>What does it do?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Math.abs(x)</code></td>
+<td>Returns the ______________________________ value</td>
+</tr>
+<tr class="even">
+<td><code>Math.pow(x, y)</code></td>
+<td>Raises <code>x</code> to the power of __________________</td>
+</tr>
+<tr class="odd">
+<td><code>Math.sqrt(x)</code></td>
+<td>Returns the ______________________________ of <code>x</code></td>
+</tr>
+<tr class="even">
+<td><code>Math.max(x, y)</code></td>
+<td>Returns the ______________________________ value</td>
+</tr>
+<tr class="odd">
+<td><code>Math.min(x, y)</code></td>
+<td>Returns the ______________________________ value</td>
+</tr>
+<tr class="even">
+<td><code>Math.random()</code></td>
+<td>Returns a random <code>double</code> from ______________________________ to ______________________________</td>
+</tr>
+</tbody>
+</table>
+<p>Most methods in the <code>Math</code> class are called using the class name because they are ______________________________ methods.</p>
+<h3 id="integer-methods">Integer Methods</h3>
+<p><code>Integer.parseInt()</code> converts a String into an ______________________________.</p>
+<pre class="java"><code>String s = &quot;42&quot;;
+int x = Integer.parseInt(s);</code></pre>
+<p>The value of <code>x</code> is __________________.</p>
+<p><code>Integer.parseDouble()</code> belongs to the ______________________________ class.</p>
+<p>True or False:</p>
+<p><code>Integer.parseInt("hello")</code> can successfully convert <code>"hello"</code> into an integer.</p>
+<p><strong>Answer:</strong> __________________</p>
+<hr />
+<h1 id="final-review">Final Review</h1>
+<p>Fill in each blank with the most important term.</p>
+<ol type="1">
+<li><p>A String is a sequence of ______________________________.</p></li>
+<li><p>The first String index is __________________.</p></li>
+<li><p><code>length()</code> returns the number of ______________________________.</p></li>
+<li><p><code>charAt()</code> returns a ______________________________.</p></li>
+<li><p><code>substring()</code> returns part of a ______________________________.</p></li>
+<li><p><code>equals()</code> compares the ______________________________ of Strings.</p></li>
+<li><p>An invalid String index can cause a ______________________________.</p></li>
+<li><p>A method that belongs to a class rather than an object is ______________________________.</p></li>
+<li><p>A reference that does not refer to an object contains ______________________________.</p></li>
+<li><p>Trying to use a <code>null</code> reference can cause a ______________________________.</p></li>
+<li><p>Primitive values are stored directly in a variable, while reference variables store a ______________________________ to an object.</p></li>
+<li><p>Objects created with <code>new</code> are stored on the ______________________________.</p></li>
+<li><p>Local variables and parameters are stored on the ______________________________.</p></li>
+<li><p>A precondition tells us what must be true ______________________________ a method runs.</p></li>
+<li><p>A postcondition tells us what is true ______________________________ a method runs.</p></li>
+<li><p><code>Math.random()</code> is a ______________________________ method.</p></li>
+<li><p><code>Integer.parseInt()</code> converts a String into an ______________________________.</p></li>
+<li><p>The scope of a variable is where that variable can be ______________________________.</p></li>
+</ol>
+
+</main>
+
+</body></html>

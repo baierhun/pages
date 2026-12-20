@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Name: Boolean Logic in Java</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../shared/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Shared resources</div>
+<h1 id="game-name-boolean-logic-in-java">Game Name: Boolean Logic in Java</h1>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>true &amp;&amp; true</code></pre>
+<p>A: true Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>true &amp;&amp; false</code></pre>
+<p>A: false Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>false || true</code></pre>
+<p>A: true Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>false || false</code></pre>
+<p>A: false Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!false</code></pre>
+<p>A: true Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!true</code></pre>
+<p>A: false Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>(8 &gt; 3) &amp;&amp; (4 == 4)</code></pre>
+<p>A: true Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>(6 &lt; 2) || (9 == 5)</code></pre>
+<p>A: false Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>(7 != 7) || (10 &gt;= 10)</code></pre>
+<p>A: true Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>(12 % 2 == 0) &amp;&amp; (5 &gt; 8)</code></pre>
+<p>A: false Level: warmup</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!(true &amp;&amp; false)</code></pre>
+<p>A: true Level: challenge</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!(true || false)</code></pre>
+<p>A: false Level: challenge</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a &amp;&amp; b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a || !b</code></pre>
+<p>A: true Level: challenge</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a || b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a || !b</code></pre>
+<p>A: false Level: challenge</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!(9 &gt; 4 &amp;&amp; 2 &lt; 7)</code></pre>
+<p>A: false Level: challenge</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a || b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a &amp;&amp; !b</code></pre>
+<p>A: true Level: challenge</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a &amp;&amp; b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a || b</code></pre>
+<p>A: false Level: challenge</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!(5 == 8 || 3 &gt; 10)</code></pre>
+<p>A: true Level: challenge</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a &amp;&amp; !b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a || b</code></pre>
+<p>A: true Level: challenge</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(!a || b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a &amp;&amp; !b</code></pre>
+<p>A: false Level: challenge</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!(true || false) &amp;&amp; true</code></pre>
+<p>A: false Level: brain</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a, b, and c?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a &amp;&amp; (b || c))</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a || (!b &amp;&amp; !c)</code></pre>
+<p>A: true Level: brain</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a, b, and c?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a || (b &amp;&amp; c))</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a &amp;&amp; (!b &amp;&amp; !c)</code></pre>
+<p>A: false Level: brain</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!((8 &gt; 3) &amp;&amp; !(4 == 4))</code></pre>
+<p>A: true Level: brain</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(!a &amp;&amp; b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>a || !b</code></pre>
+<p>A: true Level: brain</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a and b?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a || !b)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a &amp;&amp; !b</code></pre>
+<p>A: false Level: brain</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!(true &amp;&amp; (false || true))</code></pre>
+<p>A: false Level: brain</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a, b, and c?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!((a &amp;&amp; b) || c)</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>(!a || !b) &amp;&amp; !c</code></pre>
+<p>A: true Level: brain</p>
+<p>Q: Are these expressions equivalent for all Boolean values of a, b, and c?</p>
+<p>Expression 1:</p>
+<pre class="java"><code>!(a &amp;&amp; (b || c))</code></pre>
+<p>Expression 2:</p>
+<pre class="java"><code>!a || (!b || !c)</code></pre>
+<p>A: false Level: brain</p>
+<p>Q: What does this expression evaluate to?</p>
+<pre class="java"><code>!(!(8 &gt;= 8) || !(5 != 2))</code></pre>
+<p>A: true Level: brain</p>
+
+</main>
+
+</body></html>

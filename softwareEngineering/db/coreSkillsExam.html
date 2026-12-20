@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core Skills Exam</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h1 id="core-skills-exam"><strong>Core Skills Exam</strong></h1>
+<h2 id="sql--lanterna-project-requirements"><strong>SQL + Lanterna Project Requirements</strong></h2>
+<p>For this exam, you will submit a working portion of your SQL/Lanterna project. Your submission must demonstrate that you can:</p>
+<ul>
+<li><p>Design a multi-screen Lanterna application</p></li>
+<li><p>Navigate between nested screens</p></li>
+<li><p>Connect to and interact with a database</p></li>
+</ul>
+<hr />
+<h2 id="required-application-structure"><strong>Required Application Structure</strong></h2>
+<p>Your program must include:</p>
+<h3 id="one-home--menu-screen"><strong>1️⃣ Home / Menu Screen</strong></h3>
+<ul>
+<li><p>This is the starting screen of your application.</p></li>
+<li><p>It must include menu options that allow the user to navigate to <strong>Screen 1</strong>.</p></li>
+<li><p>The Home screen does <strong>not</strong> need to access the database.</p></li>
+</ul>
+<hr />
+<h3 id="two-screen-1"><strong>2️⃣ Screen 1</strong></h3>
+<ul>
+<li><p>Must be accessible from the Home screen.</p></li>
+<li><p>Must include an option to navigate to <strong>Screen 2</strong>.</p></li>
+<li><p>Must include an option to return to the <strong>Home screen</strong>.</p></li>
+<li><p>Must access the database in some way (see Database Requirements below).</p></li>
+</ul>
+<hr />
+<h3 id="three-screen-2"><strong>3️⃣ Screen 2</strong></h3>
+<ul>
+<li><p>Must be accessible <strong>from Screen 1</strong> (not directly from Home).</p></li>
+<li><p>Must include an option to return to <strong>Screen 1</strong>.</p></li>
+<li><p>Must access the database in some way.</p></li>
+</ul>
+<hr />
+<h2 id="required-navigation-flow-nested-screens"><strong>Required Navigation Flow (Nested Screens)</strong></h2>
+<p>Your screens must be nested in this order:</p>
+<p><code>Home → Screen 1 → Screen 2 → Screen 1 → Home</code></p>
+<p>You must demonstrate:</p>
+<ul>
+<li><p>Forward navigation (Home → 1 → 2)</p></li>
+<li><p>Backward navigation (2 → 1 → Home)</p></li>
+<li><p>Proper screen management (no crashing, no duplicate windows left open)</p></li>
+</ul>
+<p>Screen 2 should <strong>not</strong> be directly accessible from the Home screen.</p>
+<hr />
+<h2 id="database-requirements"><strong>Database Requirements</strong></h2>
+<p>Each of the following screens must interact with the database:</p>
+<ul>
+<li><p>Screen 1</p></li>
+<li><p>Screen 2</p></li>
+</ul>
+<p>Database interaction can include:</p>
+<ul>
+<li><p>Running a SELECT query and displaying results</p></li>
+<li><p>Inserting a record</p></li>
+<li><p>Updating a record</p></li>
+<li><p>Deleting a record</p></li>
+<li><p>Searching/filtering records</p></li>
+</ul>
+<p>The Home screen does not need to access the database.</p>
+<hr />
+<h2 id="technical-expectations"><strong>Technical Expectations</strong></h2>
+<p>Your project should demonstrate:</p>
+<ul>
+<li><p>Proper use of JDBC</p></li>
+<li><p>Safe SQL usage (PreparedStatements)</p></li>
+<li><p>Closing connections/resources appropriately</p></li>
+<li><p>Clean navigation logic</p></li>
+<li><p>Functional database connection</p></li>
+</ul>
+<hr />
+<h2 id="submission"><strong>Submission</strong></h2>
+<p>You will submit:</p>
+<ul>
+<li>Your code to github
+<ul>
+<li>Make sure your database is included when you push</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="what-is-being-assessed"><strong>What Is Being Assessed</strong></h2>
+<p>You will be graded on:</p>
+<ul>
+<li><p>Correct screen nesting and navigation</p></li>
+<li><p>Successful database interaction on required screens</p></li>
+<li><p>Code organization and structure</p></li>
+<li><p>Stability (program runs without crashing)</p></li>
+<li><p>Demonstrated understanding of Lanterna window management</p></li>
+</ul>
+
+</main>
+
+</body></html>

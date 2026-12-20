@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 1 — Python Style Guide: Spacing and Line Breaks</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../introCS/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Intro to CS</div>
+<p>Here are the <strong>two additional rules</strong> integrated cleanly into the existing guide so they fit naturally with your style and the way you teach the course.</p>
+<hr />
+<h1 id="unit-1--python-style-guide-spacing-and-line-breaks"><strong>Unit 1 — Python Style Guide: Spacing and Line Breaks</strong></h1>
+<p>This guide explains how to write your Python code neatly so it is easy to read and understand.</p>
+<h2 id="1-one-command-per-line"><strong>1. One Command Per Line</strong></h2>
+<p>Write each command on its own line.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>Circle(100, 100, 50)
+Star(20, 40, 30, 60)</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>Circle(100, 100, 50) Star(20, 40, 30, 60)</code></pre>
+<hr />
+<h2 id="2-put-a-space-after-each-comma"><strong>2. Put a Space After Each Comma</strong></h2>
+<p>When you write something with commas, put <strong>one space</strong> after every comma.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>Circle(100, 150, 40, fill=&#39;blue&#39;)</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>Circle(100,150,40,fill=&#39;blue&#39;)</code></pre>
+<hr />
+<h2 id="3-no-extra-spaces-before-parentheses"><strong>3. No Extra Spaces Before Parentheses</strong></h2>
+<p>There should <strong>not</strong> be a space before the parenthesis.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>Star(50, 60, 100, 30)</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>Star (50, 60, 100, 30)</code></pre>
+<hr />
+<h2 id="4-use-blank-lines-to-separate-sections"><strong>4. Use Blank Lines to Separate Sections</strong></h2>
+<p>You can use <strong>one blank line</strong> to make parts of your code easier to see.</p>
+<p><strong>Example:</strong></p>
+<pre class="python"><code># Sun
+Star(200, 295, 25, 200, fill=&#39;sandybrown&#39;)
+Star(200, 295, 18, 200, fill=gradient(&#39;white&#39;, &#39;yellow&#39;))
+
+# Islands
+Oval(40, 330, 30, 90, fill=rgb(50, 25, 19))
+Oval(20, 330, 50, 100, fill=rgb(75, 50, 19))</code></pre>
+<hr />
+<h2 id="5-comments"><strong>5. Comments</strong></h2>
+<p>When you write a comment, put <strong>one space</strong> after the <code>#</code>.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code># Draw the sun
+Circle(300, 50, 40, fill=&#39;yellow&#39;)</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>#Draw the sun
+Circle(300, 50, 40, fill=&#39;yellow&#39;)</code></pre>
+<hr />
+<h1 id="unit-2--variables-groups-and-mouse-events-style-guide"><strong>Unit 2 — Variables, Groups, and Mouse Events Style Guide</strong></h1>
+<p>In Unit 2, we begin organizing our programs with <strong>variables</strong>, <strong>groups</strong>, and <strong>mouse event handlers</strong>.</p>
+<h2 id="1-put-variable-definitions-near-the-top"><strong>1. Put Variable Definitions Near the Top</strong></h2>
+<p>Variables that store shapes should usually appear <strong>near the top of your program</strong> so they are easy to find.</p>
+<p><strong>Example:</strong></p>
+<pre class="python"><code>player = Circle(200, 200, 20, fill=&#39;blue&#39;)
+enemy = Rect(300, 200, 40, 40, fill=&#39;red&#39;)
+coin = Circle(150, 250, 10, fill=&#39;gold&#39;)</code></pre>
+<hr />
+<h2 id="2-use-clear-variable-names"><strong>2. Use Clear Variable Names</strong></h2>
+<p>Variable names should describe what the shape represents.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>player = Circle(200, 200, 20)
+sun = Circle(300, 50, 40)</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>c = Circle(200, 200, 20)
+x = Circle(300, 50, 40)</code></pre>
+<hr />
+<h2 id="3-use-snake-case-for-variable-names"><strong>3. Use Snake Case for Variable Names</strong></h2>
+<p>Python variable names use <strong>snake case</strong>, where words are separated with underscores.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>player_circle = Circle(200, 200, 20)
+enemy_ship = Rect(100, 50, 60, 30)</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>playerCircle = Circle(200, 200, 20)
+EnemyShip = Rect(100, 50, 60, 30)</code></pre>
+<hr />
+<h2 id="4-groups-should-be-stored-in-a-variable"><strong>4. Groups Should Be Stored in a Variable</strong></h2>
+<p>When you create a <code>Group</code>, assign it to a variable.</p>
+<p>Shapes in the group can be <strong>created directly</strong> or <strong>use existing shape variables</strong>.</p>
+<p><strong>Example (creating shapes inside the group):</strong></p>
+<pre class="python"><code>car = Group(
+    Rect(100, 200, 120, 30),
+    Circle(120, 230, 15),
+    Circle(200, 230, 15)
+)</code></pre>
+<p><strong>Example (using existing shapes):</strong></p>
+<pre class="python"><code>wheel_left = Circle(120, 230, 15)
+wheel_right = Circle(200, 230, 15)
+body = Rect(100, 200, 120, 30)
+
+car = Group(body, wheel_left, wheel_right)</code></pre>
+<hr />
+<h2 id="5-break-long-groups-onto-multiple-lines"><strong>5. Break Long Groups Onto Multiple Lines</strong></h2>
+<p>If a group has many shapes, put each shape on its own line.</p>
+<pre class="python"><code>tree = Group(
+    Rect(190, 260, 20, 60, fill=&#39;brown&#39;),
+    Circle(200, 230, 40, fill=&#39;green&#39;),
+    Circle(170, 240, 30, fill=&#39;green&#39;),
+    Circle(230, 240, 30, fill=&#39;green&#39;)
+)</code></pre>
+<hr />
+<h2 id="6-leave-a-blank-line-before-event-handlers"><strong>6. Leave a Blank Line Before Event Handlers</strong></h2>
+<p>Mouse event handlers should be visually separated from the rest of your code.</p>
+<pre class="python"><code>player = Circle(200, 200, 20, fill=&#39;blue&#39;)
+
+
+def onMouseMove(mouseX, mouseY):
+    player.centerX = mouseX
+    player.centerY = mouseY</code></pre>
+<hr />
+<h2 id="7-indent-code-inside-event-handlers"><strong>7. Indent Code Inside Event Handlers</strong></h2>
+<p>All code inside a mouse event handler must be <strong>indented one level</strong>.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+    player.centerX = mouseX</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>def onMousePress(mouseX, mouseY):
+player.centerX = mouseX</code></pre>
+<hr />
+<h1 id="unit-3--conditionals-keyboard-events-and-collision-style-guide"><strong>Unit 3 — Conditionals, Keyboard Events, and Collision Style Guide</strong></h1>
+<p>In Unit 3, programs begin to react to conditions, keyboard input, and collisions between shapes.</p>
+<h2 id="1-put-spaces-around-comparison-operators"><strong>1. Put Spaces Around Comparison Operators</strong></h2>
+<p>Put spaces around operators like <code>==</code>, <code>&lt;</code>, and <code>&gt;</code>.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>if player.centerX &gt; 300:
+    player.centerX = 300</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>if player.centerX&gt;300:
+    player.centerX=300</code></pre>
+<hr />
+<h2 id="2-be-consistent-with-parentheses-in-conditions"><strong>2. Be Consistent With Parentheses in Conditions</strong></h2>
+<p>Conditions may use <strong>parentheses or not</strong>, but be consistent.</p>
+<p><strong>Example:</strong></p>
+<pre class="python"><code>if player.centerX &gt; 300:
+    player.centerX = 300</code></pre>
+<p>or</p>
+<pre class="python"><code>if (player.centerX &gt; 300):
+    player.centerX = 300</code></pre>
+<hr />
+<h2 id="3-if-and-else-should-be-clearly-aligned"><strong>3. <code>if</code> and <code>else</code> Should Be Clearly Aligned</strong></h2>
+<p>The <code>else</code> should line up with the <code>if</code>.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>if player.hits(enemy):
+    enemy.opacity = 0
+else:
+    player.fill = &#39;blue&#39;</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>if player.hits(enemy):
+    enemy.opacity = 0
+    else:
+        player.fill = &#39;blue&#39;</code></pre>
+<hr />
+<h2 id="4-event-handlers-should-be-near-the-bottom"><strong>4. Event Handlers Should Be Near the Bottom</strong></h2>
+<p>Keyboard and mouse event handlers should usually appear <strong>near the bottom of your program</strong>.</p>
+<pre class="python"><code>player = Circle(200, 200, 20, fill=&#39;blue&#39;)
+
+
+def onKeyPress(key):
+    if key == &#39;left&#39;:
+        player.centerX -= 10</code></pre>
+<hr />
+<h2 id="5-use-clear-collision-checks"><strong>5. Use Clear Collision Checks</strong></h2>
+<p>Keep collision checks simple and readable.</p>
+<pre class="python"><code>if player.hits(enemy):
+    enemy.opacity = 0</code></pre>
+<p>or</p>
+<pre class="python"><code>if player.hitsShape(coin):
+    coin.fill = &#39;gold&#39;</code></pre>
+<hr />
+<h2 id="6-keep-conditions-simple"><strong>6. Keep Conditions Simple</strong></h2>
+<p>Write conditions so they are easy to read.</p>
+<p><strong>Good:</strong></p>
+<pre class="python"><code>if player.centerX &gt; 400:
+    player.centerX = 400</code></pre>
+<p><strong>Not good:</strong></p>
+<pre class="python"><code>if(player.centerX&gt;400):
+    player.centerX=400</code></pre>
+
+</main>
+
+</body></html>

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 Practice Test</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../smartEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Engineering Smart Solutions · Unit 2</div>
+<div class="title">
+    <h1>
+        Unit 2 Practice Test       
+    </h1>
+    <div class="print-on">
+        <strong>Name:</strong>&nbsp;<span>&nbsp;</span>
+    </div>
+</div>
+
+<h2 id="arduino-programming">Arduino Programming</h2>
+<h2 id="multiple-choice">Multiple Choice</h2>
+<h3 id="1">1.</h3>
+<p>What is the purpose of the <code>setup()</code> function in an Arduino program?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>It runs repeatedly while the Arduino is operating.</td>
+<td><strong>B. </strong>It runs once when the Arduino starts or resets.</td>
+</tr>
+<tr>
+<td><strong>C. </strong>It only reads analog sensors.</td>
+<td><strong>D. </strong>It controls the Arduino's power supply.</td>
+</tr>
+</table>
+
+<h3 id="2">2.</h3>
+<p>What is the purpose of the <code>loop()</code> function?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>It runs repeatedly after <span class="answer-code">setup()</span> finishes.</td>
+<td><strong>B. </strong>It runs only once when the Arduino starts.</td>
+</tr>
+<tr>
+<td><strong>C. </strong>It defines all of the variables in the program.</td>
+<td><strong>D. </strong>It connects the Arduino to the computer.</td>
+</tr>
+</table>
+
+<h3 id="3">3.</h3>
+<p>What is the purpose of <code>pinMode()</code>?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>It reads the value of a pin.</td>
+<td><strong>B. </strong>It sets a pin to be used as an input or an output.</td>
+</tr>
+<tr>
+<td><strong>C. </strong>It turns an LED on or off.</td>
+<td><strong>D. </strong>It changes an analog value into a digital value.</td>
+</tr>
+</table>
+
+<h3 id="4">4.</h3>
+<p>Which line correctly sets pin 8 as an output?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong><span class="answer-code">pinMode(8, INPUT);</span></td>
+<td><strong>B. </strong><span class="answer-code">pinMode(8, OUTPUT);</span></td>
+</tr>
+<tr>
+<td><strong>C. </strong><span class="answer-code">digitalWrite(8, OUTPUT);</span></td>
+<td><strong>D. </strong><span class="answer-code">digitalRead(8, OUTPUT);</span></td>
+</tr>
+</table>
+
+<div class="break"></div>
+
+<h3 id="5">5.</h3>
+<p>Which line correctly sets pin 2 as an input for a button?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong><span class="answer-code">pinMode(2, INPUT);</span></td>
+<td><strong>B. </strong><span class="answer-code">pinMode(2, OUTPUT);</span></td>
+</tr>
+<tr>
+<td><strong>C. </strong><span class="answer-code">digitalWrite(2, INPUT);</span></td>
+<td><strong>D. </strong><span class="answer-code">analogRead(2, INPUT);</span></td>
+</tr>
+</table>
+
+<h3 id="6">6.</h3>
+<p>Consider this code:</p>
+<pre class="cpp"><code>int ledPin = 8;
+
+void setup() {
+    pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+    digitalWrite(ledPin, HIGH);
+    delay(1000);
+    digitalWrite(ledPin, LOW);
+    delay(1000);
+}</code></pre>
+<p>What will the LED do?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>Turn on and stay on</td>
+<td><strong>B. </strong>Turn on and off repeatedly</td>
+</tr>
+<tr>
+<td><strong>C. </strong>Stay off</td>
+<td><strong>D. </strong>Turn on only once and then stop</td>
+</tr>
+</table>
+
+<h3 id="7">7.</h3>
+<p>What is the purpose of a variable such as this?</p>
+<pre class="cpp"><code>int ledPin = 8;</code></pre>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>It gives the name <span class="answer-code">ledPin</span> to the value 8 so the value can be used later in the program.</td>
+<td><strong>B. </strong>It automatically turns pin 8 on.</td>
+</tr>
+<tr>
+<td><strong>C. </strong>It sets pin 8 to be an input.</td>
+<td><strong>D. </strong>It reads the voltage on pin 8.</td>
+</tr>
+</table>
+
+<div class="break"></div>
+
+<h3 id="8">8.</h3>
+<p>Which line reads whether a button connected to pin 2 is HIGH or LOW?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong><span class="answer-code">digitalWrite(2, HIGH);</span></td>
+<td><strong>B. </strong><span class="answer-code">digitalRead(2);</span></td>
+</tr>
+<tr>
+<td><strong>C. </strong><span class="answer-code">analogWrite(2, HIGH);</span></td>
+<td><strong>D. </strong><span class="answer-code">pinMode(2, HIGH);</span></td>
+</tr>
+</table>
+
+<h3 id="9">9.</h3>
+<p>What is wrong with this code?</p>
+<pre class="cpp"><code>int buttonPin = 2;
+int ledPin = 8;
+
+void setup() {
+    pinMode(buttonPin, INPUT);
+    pinMode(ledPin, INPUT);
+}
+
+void loop() {
+    int buttonState = digitalRead(buttonPin);
+
+    if (buttonState == HIGH) {
+        digitalWrite(ledPin, HIGH);
+    }
+}</code></pre>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>The button should be an output.</td>
+<td><strong>B. </strong>The LED pin should be set as an output, not an input.</td>
+</tr>
+<tr>
+<td><strong>C. </strong><span class="answer-code">digitalRead()</span> cannot be used with buttons.</td>
+<td><strong>D. </strong>The variable <span class="answer-code">buttonState</span> should be a <span class="answer-code">double</span>.</td>
+</tr>
+</table>
+
+<div class="break"></div>
+
+<h3 id="10">10.</h3>
+<p>Which code will turn an LED on when a button is pressed and off when the button is not pressed?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong><pre class="answer-code-block">if (buttonState == HIGH) {
+    digitalWrite(ledPin, HIGH);
+} else {
+    digitalWrite(ledPin, LOW);
+}</pre></td>
+<td><strong>B. </strong><pre class="answer-code-block">if (buttonState == HIGH) {
+    digitalWrite(ledPin, LOW);
+} else {
+    digitalWrite(ledPin, HIGH);
+}</pre></td>
+</tr>
+<tr>
+<td><strong>C. </strong><pre class="answer-code-block">if (buttonState = HIGH) {
+    digitalRead(ledPin);
+}</pre></td>
+<td><strong>D. </strong><pre class="answer-code-block">if (buttonState == LOW) {
+    digitalWrite(ledPin, LOW);
+}</pre></td>
+</tr>
+</table>
+
+<h3 id="11">11.</h3>
+<p>What is a nested <code>if</code> statement?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>An <span class="answer-code">if</span> statement placed inside another <span class="answer-code">if</span> statement</td>
+<td><strong>B. </strong>Two <span class="answer-code">if</span> statements that always run at the same time</td>
+</tr>
+<tr>
+<td><strong>C. </strong>An <span class="answer-code">if</span> statement that repeats forever</td>
+<td><strong>D. </strong>An <span class="answer-code">if</span> statement that can only use sensor values</td>
+</tr>
+</table>
+
+<h3 id="12">12.</h3>
+<p>A potentiometer is connected to <code>A0</code>. Which line would store its analog reading in a variable?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong><span class="answer-code">int potValue = analogRead(A0);</span></td>
+<td><strong>B. </strong><span class="answer-code">int potValue = digitalRead(A0);</span></td>
+</tr>
+<tr>
+<td><strong>C. </strong><span class="answer-code">int potValue = analogWrite(A0);</span></td>
+<td><strong>D. </strong><span class="answer-code">int potValue = digitalWrite(A0, HIGH);</span></td>
+</tr>
+</table>
+
+<div class="break"></div>
+
+<h3 id="13">13.</h3>
+<p>Which statement correctly compares <code>analogRead()</code> and <code>analogWrite()</code>?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong><span class="answer-code">analogRead()</span> gets a value from an input, while <span class="answer-code">analogWrite()</span> controls an output.</td>
+<td><strong>B. </strong><span class="answer-code">analogRead()</span> controls an output, while <span class="answer-code">analogWrite()</span> reads an input.</td>
+</tr>
+<tr>
+<td><strong>C. </strong>Both functions only work with buttons.</td>
+<td><strong>D. </strong>Both functions only produce HIGH or LOW.</td>
+</tr>
+</table>
+
+<h3 id="14">14.</h3>
+<p>A TMP36 temperature sensor is connected to an analog input. Which function would you use to get the sensor's reading?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong><span class="answer-code">digitalWrite()</span></td>
+<td><strong>B. </strong><span class="answer-code">digitalRead()</span></td>
+</tr>
+<tr>
+<td><strong>C. </strong><span class="answer-code">analogRead()</span></td>
+<td><strong>D. </strong><span class="answer-code">pinMode()</span></td>
+</tr>
+</table>
+
+<h3 id="15">15.</h3>
+<p>An ultrasonic distance sensor sends out a sound pulse and waits for the sound to bounce back. What does the Arduino use this information to determine?</p>
+<table class="mcq-choices">
+<tr>
+<td><strong>A. </strong>The distance to an object</td>
+<td><strong>B. </strong>The temperature of an object</td>
+</tr>
+<tr>
+<td><strong>C. </strong>The resistance of an object</td>
+<td><strong>D. </strong>The brightness of an object</td>
+</tr>
+</table>
+
+<div class="print-off">
+
+<h3 id="answer-key">Answer Key</h3>
+<ol class="answer-key">
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>B</strong></li>
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>B</strong></li>
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>A</strong></li>
+<li><strong>A</strong></li>
+<li><strong>A</strong></li>
+<li><strong>C</strong></li>
+<li><strong>A</strong></li>
+</ol>
+
+</div>
+
+</main>
+
+</body></html>

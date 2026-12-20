@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 3 Practice Test – While Loops</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../programming/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Programming · Unit 3</div>
+<h1 id="unit-3-practice-test--while-loops"><strong>Unit 3 Practice Test – While Loops</strong></h1>
+<style>
+    .answer-table { width: 100%; border-style: hidden; margin-bottom: 60px } 
+    .answer-table td { width: 50%; vertical-align: top; border: 1px solid #dfdede; padding: 10px; height: 120px; } 
+    .answer-table pre { margin: 0; font-family: monospace; background-color: #496ff926} 
+</style>
+
+<p><strong>1.</strong> Which situation is <strong>best suited</strong> for a <strong>count-controlled loop</strong>?</p>
+<ul>
+<li>A. Asking the user for input until they type <code>"stop"</code></li>
+<li>B. Printing numbers from 1 to 50</li>
+<li>C. Running until a game ends</li>
+<li>D. Repeating until a correct password is entered</li>
+</ul>
+<hr />
+<p><strong>2.</strong> Which situation is <strong>best suited</strong> for a <strong>sentinel-controlled loop</strong>?</p>
+<ul>
+<li>A. Printing numbers 1–10</li>
+<li>B. Looping exactly 5 times</li>
+<li>C. Repeating until the user enters <code>"exit"</code></li>
+<li>D. Counting down from 20 to 0</li>
+</ul>
+<hr />
+<p><strong>3.</strong> How many times will this loop run?</p>
+<pre><code>x = 0
+while x &lt; 12:
+    x += 4</code></pre>
+<ul>
+<li>A. 2</li>
+<li>B. 3</li>
+<li>C. 4</li>
+<li>D. Infinite</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+<p><strong>4.</strong> What will print when this code runs?</p>
+<pre><code>x = 2
+while x &lt;= 8:
+    print(x)
+    x += 2</code></pre>
+<table class="answer-table"><tr><td> <strong>A.</strong> <pre>2<br>4<br>6<br>8</pre> </td> <td> <strong>B.</strong> <pre>2<br>4<br>6</pre> </td> </tr> <tr> <td> <strong>C.</strong> <pre>2<br>4<br>6<br>8<br>10</pre> </td> <td> <strong>D.</strong> Infinite loop </td> </tr> </table>
+
+<hr />
+<p><strong>5.</strong> What is wrong with this loop?</p>
+<pre><code>x = 5
+while x &gt; 0:
+    print(x)</code></pre>
+<ul>
+<li>A. It will run forever</li>
+<li>B. Syntax error</li>
+<li>C. Runs once</li>
+<li>D. Nothing is wrong</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+<p><strong>6.</strong> How many times will this loop run?</p>
+<pre><code>count = 1
+while count &lt; 20:
+    count += 5</code></pre>
+<ul>
+<li>A. 3</li>
+<li>B. 4</li>
+<li>C. 5</li>
+<li>D. Infinite</li>
+</ul>
+<hr />
+<p><strong>7.</strong> Fill in the blank so this loop prints 10, 8, 6, 4, 2:</p>
+<pre><code>x = 10
+while x &gt; 0:
+    print(x)
+    _____</code></pre>
+<ul>
+<li>A. x += 2</li>
+<li>B. x -= 2</li>
+<li>C. x -= 1</li>
+<li>D. x = 2</li>
+</ul>
+<hr />
+<p><strong>8.</strong> What will print when this code runs?</p>
+<pre><code>x = 1
+while x &lt; 4:
+    print(&quot;Hi&quot;)
+    x += 1</code></pre>
+<table class="answer-table"><tr><td> <strong>A.</strong> <pre>Hi<br>Hi<br>Hi</pre> </td> <td> <strong>B.</strong> <pre>Hi<br>Hi</pre> </td> </tr> <tr> <td> <strong>C.</strong> <pre>Hi<br>Hi<br>Hi<br>Hi</pre> </td> <td> <strong>D.</strong> Infinite loop </td> </tr> </table>
+
+<hr />
+<p><strong>9.</strong> What will print when this code runs?</p>
+<pre><code>x = 6
+while x &gt; 0:
+    print(x)
+    x -= 3</code></pre>
+<table class="answer-table"><tr><td> <strong>A.</strong> <pre>6<br>3</pre> </td> <td> <strong>B.</strong> <pre>6<br>3<br>0</pre> </td> </tr> <tr> <td> <strong>C.</strong> <pre>6<br>5<br>4<br>3<br>2<br>1</pre> </td> <td> <strong>D.</strong> Infinite loop </td> </tr> </table>
+
+<hr />
+<p><strong>10.</strong> Which of the following best describes this loop?</p>
+<pre><code>user = input(&quot;Enter -1 to stop: &quot;)
+
+while user != &quot;-1&quot;:
+    print(&quot;Working...&quot;)
+    user = input(&quot;Enter -1 to stop: &quot;)</code></pre>
+<ul>
+<li>A. Infinite loop</li>
+<li>B. Sentinel-controlled loop</li>
+<li>C. Count-controlled loop</li>
+<li>D. Nested loop</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+<p><strong>11.</strong> What will print when this code runs?</p>
+<pre><code>x = 0
+while x &lt; 3:
+    x += 1
+    print(x)</code></pre>
+<table class="answer-table"><tr><td> <strong>A.</strong> <pre>0<br>1<br>2</pre> </td> <td> <strong>B.</strong> <pre>1<br>2<br>3</pre> </td> </tr> <tr> <td> <strong>C.</strong> <pre>1<br>2</pre> </td> <td> <strong>D.</strong> Infinite loop </td> </tr> </table>
+
+<hr />
+<p><strong>12.</strong> A student is trying to write a loop that prints multiples of 3 from 3 to 15, but the code is incorrect.</p>
+<pre><code>x = 3
+while x &lt;= 15:
+    print(x)
+    x += 1</code></pre>
+<p>What is the <strong>best fix</strong>?</p>
+<ul>
+<li>A. Change <code>x += 1</code> to <code>x += 3</code></li>
+<li>B. Change <code>x = 3</code> to <code>x = 1</code></li>
+<li>C. Change <code>while x &lt;= 15</code> to <code>while x &lt; 15</code></li>
+<li>D. Remove the print statement</li>
+</ul>
+<hr />
+<div class="break"></div>
+
+<p><strong>13.</strong> How many times will this loop run?</p>
+<pre><code>x = 15
+while x &gt; 0:
+    x -= 5</code></pre>
+<ul>
+<li>A. 2</li>
+<li>B. 3</li>
+<li>C. 4</li>
+<li>D. Infinite</li>
+</ul>
+<hr />
+<p><strong>14.</strong> What will print when this code runs?</p>
+<pre><code>x = 1
+while x &lt; 5:
+    print(x)
+    if x == 2:
+        print(&quot;Two&quot;)
+    x += 1</code></pre>
+<table class="answer-table"><tr><td> <strong>A.</strong> <pre>1<br>2<br>Two<br>3<br>4</pre> </td> <td> <strong>B.</strong> <pre>1<br>2<br>3<br>4<br>Two</pre> </td> </tr> <tr> <td> <strong>C.</strong> <pre>1<br>2<br>Two</pre> </td> <td> <strong>D.</strong> Infinite loop </td> </tr> </table>
+
+<hr />
+<div class="break"></div>
+
+<p><strong>15.</strong> What will happen with this code?</p>
+<pre><code>x = 1
+while x &lt; 5:
+    print(x)
+    x = x</code></pre>
+<ul>
+<li>A. Prints 1 2 3 4</li>
+<li>B. Prints 1 forever</li>
+<li>C. Syntax error</li>
+<li>D. Prints nothing</li>
+</ul>
+<hr />
+<h3 id="answer-key">Answer Key</h3>
+<ol type="1">
+<li><strong>B</strong></li>
+<li><strong>C</strong></li>
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>A</strong></li>
+<li><strong>B</strong></li>
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>A</strong></li>
+<li><strong>B</strong></li>
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>B</strong></li>
+<li><strong>A</strong></li>
+<li><strong>B</strong></li>
+</ol>
+
+</main>
+
+</body></html>

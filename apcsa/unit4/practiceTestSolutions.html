@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice test solutions</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../apcsa/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">AP Computer Science A · Unit 4</div>
+<h3 id="question-1a">Question 1a</h3>
+<pre class="java"><code>public int findFreeBlock(int period, int duration) {
+    int blockLength = 0;
+    for (int minute = 0; minute &lt; 60; minute++) {
+        if (isMinuteFree(period, minute)) {
+            blockLength++;
+            if (blockLength == duration) {
+                return minute - blockLength + 1;
+            }
+        } else {
+            blockLength = 0;
+        }
+    }
+    return -1;
+}</code></pre>
+<h3 id="question-1b">Question 1b</h3>
+<pre class="java"><code>public boolean makeAppointment(int startPeriod, int endPeriod, int duration) {
+    for (int period = startPeriod; period &lt;= endPeriod; period++) {
+        int minute = findFreeBlock(period, duration);
+        if (minute != -1) {
+            reserveBlock(period, minute, duration);
+            return true;
+        }
+    }
+    return false;
+}</code></pre>
+<h3 id="question-2">Question 2</h3>
+<p><code>(c) 9</code></p>
+<h3 id="question-3">Question 3</h3>
+<p><code>(c) todayodayay</code></p>
+
+</main>
+
+</body></html>

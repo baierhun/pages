@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strings in Java – Practice Worksheet</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../apcsa/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">AP Computer Science A · Unit 3</div>
+<h1 id="strings-in-java--practice-worksheet">Strings in Java – Practice Worksheet</h1>
+<p><strong>Name:</strong> ____________________________________ <strong>Date:</strong> ____________________________________</p>
+<h2 id="part-1-string-basics">Part 1: String Basics</h2>
+<p><strong>Fill in the blank or answer the question.</strong></p>
+<ol type="1">
+<li><p>In Java, __________________________ are objects that hold sequences of characters.</p></li>
+<li><p>Class names begin with a __________________ letter, while primitive types begin with a __________________ letter.</p></li>
+<li><p>A __________________________ is a set of characters enclosed in double quotes (<code>"</code>).</p></li>
+<li><p>Strings can be appended to each other with the <code>+</code> or <code>+=</code> operators. This is called __________________________.</p></li>
+<li><p>What is the difference between a <strong>String</strong> and a <strong>char</strong>?</p></li>
+</ol>
+<hr />
+<hr />
+<ol start="6" type="1">
+<li>Write a String variable named <code>firstName</code> that stores the value <code>"Charles"</code>.</li>
+</ol>
+<pre class="java"><code>
+</code></pre>
+<ol start="7" type="1">
+<li>Write a String variable named <code>favoriteFood</code> that stores your favorite food.</li>
+</ol>
+<pre class="java"><code>
+</code></pre>
+<hr />
+<h2 id="part-2-is-the-code-valid">Part 2: Is the Code Valid?</h2>
+<p><strong>For each code segment, write V if the code is valid or I if the code is invalid. If it is invalid, explain what is wrong.</strong></p>
+<ol start="8" type="1">
+<li><code>String value = 1234;</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, what is wrong?</p>
+<hr />
+<ol start="9" type="1">
+<li><code>String letter = A;</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, what is wrong?</p>
+<hr />
+<div class="break"></div>
+
+<ol start="10" type="1">
+<li><code>String let = "A";</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, what is wrong?</p>
+<hr />
+<ol start="11" type="1">
+<li><code>String firstName = new String("Charles");</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, what is wrong?</p>
+<hr />
+<ol start="12" type="1">
+<li><code>String name = new String(Bob);</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, what is wrong?</p>
+<hr />
+<ol start="13" type="1">
+<li><code>"Bob" = String name;</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, what is wrong?</p>
+<hr />
+<ol start="14" type="1">
+<li><code>String phoneNumber = "(555) 888-1212";</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, what is wrong?</p>
+<hr />
+<ol start="15" type="1">
+<li><code>String book = "I like "Harry Potter"";</code></li>
+</ol>
+<p><strong>V / I:</strong> __________</p>
+<p>If invalid, how could you fix it?</p>
+<pre class="java"><code>
+</code></pre>
+<hr />
+<div class="break"></div>
+
+<h2 id="part-3-string-concatenation">Part 3: String Concatenation</h2>
+<p>Consider the following code:</p>
+<pre class="java"><code>String name1 = &quot;Bob&quot;;
+String name2 = &quot;The Builder&quot;;</code></pre>
+<ol start="16" type="1">
+<li>Write a line of code that creates a variable named <code>fullName</code> containing <code>name2</code> followed by <code>name1</code>.</li>
+</ol>
+<pre class="java"><code>
+</code></pre>
+<ol start="17" type="1">
+<li>What value will be stored in <code>fullName</code>?</li>
+</ol>
+<hr />
+<ol start="18" type="1">
+<li>Write a line of code that creates a variable named <code>description</code> containing:</li>
+</ol>
+<p><code>"3 Little Pigs!"</code></p>
+<p>Use the variables below:</p>
+<pre class="java"><code>String animal = &quot;Pigs&quot;;
+String descriptor = &quot;Little&quot;;</code></pre>
+<pre class="java"><code>
+</code></pre>
+<ol start="19" type="1">
+<li>What value will be stored in <code>description</code>?</li>
+</ol>
+<hr />
+<hr />
+<h2 id="part-4-working-with-string-variables">Part 4: Working with String Variables</h2>
+<p>Consider the following code:</p>
+<pre class="java"><code>String thing1 = &quot;Cat in&quot;;
+String thing2 = &quot;the&quot;;
+String phrase = thing1 + &quot; &quot; + thing2 + &quot; Hat&quot;;</code></pre>
+<ol start="20" type="1">
+<li>What value is stored in <code>phrase</code>?</li>
+</ol>
+<hr />
+<div class="break"></div>
+
+<ol start="21" type="1">
+<li>Write code that creates a new String variable named <code>sentence</code> containing:</li>
+</ol>
+<p><code>I like "Cat in the Hat"!</code></p>
+<pre class="java"><code>
+</code></pre>
+<ol start="22" type="1">
+<li>What value is stored in <code>sentence</code>?</li>
+</ol>
+<hr />
+<ol start="23" type="1">
+<li>Write code that creates a new String variable named <code>reversed</code> containing <code>thing2</code>, two spaces, and then <code>thing1</code>.</li>
+</ol>
+<pre class="java"><code>
+</code></pre>
+<ol start="24" type="1">
+<li>What value is stored in <code>reversed</code>?</li>
+</ol>
+<hr />
+<hr />
+<h2 id="part-5-predict-the-value-of-a-variable">Part 5: Predict the Value of a Variable</h2>
+<p><strong>For each question, write the value that will be stored in the variable.</strong></p>
+<ol start="25" type="1">
+<li></li>
+</ol>
+<pre class="java"><code>String word1 = &quot;Hello&quot;;
+String word2 = &quot;World&quot;;
+String result = word1 + word2;</code></pre>
+<p><strong>Value of <code>result</code>:</strong> __________________________________________</p>
+<ol start="26" type="1">
+<li></li>
+</ol>
+<pre class="java"><code>String word1 = &quot;Hello&quot;;
+String word2 = &quot;World&quot;;
+String result = word1 + &quot; &quot; + word2;</code></pre>
+<p><strong>Value of <code>result</code>:</strong> __________________________________________</p>
+<ol start="27" type="1">
+<li></li>
+</ol>
+<pre class="java"><code>String animal = &quot;dog&quot;;
+String result = &quot;My &quot; + animal + &quot; is happy.&quot;;</code></pre>
+<p><strong>Value of <code>result</code>:</strong> __________________________________________</p>
+<ol start="28" type="1">
+<li></li>
+</ol>
+<pre class="java"><code>String first = &quot;AP&quot;;
+String second = &quot;Computer&quot;;
+String third = &quot;Science&quot;;
+String result = first + &quot; &quot; + second + &quot; &quot; + third;</code></pre>
+<p><strong>Value of <code>result</code>:</strong> __________________________________________</p>
+<ol start="29" type="1">
+<li></li>
+</ol>
+<pre class="java"><code>String message = &quot;Score: &quot;;
+message += &quot;100&quot;;</code></pre>
+<p><strong>Value of <code>message</code>:</strong> __________________________________________</p>
+<hr />
+<h2 id="part-6-write-the-code">Part 6: Write the Code</h2>
+<ol start="30" type="1">
+<li>Create a String variable named <code>school</code> that stores the name of your school.</li>
+</ol>
+<pre class="java"><code>
+</code></pre>
+<ol start="31" type="1">
+<li>Create a String variable named <code>greeting</code> that stores:</li>
+</ol>
+<p><code>Hello, [your name]!</code></p>
+<pre class="java"><code>
+</code></pre>
+<ol start="32" type="1">
+<li>Given:</li>
+</ol>
+<pre class="java"><code>String firstName = &quot;John&quot;;
+String lastName = &quot;Smith&quot;;</code></pre>
+<p>Write code that creates a variable named <code>fullName</code> containing:</p>
+<p><code>John Smith</code></p>
+<pre class="java"><code>
+</code></pre>
+<div class="break"></div>
+
+<ol start="33" type="1">
+<li>Given:</li>
+</ol>
+<pre class="java"><code>String item = &quot;pizza&quot;;
+String adjective = &quot;delicious&quot;;</code></pre>
+<p>Write code that creates a variable named <code>sentence</code> containing:</p>
+<p><code>The pizza is delicious!</code></p>
+<pre class="java"><code>
+</code></pre>
+<ol start="34" type="1">
+<li>Given:</li>
+</ol>
+<pre class="java"><code>String number = &quot;42&quot;;</code></pre>
+<p>Write code that creates a variable named <code>message</code> containing:</p>
+<p><code>The answer is 42.</code></p>
+<pre class="java"><code>
+</code></pre>
+
+</main>
+
+</body></html>

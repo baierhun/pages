@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Internet Talks: cURL, JSON, and APIs</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h1 id="how-the-internet-talks-curl-json-and-apis"><strong>How the Internet Talks: cURL, JSON, and APIs</strong></h1>
+<h2 id="part-1-beyond-the-browser"><strong>Part 1: Beyond the Browser</strong></h2>
+<p>Most people use a __________________ to access websites.</p>
+<p>But your computer can also make requests using a tool called __________________.</p>
+<p>This lets us send requests <strong>without</strong> a visual interface.</p>
+<hr />
+<h3 id="what-is-happening">What is happening?</h3>
+<p>When you run a command like <code>curl https://github.com</code>, you are:</p>
+<p>→ Sending an __________________ request → And receiving a __________________ in return</p>
+<hr />
+<h2 id="part-2-understanding-requests"><strong>Part 2: Understanding Requests</strong></h2>
+<p>When we send a request, we can include extra information.</p>
+<p>Match each idea:</p>
+<ul>
+<li><code>-I</code> → Only get the __________________</li>
+<li><code>-X POST</code> → Choose the __________________ of request</li>
+<li><code>-H</code> → Send extra __________________ about the request</li>
+<li><code>-d</code> → Send __________________ (the actual content)</li>
+</ul>
+<hr />
+<h3 id="think-about-it">Think About It</h3>
+<p>Why might you want to send data instead of just requesting it?</p>
+<hr />
+<h2 id="part-3-data-formats-json"><strong>Part 3: Data Formats (JSON)</strong></h2>
+<p>Websites don’t just send back pages—they send __________________.</p>
+<p>JSON is a format used to organize __________________.</p>
+<hr />
+<h3 id="json-basics">JSON Basics</h3>
+<p>JSON stores data as:</p>
+<p>→ __________ : __________ pairs</p>
+<p>Example:</p>
+<pre class="json"><code>{
+  &quot;name&quot;: &quot;Luke&quot;,
+  &quot;age&quot;: 19
+}</code></pre>
+<hr />
+<h3 id="json-can-represent">JSON can represent:</h3>
+<ul>
+<li>Lists of items → __________________</li>
+<li>Groups of related data → __________________</li>
+<li>True/False values → __________________</li>
+<li>Text → __________________</li>
+<li>Numbers → __________________</li>
+</ul>
+<hr />
+<h2 id="part-4-what-is-an-api"><strong>Part 4: What is an API?</strong></h2>
+<p>An API is a way for two programs to:</p>
+<p>→ ____________________________________________</p>
+<p>→ ____________________________________________</p>
+<hr />
+<h3 id="real-idea">Real Idea</h3>
+<p>Instead of building everything yourself, you can:</p>
+<p>→ ____________________________________________</p>
+<p>→ ____________________________________________</p>
+<hr />
+<h2 id="part-5-apis-as-contracts"><strong>Part 5: APIs as Contracts</strong></h2>
+<p>An API is like a __________________.</p>
+<p>It guarantees that:</p>
+<p>→ If you send the right __________________ → You will get the expected __________________</p>
+<hr />
+<h3 id="why-is-this-important">Why is this important?</h3>
+<hr />
+<hr />
+<h2 id="part-6-the-3-parts-of-every-request"><strong>Part 6: The 3 Parts of Every Request</strong></h2>
+<p>Every API request has three key pieces:</p>
+<hr />
+<h3 id="1-where-are-you-going">1. Where are you going?</h3>
+<p>This is called the __________________</p>
+<p>Example: _______________________________________</p>
+<hr />
+<h3 id="2-what-are-you-trying-to-do">2. What are you trying to do?</h3>
+<p>This is called the __________________</p>
+<ul>
+<li>GET → __________________ data</li>
+<li>POST → __________________ data</li>
+<li>PUT/PATCH → __________________ data</li>
+<li>DELETE → __________________ data</li>
+</ul>
+<hr />
+<h3 id="3-extra-information">3. Extra Information</h3>
+<p>This is called the __________________</p>
+<p>It helps the server understand things like:</p>
+<p>→ ____________________________________________</p>
+
+</main>
+
+</body></html>

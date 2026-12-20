@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🗑️ Lanterna Project – Add Delete Functionality</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../desk/lesson.css">
+<link rel="stylesheet" href="../../softwareEngineering/theme.css">
+</head>
+<body><main class="material">
+<div class="course-label">Software Engineering</div>
+<h1 id="wastebasket-lanterna-project--add-delete-functionality">🗑️ Lanterna Project – Add Delete Functionality</h1>
+<p>Your application currently allows users to <strong>create and view records</strong> in your database. Now it’s time to continue the basic CRUD cycle by adding the <strong>Delete</strong> feature.</p>
+<h2 id="dart-objective">🎯 Objective</h2>
+<p>Add functionality to your app that allows a user to <strong>delete a record from the database</strong>.</p>
+<p>This must:</p>
+<ul>
+<li>Actually remove the record from the database (not just from the screen)</li>
+<li>Use a proper SQL <code>DELETE</code> statement</li>
+<li>Work through your existing UI</li>
+</ul>
+<hr />
+<h2 id="white_check_mark-requirements">✅ Requirements</h2>
+<p>You must implement <strong>at least one working way</strong> to delete a record. Some suggested places:</p>
+<ul>
+<li>✔ Option A: Add a <strong>Delete button when listing records</strong></li>
+<li>✔ Option B: Add a <strong>Delete button when viewing an individual record</strong></li>
+<li>✔ Option C: Implement both (recommended, but not required)</li>
+</ul>
+<p>Somewhere in your app, a user must be able to delete a record from the database.</p>
+<hr />
+<h2 id="brain-implementation-guidelines">🧠 Implementation Guidelines</h2>
+<h3 id="1-sql">1. SQL</h3>
+<p>You will need to use a parameterized query:</p>
+<pre class="sql"><code>DELETE FROM your_table
+WHERE id = ?</code></pre>
+<p>Do <strong>NOT</strong> concatenate the id into the SQL string.</p>
+<hr />
+<h3 id="2-safety-consideration-required">2. Safety Consideration (Required)</h3>
+<p>Before deleting, you must ask for confirmation (ex: “Are you sure?” prompt)</p>
+<p>We don’t want accidental deletions.</p>
+<hr />
+<h3 id="3-after-deletion">3. After Deletion</h3>
+<p>After a record is deleted:</p>
+<ul>
+<li><p>The UI should update appropriately</p>
+<ul>
+<li>Return to the list</li>
+<li>Or refresh the list</li>
+<li>Or show a success message</li>
+</ul></li>
+</ul>
+<p>The deleted record should no longer appear.</p>
+<hr />
+<h2 id="bulb-what-were-looking-for">💡 What We’re Looking For</h2>
+<ul>
+<li>Correct SQL usage (<code>DELETE</code>)</li>
+<li>Proper use of PreparedStatement</li>
+<li>Good UI integration</li>
+<li>Clean user experience</li>
+<li>No crashes if the user tries something unexpected</li>
+</ul>
+<hr />
+<h2 id="no_entry_sign-common-mistakes-to-avoid">🚫 Common Mistakes to Avoid</h2>
+<ul>
+<li>Deleting the wrong record</li>
+<li>Forgetting the <code>WHERE</code> clause (this deletes EVERYTHING 😬)</li>
+<li>Not closing database resources</li>
+<li>UI still showing deleted data</li>
+</ul>
+<hr />
+<h2 id="package-submission-instructions">📦 Submission Instructions</h2>
+<ol type="1">
+<li>Commit your changes locally.</li>
+<li>Push to GitHub.</li>
+<li>Go to your repository on GitHub.</li>
+<li>Click on your most recent commit.</li>
+<li>Copy the <strong>commit URL</strong>.</li>
+<li>Submit that URL to Canvas.</li>
+</ol>
+<p>You are submitting the <strong>commit link</strong>.</p>
+<hr />
+<h2 id="trophy-goal">🏆 Goal</h2>
+<p>After this assignment, your app should now support:</p>
+<ul>
+<li>Create</li>
+<li>Read</li>
+<li><strong>Delete</strong></li>
+</ul>
+<hr />
+<h2 id="bar_chart-grading-13-points-total">📊 Grading (13 Points Total)</h2>
+<h3 id="one-delete-function-works-5-points">1️⃣ Delete Function Works (5 points)</h3>
+<ul>
+<li>5 pts — Record is correctly deleted from the database.</li>
+<li>3 pts — Partially works or inconsistent.</li>
+<li>0 pts — Does not delete from database.</li>
+</ul>
+<h3 id="two-proper-sql--preparedstatement-3-points">2️⃣ Proper SQL + PreparedStatement (3 points)</h3>
+<ul>
+<li>3 pts — Uses parameterized <code>DELETE</code> with <code>?</code>.</li>
+<li>1–2 pts — Minor issues.</li>
+<li>0 pts — Unsafe string concatenation or incorrect SQL.</li>
+</ul>
+<h3 id="three-ui-integration-2-points">3️⃣ UI Integration (2 points)</h3>
+<ul>
+<li>2 pts — Delete option is clearly integrated and intuitive.</li>
+<li>1 pt — Exists but awkward/confusing.</li>
+<li>0 pts — Poor or broken integration.</li>
+</ul>
+<h3 id="four-confirmation--safety-1-point">4️⃣ Confirmation / Safety (1 point)</h3>
+<ul>
+<li>1 pt — Confirmation prompt or clear safety measure.</li>
+<li>0 pts — No protection against accidental deletion.</li>
+</ul>
+<h3 id="five-clean-commit--submission-2-points">5️⃣ Clean Commit &amp; Submission (2 points)</h3>
+<ul>
+<li>2 pts — Proper commit pushed and correct commit URL submitted.</li>
+<li>1 pt — Minor submission issue.</li>
+<li>0 pts — No valid commit link.</li>
+</ul>
+
+</main>
+
+</body></html>
