@@ -8,3 +8,25 @@ const courses = [
   ["Programming", "programming", "#945008", "#fff1bd", ">_"],
   ["Software Engineering", "softwareEngineering", "#01618b", "#d8f2ff", "//"],
 ];
+
+// Register another list type here and add a wrapper like homework() below.
+const listTypes = {
+  homework: {
+    label: "Homework",
+    footerTitle: "Before Class",
+    footer: "Complete your own work. If you get stuck, save your attempt and note where you need help. Bring your questions to class on the due date."
+  }
+};
+
+function courseList(kind, id, title, assignments) {
+  const folder = location.pathname.split("/").at(-2);
+  const course = folder === "desk" ? new URLSearchParams(location.search).get("course") : folder;
+  const name = id + " — " + title;
+  const query = new URLSearchParams({ course, kind, lesson: id });
+  return [name, "../desk/list.html?" + query, listTypes[kind].label,
+          { kind, id: String(id), name, assignments }];
+}
+
+function homework(id, title, assignments) {
+  return courseList("homework", id, title, assignments);
+}
